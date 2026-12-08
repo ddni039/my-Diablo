@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>找不到頁面｜我的網站</title>
+  <!-- 第 IV 關接上 GA 後，把下一行的註解拿掉 -->
+  <!-- <script src="/js/ga.js"></script> -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
+      background: #faf8f5; color: #222; padding: 24px;
+    }
+    .box { max-width: 480px; text-align: center; }
+    .code {
+      font-size: clamp(72px, 18vw, 128px); line-height: 1;
+      letter-spacing: -4px; margin: 0; color: #ddd6cc;
+    }
+    h1 { font-size: 22px; font-weight: 500; margin: 8px 0 12px; }
+    p { color: #666; line-height: 1.7; margin: 0 0 8px; }
+    .path {
+      display: inline-block; margin: 8px 0 28px; padding: 4px 10px;
+      background: #f0ece6; border-radius: 6px;
+      font-family: ui-monospace, Menlo, monospace; font-size: 13px;
+      color: #555; word-break: break-all;
+    }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    a.btn, button.btn {
+      font: inherit; font-size: 15px; cursor: pointer;
+      padding: 10px 20px; border-radius: 8px; text-decoration: none;
+      border: 1px solid #222; transition: all .15s;
+    }
+    .primary { background: #222; color: #fff; }
+    .primary:hover { background: #000; }
+    .ghost { background: transparent; color: #222; }
+    .ghost:hover { background: #222; color: #fff; }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <p class="code">404</p>
+    <h1>這個頁面不存在</h1>
+    <p>可能是網址打錯了，或這個頁面已經搬走。</p>
+    <span class="path" id="path"></span>
+    <div class="actions">
+      <a class="btn primary" href="/">回到首頁</a>
+      <button class="btn ghost" onclick="history.length > 1 ? history.back() : location.href='/'">回上一頁</button>
+    </div>
+  </main>
+
+  <script>
+    // 顯示訪客實際打的網址
+    document.getElementById("path").textContent = location.pathname;
+
+    // 接上 GA 後，會記錄哪些網址被打錯
+    if (window.gtag) gtag("event", "page_not_found", { page_path: location.pathname });
+  </script>
+</body>
+</html>
