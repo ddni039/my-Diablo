@@ -1,5 +1,5 @@
 {
   "name": "my-site",
   "compatibility_date": "2025-01-01",
-  "assets": { "directory": "./puclic" }
+  "assets": { "directory": "./public" }
 }
