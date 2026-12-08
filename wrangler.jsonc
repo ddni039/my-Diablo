@@ -1,8 +1,17 @@
 {
   "name": "my-site",
+  "main": "src/index.js",
   "compatibility_date": "2025-01-01",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "guestbook-db",
+      "database_id": "7689100b-ffa2-4460-a7ca-f093328220c2"
+    }
+  ]
 }

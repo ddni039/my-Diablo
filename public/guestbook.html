@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>留言板｜我的網站</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/ga.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+  <nav><a href="/">首頁</a><a href="/about">關於我</a><a href="/guestbook">留言板</a></nav>
+  <h1>留言板</h1>
+
+  <form id="form">
+    <p><input name="name" placeholder="你的名字" maxlength="30" required></p>
+    <p><textarea name="body" placeholder="想說的話" maxlength="500" rows="4" required></textarea></p>
+    <!-- 目前是 Cloudflare 測試用網站金鑰（永遠通過），正式使用請換成你的網站金鑰 -->
+    <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA"></div>
+    <p><button>送出</button> <span id="status"></span></p>
+  </form>
+
+  <ul id="list"></ul>
+
+  <script>
+    const form = document.getElementById("form");
+    const list = document.getElementById("list");
+    const status = document.getElementById("status");
+
+    async function load() {
+      const rows = await (await fetch("/api/messages")).json();
+      list.innerHTML = "";
+      for (const m of rows) {
+        const li = document.createElement("li");
+        li.textContent = `${m.name}：${m.body}（${m.created_at}）`; // 用 textContent 防止插入惡意 HTML
+        list.appendChild(li);
+      }
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      status.textContent = "送出中…";
+      const res = await fetch("/api/messages", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: fd.get("name"),
+          body: fd.get("body"),
+          token: fd.get("cf-turnstile-response")
+        })
+      });
+      const data = await res.json();
+      status.textContent = data.ok ? "已送出！" : data.error;
+      if (data.ok) {
+        form.reset(); load();
+        if (window.gtag) gtag("event", "guestbook_submit");
+      }
+      turnstile.reset();
+    });
+
+    load();
+  </script>
+</body>
+</html>

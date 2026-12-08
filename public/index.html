@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>首頁｜我的網站</title>
   <link rel="stylesheet" href="/css/style.css">
-  <script src="/js/ga.js"></script>  <!-- 第 IV 關再加 -->
+  <script src="/js/ga.js"></script>
 </head>
 <body>
   <nav>
@@ -15,5 +15,15 @@
   </nav>
   <h1>哈囉，這是我的網站</h1>
   <p>用 GitHub + Cloudflare Workers 架設。</p>
+
+  <p id="greet">載入中…</p>
+  <script>
+    fetch("/api/hello")
+      .then(r => r.json())
+      .then(d => {
+        document.getElementById("greet").textContent =
+          `${d.message}（你來自 ${d.country}）`;
+      });
+  </script>
 </body>
 </html>
