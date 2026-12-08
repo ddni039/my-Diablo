@@ -1,0 +1,5 @@
+body { font-family: -apple-system, "PingFang TC", sans-serif;
+       max-width: 680px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #222; }
+nav { display: flex; gap: 16px; margin-bottom: 40px; }
+nav a { color: #555; text-decoration: none; }
+nav a:hover { color: #000; text-decoration: underline; }
