@@ -2,6 +2,8 @@
   "name": "my-diablo",
   "main": "src/index.js",
   "compatibility_date": "2025-01-01",
+  // 部署前先打包出 dist/，不依賴 Cloudflare 後台的 Build command 設定
+  "build": { "command": "npm run build" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
