@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://my-site.bbni039.workers.dev/sitemap.xml
+Sitemap: https://my-diablo.bbni039.workers.dev/sitemap.xml
