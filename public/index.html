@@ -45,11 +45,29 @@
     <section id="live" class="section">
       <h2>即時資訊</h2>
       <div class="grid">
-        <div class="card timer"><div class="label">世界 Boss</div><div class="count">--:--:--</div><div class="when muted">倒數即將開放</div></div>
-        <div class="card timer"><div class="label">軍團事件</div><div class="count">--:--:--</div><div class="when muted">倒數即將開放</div></div>
-        <div class="card timer"><div class="label">地獄浪潮</div><div class="count">--:--:--</div><div class="when muted">倒數即將開放</div></div>
+        <div class="card timer"><div class="label">世界 Boss</div><div class="count" id="boss-count">--:--:--</div><div class="when muted" id="boss-when"></div></div>
+        <div class="card timer"><div class="label">軍團事件</div><div class="count" id="legion-count">--:--:--</div><div class="when muted" id="legion-when"></div></div>
+        <div class="card timer"><div class="label" id="helltide-label">地獄浪潮</div><div class="count" id="helltide-count">--:--:--</div><div class="when muted" id="helltide-when"></div></div>
       </div>
     </section>
+    <script type="module">
+      import { nextWorldBoss, nextLegion, helltide, formatCountdown } from "/js/timers.js";
+      const $ = id => document.getElementById(id);
+      const clock = t => new Date(t).toLocaleString("zh-TW", { month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false });
+      function tick() {
+        const now = Date.now();
+        const boss = nextWorldBoss(now), legion = nextLegion(now), tide = helltide(now);
+        $("boss-count").textContent = formatCountdown(boss.at - now);
+        $("boss-when").textContent = `${boss.name}・${clock(boss.at)} 出現`;
+        $("legion-count").textContent = formatCountdown(legion - now);
+        $("legion-when").textContent = `${clock(legion)} 開始`;
+        $("helltide-label").textContent = tide.active ? "地獄浪潮・進行中" : "地獄浪潮・下一場";
+        $("helltide-count").textContent = formatCountdown(tide.at - now);
+        $("helltide-when").textContent = `${clock(tide.at)} ${tide.active ? "結束" : "開始"}`;
+      }
+      tick();
+      setInterval(tick, 1000);
+    </script>
 
     <section id="data" class="section">
       <h2>資料庫</h2>
