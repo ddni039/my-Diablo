@@ -9,14 +9,14 @@
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
-  <nav><a href="/">首頁</a><a href="/about">關於我</a><a href="/guestbook">留言板</a></nav>
+  <nav><a href="/">首頁</a><a href="/about">關於我</a><a href="/guestbook" aria-current="page">留言板</a></nav>
   <h1>留言板</h1>
 
   <form id="form">
-    <p><input name="name" placeholder="你的名字" maxlength="30" required></p>
-    <p><textarea name="body" placeholder="想說的話" maxlength="500" rows="4" required></textarea></p>
+    <p><label for="name">名字</label><input id="name" name="name" placeholder="例如：小明" maxlength="30" required></p>
+    <p><label for="body">留言</label><textarea id="body" name="body" placeholder="想說的話（最多 500 字）" maxlength="500" rows="4" required></textarea></p>
     <div class="cf-turnstile" data-sitekey="0x4AAAAAAGluoumjaX6NS02p"></div>
-    <p><button>送出</button> <span id="status"></span></p>
+    <p><button>送出</button> <span id="status" aria-live="polite"></span></p>
   </form>
 
   <ul id="list"></ul>
@@ -40,22 +40,30 @@
       e.preventDefault();
       const fd = new FormData(form);
       status.textContent = "送出中…";
-      const res = await fetch("/api/messages", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: fd.get("name"),
-          body: fd.get("body"),
-          token: fd.get("cf-turnstile-response")
-        })
-      });
-      const data = await res.json();
-      status.textContent = data.ok ? "已送出！" : data.error;
-      if (data.ok) {
-        form.reset(); load();
-        if (window.gtag) gtag("event", "guestbook_submit");
+      const button = form.querySelector("button");
+      button.disabled = true; // 避免連按重複送出
+      try {
+        const res = await fetch("/api/messages", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: fd.get("name"),
+            body: fd.get("body"),
+            token: fd.get("cf-turnstile-response")
+          })
+        });
+        const data = await res.json();
+        status.textContent = data.ok ? "已送出！" : data.error;
+        if (data.ok) {
+          form.reset(); load();
+          if (window.gtag) gtag("event", "guestbook_submit");
+        }
+      } catch {
+        status.textContent = "送出失敗，請檢查網路後再試一次";
+      } finally {
+        button.disabled = false;
+        turnstile.reset();
       }
-      turnstile.reset();
     });
 
     load();
