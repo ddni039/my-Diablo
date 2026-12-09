@@ -1,53 +1,90 @@
-/* 設計參考 UI UX Pro Max：科技感深色底、青色＋紫色霓虹重點色 */
+/* 暗黑風：焦黑石牆、骨白文字、暗金強調、血紅只當底色與線條（對比度見 docs/plans/2026-12-09-d4-redesign.md） */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+TC:wght@600;700&display=swap');
+
 :root {
-  --bg: #0f172a; --card: #1b2336; --fg: #f8fafc; --muted: #94a3b8;
-  --border: #334155; --accent: #22d3ee; --accent-hover: #67e8f9; --accent-2: #a78bfa; --on-accent: #0f172a;
+  --bg: #0d0b0a; --card: #17120f; --card-hi: #1f1813;
+  --fg: #e8dcc4; --muted: #a89a85; --gold: #c9a25a; --gold-hi: #e2c07c;
+  --blood: #b3261e; --blood-hi: #d0352b;
+  --border: #3a2c1f; --border-gold: rgb(201 162 90 / .35);
+  --rare-unique: #d4a04c; --rare-legendary: #e8892e; --rare-mythic: #b48ae6;
+  --font-title: "Cinzel", "Noto Serif TC", "Songti TC", serif;
+  --font-body: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
 }
 * { box-sizing: border-box; }
 body {
-  margin: 0 auto; max-width: 720px; padding: 32px 20px 64px;
-  font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
-  font-size: 16px; line-height: 1.7; color: var(--fg);
-  /* 淡淡的格線背景 */
+  margin: 0; min-height: 100dvh;
+  font-family: var(--font-body); font-size: 16px; line-height: 1.7; color: var(--fg);
+  /* 淡淡的石紋：上方血色光暈、下方暗金光暈、細斜紋 */
   background-color: var(--bg);
-  background-image: linear-gradient(rgb(34 211 238 / .05) 1px, transparent 1px),
-                    linear-gradient(90deg, rgb(34 211 238 / .05) 1px, transparent 1px);
-  background-size: 40px 40px;
+  background-image:
+    radial-gradient(ellipse at 50% -10%, rgb(179 38 30 / .18), transparent 60%),
+    radial-gradient(ellipse at 50% 120%, rgb(201 162 90 / .06), transparent 60%),
+    repeating-linear-gradient(45deg, rgb(255 255 255 / .012) 0 2px, transparent 2px 6px);
   background-attachment: fixed;
 }
-h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.3; margin: 0 0 16px;
-     background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 64px; }
+.prose { max-width: 720px; }
+h1, h2, h3 { font-family: var(--font-title); color: var(--gold); line-height: 1.3; letter-spacing: .02em; }
+h1 { font-size: clamp(28px, 6vw, 44px); margin: 0 0 16px; }
+h2 { font-size: 24px; margin: 0 0 16px; }
+h3 { font-size: 18px; margin: 0 0 8px; }
 p { margin: 0 0 16px; }
-a { color: var(--accent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+a { color: var(--gold); }
+a:hover { color: var(--gold-hi); }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; border-radius: 2px; }
+.muted { color: var(--muted); }
 
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 48px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
-nav a { padding: 8px 14px; border-radius: 999px; color: var(--muted); text-decoration: none; transition: background-color .2s, color .2s; }
-nav a:hover { background: var(--card); color: var(--fg); }
-nav a[aria-current="page"] { background: var(--accent); color: var(--on-accent); font-weight: 600; box-shadow: 0 0 16px rgb(34 211 238 / .4); }
+/* 頂部選單 */
+.topbar { border-bottom: 1px solid var(--border); background: rgb(13 11 10 / .85); }
+.topbar-inner { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.brand { font-family: "Cinzel", serif; font-weight: 700; font-size: 20px; letter-spacing: .12em; color: var(--gold); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { padding: 8px 12px; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+nav a:hover { color: var(--fg); }
+nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--blood); }
 
-/* 首頁：文字＋貓咪 */
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.hero p { color: var(--muted); }
-.hero .visitors { display: inline-block; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); }
-.visitors strong { color: var(--accent); font-variant-numeric: tabular-nums; }
-.cat { flex-shrink: 0; width: 180px; height: auto; }
-@media (max-width: 560px) { .hero { flex-direction: column-reverse; align-items: flex-start; } .cat { width: 140px; } }
+/* 標題兩側裝飾線 */
+.ornament { display: flex; align-items: center; gap: 16px; }
+.ornament::before, .ornament::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.ornament::after { transform: scaleX(-1); }
+
+/* 首頁主視覺 */
+.hero { text-align: center; padding: 48px 0 40px; }
+.hero h1 { margin-bottom: 8px; }
+.season { display: inline-block; padding: 4px 16px; color: var(--fg); border: 1px solid var(--border-gold); background: rgb(179 38 30 / .25); font-family: var(--font-title); letter-spacing: .08em; }
+
+.section { margin-top: 48px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+/* 卡片：暗褐石＋內側暗金細框，滑過發出微光 */
+.card { position: relative; display: block; padding: 20px; color: var(--fg); text-decoration: none; background: linear-gradient(180deg, var(--card-hi), var(--card)); border: 1px solid var(--border); transition: border-color .2s, box-shadow .2s; }
+.card::before { content: ""; position: absolute; inset: 4px; border: 1px solid var(--border-gold); pointer-events: none; }
+a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / .18); color: var(--fg); }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.card .tag { position: absolute; top: 12px; right: 12px; font-size: 13px; color: var(--muted); }
+
+/* 倒數卡 */
+.timer .label { font-family: var(--font-title); color: var(--gold); }
+.timer .count { font-size: 36px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .04em; margin: 4px 0; }
+.timer .when { font-size: 14px; }
+
+.site-footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; }
+.visitors strong { color: var(--gold); font-variant-numeric: tabular-nums; }
 
 /* 留言板表單 */
-form { display: grid; gap: 16px; padding: 24px; margin-bottom: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+form { display: grid; gap: 16px; padding: 24px; margin-bottom: 32px; background: var(--card); border: 1px solid var(--border); }
 form p { margin: 0; }
-label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
-input, textarea { width: 100%; padding: 10px 12px; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
-input::placeholder, textarea::placeholder { color: #64748b; }
-input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgb(34 211 238 / .25); }
-button { min-height: 44px; padding: 10px 24px; font: inherit; font-weight: 600; color: var(--on-accent); background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; transition: background-color .2s, box-shadow .2s; }
-button:hover { background: var(--accent-hover); box-shadow: 0 0 16px rgb(34 211 238 / .5); }
+label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: var(--gold); }
+input, textarea { width: 100%; padding: 10px 12px; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 2px; }
+input::placeholder, textarea::placeholder { color: #7a6e5f; }
+input:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgb(201 162 90 / .2); }
+button { min-height: 44px; padding: 10px 28px; font: inherit; font-weight: 600; color: var(--fg); background: var(--blood); border: 1px solid var(--gold); border-radius: 2px; cursor: pointer; transition: background-color .2s, box-shadow .2s; }
+button:hover { background: var(--blood-hi); box-shadow: 0 0 16px rgb(179 38 30 / .5); }
 button:disabled { opacity: .5; cursor: not-allowed; }
 #status { margin-left: 12px; font-size: 14px; color: var(--muted); }
 
 /* 留言列表 */
 #list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
-#list li { padding: 16px 20px; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent-2); border-radius: 12px; overflow-wrap: anywhere; }
+#list li { padding: 16px 20px; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--blood); overflow-wrap: anywhere; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

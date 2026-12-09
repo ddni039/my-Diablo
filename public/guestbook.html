@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>留言板｜我的網站</title>
+  <title>留言板｜My-Diablo</title>
   <meta name="description" content="歡迎在留言板留下你想說的話。">
   <link rel="icon" href="/img/cat.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="我的網站">
-  <meta property="og:title" content="留言板｜我的網站">
+  <meta property="og:site_name" content="My-Diablo">
+  <meta property="og:title" content="留言板｜My-Diablo">
   <meta property="og:description" content="歡迎在留言板留下你想說的話。">
   <meta property="og:url" content="https://my-diablo.bbni039.workers.dev/guestbook">
   <meta property="og:image" content="https://my-diablo.bbni039.workers.dev/img/og.png">
@@ -21,7 +21,21 @@
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
-  <nav><a href="/">首頁</a><a href="/about">關於我</a><a href="/guestbook" aria-current="page">留言板</a></nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">MY-DIABLO</a>
+      <nav>
+        <a href="/">首頁</a>
+        <a href="/#live">即時</a>
+        <a href="/#data">資料庫</a>
+        <a href="/#tools">工具</a>
+        <a href="https://news.blizzard.com/zh-tw/diablo4" target="_blank" rel="noopener">官方新聞</a>
+        <a href="/guestbook" aria-current="page">留言板</a>
+        <a href="/about">關於</a>
+      </nav>
+    </div>
+  </header>
+  <main class="prose">
   <h1>留言板</h1>
 
   <form id="form">
@@ -32,6 +46,7 @@
   </form>
 
   <ul id="list"></ul>
+  </main>
 
   <script>
     const form = document.getElementById("form");
