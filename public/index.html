@@ -4,6 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>首頁｜我的網站</title>
+  <meta name="description" content="用 GitHub + Cloudflare Workers 架設的練習網站，有關於我和留言板。">
+  <link rel="icon" href="/img/cat.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="我的網站">
+  <meta property="og:title" content="我的網站">
+  <meta property="og:description" content="用 GitHub + Cloudflare Workers 架設的練習網站，有關於我和留言板。">
+  <meta property="og:url" content="https://my-site.bbni039.workers.dev/">
+  <meta property="og:image" content="https://my-site.bbni039.workers.dev/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/css/style.css">
   <script src="/js/ga.js"></script>
 </head>
@@ -18,6 +30,7 @@
       <h1>哈囉，這是我的網站</h1>
       <p>用 GitHub + Cloudflare Workers 架設。</p>
       <p id="greet">載入中…</p>
+      <p class="visitors">累計訪客 <strong id="visitors">…</strong> 人</p>
     </div>
     <img class="cat" src="/img/cat.svg" alt="霓虹線條貓咪" width="200" height="200">
   </section>
@@ -27,6 +40,15 @@
       .then(d => {
         document.getElementById("greet").textContent =
           `${d.message}（你來自 ${d.country}）`;
+      });
+
+    // 第一次來的瀏覽器才加一，重新整理不重複算
+    const isNew = !localStorage.getItem("visited");
+    fetch("/api/visitors", { method: isNew ? "POST" : "GET" })
+      .then(r => r.json())
+      .then(d => {
+        document.getElementById("visitors").textContent = d.visitors.toLocaleString();
+        if (isNew) localStorage.setItem("visited", "1");
       });
   </script>
 </body>

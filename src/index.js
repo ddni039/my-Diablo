@@ -23,6 +23,19 @@ export default {
       });
     }
 
+    // 訪客人數：POST 加一、GET 只讀；同一個瀏覽器只 POST 一次（前端用 localStorage 記住）
+    if (url.pathname === "/api/visitors") {
+      // ponytail: 表格在這裡自動建立，省掉一次手動建表；人數有人刻意灌就會灌，要防就改成依 IP 去重
+      await env.DB.prepare("CREATE TABLE IF NOT EXISTS counters (name TEXT PRIMARY KEY, value INTEGER NOT NULL DEFAULT 0)").run();
+      if (request.method === "POST") {
+        await env.DB
+          .prepare("INSERT INTO counters (name, value) VALUES ('visitors', 1) ON CONFLICT(name) DO UPDATE SET value = value + 1")
+          .run();
+      }
+      const row = await env.DB.prepare("SELECT value FROM counters WHERE name = 'visitors'").first();
+      return Response.json({ visitors: row?.value ?? 0 });
+    }
+
     // 讀取留言
     if (url.pathname === "/api/messages" && request.method === "GET") {
       const { results } = await env.DB
