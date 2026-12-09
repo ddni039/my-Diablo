@@ -1,0 +1,19 @@
+import { createApp } from "vue";
+import { createRouter, createWebHistory } from "vue-router";
+import App from "./App.vue";
+import Home from "./pages/Home.vue";
+import "./style.css";
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes: [
+    { path: "/", component: Home, meta: { title: "My-Diablo｜庇護之地資料站" } },
+    { path: "/guestbook", component: () => import("./pages/Guestbook.vue"), meta: { title: "留言板｜My-Diablo" } },
+    { path: "/about", component: () => import("./pages/About.vue"), meta: { title: "關於本站｜My-Diablo" } },
+    { path: "/:path(.*)*", component: () => import("./pages/NotFound.vue"), meta: { title: "找不到頁面｜My-Diablo" } }
+  ],
+  scrollBehavior: to => (to.hash ? { el: to.hash, behavior: "smooth" } : { top: 0 })
+});
+router.afterEach(to => { document.title = to.meta.title; });
+
+createApp(App).use(router).mount("#app");

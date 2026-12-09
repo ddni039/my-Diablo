@@ -1,6 +1,6 @@
 // 執行：node test/timers.test.mjs（對照 2026-12-09 16:03 台北時間實際看到的時程）
 import assert from "node:assert/strict";
-import { nextWorldBoss, nextLegion, helltide, formatCountdown } from "../public/js/timers.js";
+import { nextWorldBoss, nextLegion, helltide, formatCountdown } from "../web/src/timers.js";
 
 const now = Date.UTC(2026, 11, 9, 8, 3);
 assert.deepEqual(nextWorldBoss(now), { at: Date.UTC(2026, 11, 9, 9, 30), name: "Ashava" });
