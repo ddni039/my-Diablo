@@ -1,4 +1,4 @@
-const GA_ID = "G-AB12CD34EF"; // ← 換成你的評估 ID
+const GA_ID = "G-2J2WRLPERR";
 
 // 載入 Google 的追蹤程式
 const s = document.createElement("script");
