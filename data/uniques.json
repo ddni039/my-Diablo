@@ -1,0 +1,3913 @@
+{
+ "season": "S16",
+ "source": "DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）",
+ "items": [
+  {
+   "id": "glaive-unique-spiritborn-014-x1",
+   "name": "Nesekem, the Herald",
+   "name_en": "Nesekem, the Herald",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Glaive",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Every 2 seconds, you randomly mark a Nearby enemy. Marked enemies are Vulnerable, and your attacks against them are guaranteed to Critically Strike.\r\n\r\nHitting a marked enemy 10 times clears the mark from them."
+  },
+  {
+   "id": "helm-unique-generic-001",
+   "name": "Andariel's Visage",
+   "name_en": "Andariel's Visage",
+   "rarity": "mythic",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "Lucky Hit: Up to a 20% chance to trigger a poison nova that deals 40% of the damage dealt over 5 seconds to enemies in the area."
+  },
+  {
+   "id": "helm-unique-generic-002",
+   "name": "Harlequin Crest",
+   "name_en": "Harlequin Crest",
+   "rarity": "mythic",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "Gain +6 Rank to all Skills."
+  },
+  {
+   "id": "helm-unique-generic-004",
+   "name": "Heir of Perdition",
+   "name_en": "Heir of Perdition",
+   "rarity": "mythic",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "Succumb to hatred and earn Mother's Favor. Slaughtering enemies briefly steals +15% Critical Strike Chance from surrounding allies with Mother's Favor.\r\nMother's Favor always grants you 15%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-generic-100",
+   "name": "Melted Heart of Selig",
+   "name_en": "Melted Heart of Selig",
+   "rarity": "mythic",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "Damage is dealt to your Primary Resource before Life and damage taken this way is drastically reduced.\r\n\r\nYour Primary Resource is doubled but Maximum Life is reduced by 75%."
+  },
+  {
+   "id": "ring-unique-generic-101",
+   "name": "Ring of Starless Skies",
+   "name_en": "Ring of Starless Skies",
+   "rarity": "mythic",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "Spending your Primary Resource reduces the Resource cost of your Skills and increases your damage by 10%[x] for 3 seconds, up to 50%[x]."
+  },
+  {
+   "id": "chest-unique-generic-103",
+   "name": "Shroud of False Death",
+   "name_en": "Shroud of False Death",
+   "rarity": "mythic",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [],
+   "description": "When you would be dealt fatal damage, instead you Heal to full Life, gain a Barrier for 100% of your Maximum Life for 3 seconds, and Knock Back Close enemies. This power is disabled once used until you return to town."
+  },
+  {
+   "id": "chest-unique-generic-127",
+   "name": "Tyrael's Might",
+   "name_en": "Tyrael's Might",
+   "rarity": "mythic",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [],
+   "description": "Gain 20% Damage Reduction. While at full Life, your Skills unleash a divine barrage dealing # damage."
+  },
+  {
+   "id": "2hsword-unique-generic-001",
+   "name": "The Grandfather",
+   "name_en": "The Grandfather",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Sword2H",
+   "classes": [
+    "barbarian",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Increases your Critical Strike Damage by 120%[x]."
+  },
+  {
+   "id": "2hpolearm-unique-generic-001",
+   "name": "Shattered Vow",
+   "name_en": "Shattered Vow",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Polearm",
+   "classes": [
+    "druid",
+    "barbarian",
+    "spiritborn"
+   ],
+   "description": "Enemies afflicted by more Damage over Time than remaining Life are Executed."
+  },
+  {
+   "id": "2hstaff-unique-generic-100",
+   "name": "Ahavarion, Spear of Lycander",
+   "name_en": "Ahavarion, Spear of Lycander",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer",
+    "druid"
+   ],
+   "description": "Gain a random Shrine effect for 20 seconds after killing an Elite enemy. Can only occur once every 30 seconds."
+  },
+  {
+   "id": "1hsword-unique-generic-001",
+   "name": "Doombringer",
+   "name_en": "Doombringer",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Lucky Hit: Up to a 40% chance to deal # Shadow damage to surrounding enemies and reduce their damage dealt by 25% for 5 seconds."
+  },
+  {
+   "id": "1hsword-unique-generic-002",
+   "name": "El'Druin, Sword of Justice",
+   "name_en": "El'Druin, Sword of Justice",
+   "rarity": "mythic",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Your attacks condemn enemies. When they become Injured, they are smote for # Holy damage for each time they were condemned, up to 100 times."
+  },
+  {
+   "id": "boots-unique-barb-100",
+   "name": "100,000 Steps",
+   "name_en": "100,000 Steps",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Ground Stomp's damage is increased by 20.0–1000.0%[x] plus an additional amount based on the distance traveled since the last casted Ground Stomp's, up to 80.0–4000.0%[x]."
+  },
+  {
+   "id": "2haxe-unique-barb-001",
+   "name": "Ancients' Oath",
+   "name_en": "Ancients' Oath",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe2H",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Enemies hit by Steel Grasp take 45–1000%[x] increased damage from you for 9 seconds."
+  },
+  {
+   "id": "pants-unique-barb-100",
+   "name": "Arreat's Bearing",
+   "name_en": "Arreat's Bearing",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Your non-Ultimate Skills that summon Ancients will now summon an additional one. Skills that summon Ancients deal 30.0–1000.0%[x] increased damage."
+  },
+  {
+   "id": "gloves-unique-barb-101",
+   "name": "Bane of Ahjad-Den",
+   "name_en": "Bane of Ahjad-Den",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "While channeling Whirlwind, you now periodically hurl out a Mighty Throw that deals 75.0–1000.0%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-barb-100",
+   "name": "Battle Trance",
+   "name_en": "Battle Trance",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Frenzy gains the Barrage Variant for free and can stack 2 additional times. While at maximum stacks, you deal 10–50%[x] increased damage and your other Skills gain +10–+23.3% increased Attack Speed."
+  },
+  {
+   "id": "pants-unique-barb-101",
+   "name": "Chainscourged Mail",
+   "name_en": "Chainscourged Mail",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Casting a damaging Brawling Skill disables it afterwards. When all of these Skills that are on your Action Bar are disabled, they become re-enabled with their Cooldowns refreshed. Brawling Skills you Cast deal 80.0–1000.0%[x] increased damage for each disabled Skill."
+  },
+  {
+   "id": "amulet-unique-barb-103-x2",
+   "name": "Dark Stalker's Medallion",
+   "name_en": "Dark Stalker's Medallion",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Casting a Skill with a Two-Handed Bludgeoning, Two-Handed Slashing, or Dual-Wielded weapon grants 15.0–1000.0%[x] increased damage for 15 seconds.\r\n\r\nWhile all three bonuses are active, you gain +25% Crowd Control Duration and Attack Speed."
+  },
+  {
+   "id": "amulet-unique-barb-102-x2",
+   "name": "Emblem of Staalbreak",
+   "name_en": "Emblem of Staalbreak",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Berserking's damage bonus is increased by +56.7–+1000.0%. While not Healthy, you are always Berserk."
+  },
+  {
+   "id": "2hsword-unique-barb-002",
+   "name": "Fields of Crimson",
+   "name_en": "Fields of Crimson",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword2H",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Rupture's rip deals 37.5–1000% of the total Bleeding damage on an enemy instantly, removing all Bleeding damage from them."
+  },
+  {
+   "id": "gloves-unique-barb-001",
+   "name": "Gohr's Devastating Grips",
+   "name_en": "Gohr's Devastating Grips",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Whirlwind deals 75–1000% increased damage and pulls enemies to you every 2 seconds."
+  },
+  {
+   "id": "2hmace-unique-barb-001",
+   "name": "Hellhammer",
+   "name_en": "Hellhammer",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Upheaval gains the Iron Burst Variant for free and deals 60.0–1000.0%[x] increased damage."
+  },
+  {
+   "id": "boots-unique-barb-101",
+   "name": "Hooves of the Mountain God",
+   "name_en": "Hooves of the Mountain God",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Casting a Basic Skill while at Maximum Fury causes your Fury to increasingly Drain until you run out, during which your Basic skills now cleave dealing 10–45%[x] increased damage."
+  },
+  {
+   "id": "chest-unique-barb-101",
+   "name": "Mantle of Mountain's Fury",
+   "name_en": "Mantle of Mountain's Fury",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Casting Hammer of the Ancients on an Earthquake explodes for their total damage and are consumed, and also causes your Hammer of the Ancients to deal 60.00–1000.00%[x] increased damage for 5 seconds."
+  },
+  {
+   "id": "gloves-unique-barb-102-x2",
+   "name": "Might of Qual-Kehk",
+   "name_en": "Might of Qual-Kehk",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Mighty Throw now gains multiplicative damage instead of cooldown from Cooldown Reduction at 75.0–1000.0% effectiveness."
+  },
+  {
+   "id": "amulet-unique-barb-104-x2",
+   "name": "Nomad's Longing Heart",
+   "name_en": "Nomad's Longing Heart",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Core Skills deal 30.0–1000.0%[x] increased damage, but cost 25%[x] more Fury. The damage is doubled against Injured and Healthy enemies."
+  },
+  {
+   "id": "2hmace-unique-barb-100",
+   "name": "Overkill",
+   "name_en": "Overkill",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Death Blow gains all Upgrades for free and deals 60.0–1000.0%[x] increased damage."
+  },
+  {
+   "id": "chest-unique-barb-100",
+   "name": "Rage of Harrogath",
+   "name_en": "Rage of Harrogath",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Inflicting Damage Over Time on an enemy has up to a 10–45% chance to reduce the Cooldowns of your Skills by 0.5 seconds."
+  },
+  {
+   "id": "1hsword-unique-barb-101",
+   "name": "Ramaladni's Magnum Opus",
+   "name_en": "Ramaladni's Magnum Opus",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Skills deal 0.35–1000.00%[x] increased damage per point of Fury you have, but 7% Fury Drains per second while in combat."
+  },
+  {
+   "id": "ring-unique-barb-100",
+   "name": "Ring of Red Furor",
+   "name_en": "Ring of Red Furor",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "After spending 30 Fury within 5 seconds, your next non-Channeled Core or Weapon Mastery Skill Cast within 5 seconds is a guaranteed Critical Strike and deals 10–50%[x] bonus Critical Strike Damage. Excess Fury grants 1%[x] additional bonus."
+  },
+  {
+   "id": "ring-unique-barb-101",
+   "name": "Ring of the Ravenous",
+   "name_en": "Ring of the Ravenous",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Rend's duration is increased by 6.0–10.0 seconds and deals 60.0–1000.0%[x] increased damage. \r\n\r\nDamaging enemies with your Brawling Skills applies 1 stacks of Rend's Bleed. This can only affect each enemy once every 0.5 seconds."
+  },
+  {
+   "id": "1hsword-unique-barb-103",
+   "name": "Sabre of Tsasgal",
+   "name_en": "Sabre of Tsasgal",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "You gain 3.0–10.0%[x] increased damage for each damaging Skill you have equipped, and an additional 6.0–20.0%[x] for 15 seconds when each of those Skills are used."
+  },
+  {
+   "id": "amulet-unique-barb-105-x2",
+   "name": "The Open Eye of Gorgorra",
+   "name_en": "The Open Eye of Gorgorra",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "When inflicting Damage Over Time, you have a chance equal to your Critical Strike Chance to increase the damage amount by 75.0–1000.0%[x]."
+  },
+  {
+   "id": "chest-unique-barb-102-x2",
+   "name": "The Relentless Heart",
+   "name_en": "The Relentless Heart",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Hammer of the Ancients deals 22.5–1000.0%[x] increased damage on consecutive hits to the same target. This stacks up to 3 times."
+  },
+  {
+   "id": "s05-bsk-1hsword-unique-barbarian-001",
+   "name": "The Third Blade",
+   "name_en": "The Third Blade",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Your Weapon Mastery Skills are now also Core Skills that have 100% Cooldown Reduction but cost Fury, dealing 10–140% of normal damage."
+  },
+  {
+   "id": "helm-unique-barb-100",
+   "name": "Tuskhelm of Joritz the Mighty",
+   "name_en": "Tuskhelm of Joritz the Mighty",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "When you gain Berserking while already Berserk, you become more enraged granting 10–40%[x] increased damage, 6 Fury per second, and 10% Cooldown Reduction."
+  },
+  {
+   "id": "gloves-unique-barb-100",
+   "name": "Twin Strikes",
+   "name_en": "Twin Strikes",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Double Swing's initial sweep deals 45.0–1000.0%[x] increased damage and applies Vulnerable. Subsequent swings deals 90.0–2000.0%[x] increased damage and grants Berserking for 3 seconds."
+  },
+  {
+   "id": "helm-unique-barb-101-x1",
+   "name": "Ugly Bastard Helm",
+   "name_en": "Ugly Bastard Helm",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "While Wrath of the Berserker is active, you deal 45–1000%[x] increased Fire damage."
+  },
+  {
+   "id": "amulet-unique-barb-101",
+   "name": "Unbroken Chain",
+   "name_en": "Unbroken Chain",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "barbarian"
+   ],
+   "description": "Swapping weapons increases the damage of Iron Maelstrom by 25.0–1000.0%[x] for 5 seconds, stacking up to 3 times."
+  },
+  {
+   "id": "ring-unique-druid-04-x2",
+   "name": "Accord of the Wilds",
+   "name_en": "Accord of the Wilds",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Your Companion Skills each gain 1 additional companions and deal 40–1000%[x] bonus damage.\r\n\r\nGain the Passive Effect of Ravens, Wolves and Poison Creeper for free."
+  },
+  {
+   "id": "ring-unique-druid-100",
+   "name": "Airidah's Inexorable Will",
+   "name_en": "Airidah's Inexorable Will",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Storm Strike chains to twice as many targets and gains 30–300%[x] bonus damage."
+  },
+  {
+   "id": "helm-unique-druid-101-x2",
+   "name": "Autumnal Crown",
+   "name_en": "Autumnal Crown",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "Wind Shear now deals # Poisoning damage over 4 seconds.\r\n\r\nLucky Hit: Wind Shear has up to a 20.0% chance to restore 100 Spirit."
+  },
+  {
+   "id": "gloves-unique-druid-01-x2",
+   "name": "Dark Howl",
+   "name_en": "Dark Howl",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "druid"
+   ],
+   "description": "Debilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by 60–1000%[x] while in Werewolf form for the duration."
+  },
+  {
+   "id": "ring-unique-druid-01-x2",
+   "name": "Dirge of Airidah",
+   "name_en": "Dirge of Airidah",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Storm Skills that you Cast grant 1 Spirit and deal 25–1000%[x] bonus damage. These bonuses are doubled when damaging a Vulnerable, Immobilized or Slowed enemy."
+  },
+  {
+   "id": "amulet-unique-druid-100",
+   "name": "Dolmen Stone",
+   "name_en": "Dolmen Stone",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "druid"
+   ],
+   "description": "Boulder is now a Core Skill that costs 30 Spirit. It deals 75–1000%[x] increased damage and explodes when it expires."
+  },
+  {
+   "id": "ring-unique-druid-101",
+   "name": "Earthbreaker",
+   "name_en": "Earthbreaker",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Casts of Landslide leave behind Tectonic Spikes that deal # Physical damage over 2 seconds.\r\n\r\nSpawning a Landslide pillar within Tectonic Spikes has a 50–1000% chance to spawn two instead."
+  },
+  {
+   "id": "1hmace-unique-druid-001",
+   "name": "Fleshrender",
+   "name_en": "Fleshrender",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace",
+   "classes": [
+    "druid"
+   ],
+   "description": "Tornadoes deal 100–1000%[x] increased damage and when expire, they instead seek back toward you."
+  },
+  {
+   "id": "ring-unique-druid-03-x2",
+   "name": "Fractured Runestone",
+   "name_en": "Fractured Runestone",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Your Earth Skills deal 40–1000%[x] bonus Critical Strike damage. This bonus is increased to 80–2000%[x] with at least 4 stacks of Overpower. You passively gain 2 stacks of Overpower every 10 seconds."
+  },
+  {
+   "id": "ring-unique-druid-06-x2",
+   "name": "Fury of the Wilds",
+   "name_en": "Fury of the Wilds",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "When you Shapeshift into either Werewolf or Werebear form, you gain Berserking for 2–6 seconds. Additionally, Berserking grants 1 stack of Ferocity every 1 second while active.\r\n\r\nBerserking's damage bonus is increased by +10%."
+  },
+  {
+   "id": "helm-unique-druid-102",
+   "name": "Gathlen's Birthright",
+   "name_en": "Gathlen's Birthright",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "Cyclone Armor is automatically triggered once every 5 seconds.\r\n\r\nGain Cyclone Armor's passive and it grants you 20–1000% Damage Reduction if you are Human."
+  },
+  {
+   "id": "2hstaff-unique-druid-001",
+   "name": "Greatstaff of the Crone",
+   "name_en": "Greatstaff of the Crone",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "druid"
+   ],
+   "description": "Claw gains all Variants for free and deals 60–500%[x] increased damage."
+  },
+  {
+   "id": "boots-unique-druid-01-x2",
+   "name": "Greenwalker's Oath",
+   "name_en": "Greenwalker's Oath",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "druid"
+   ],
+   "description": "Poison Creeper gains the Germinate Variant for free and deals 30–1000%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-druid-02-x2",
+   "name": "Greenwalker's Signet",
+   "name_en": "Greenwalker's Signet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Casting or Channeling a Human Skill has a 15% chance to trigger an additional equipped non-Ultimate Human Skill. Human Skills deal 40–1000%[x] bonus damage."
+  },
+  {
+   "id": "chest-unique-druid-97-x2",
+   "name": "Heart of Azgar",
+   "name_en": "Heart of Azgar",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "druid"
+   ],
+   "description": "When you hit at least 1 enemy with Maul, increase its Attack Speed by +3% and damage by 20–500%[x] for 5 seconds, stacking up to 5 times."
+  },
+  {
+   "id": "ring-unique-druid-003",
+   "name": "Hunter's Zenith",
+   "name_en": "Hunter's Zenith",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "When Hurricane ends or after it lasts 10 seconds, an explosion occurs dealing 75–1000%[x] of the total damage dealt by up to 40 hits of Hurricane."
+  },
+  {
+   "id": "1htotem-unique-druid-01-x2",
+   "name": "Ifeh's Dire Totem",
+   "name_en": "Ifeh's Dire Totem",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "OffHandTotem",
+   "classes": [
+    "druid"
+   ],
+   "description": "Grizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain 100–500%[x] Critical Strike Damage, 100–500%[x] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life."
+  },
+  {
+   "id": "chest-unique-druid-003",
+   "name": "Insatiable Fury",
+   "name_en": "Insatiable Fury",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "druid"
+   ],
+   "description": "For 4 seconds after Casting Trample, you may Cast Trample again without incurring the Cooldown. Trample additionally deals 150–2000%[x] bonus damage."
+  },
+  {
+   "id": "boots-unique-druid-101",
+   "name": "Khamsin Steppewalkers",
+   "name_en": "Khamsin Steppewalkers",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "druid"
+   ],
+   "description": "Earthen Bulwark gains the Earthen Shrapnel Variant for free and deals 150–1000%[x] increased damage."
+  },
+  {
+   "id": "pants-unique-druid-002",
+   "name": "Kilt of Blackwing",
+   "name_en": "Kilt of Blackwing",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "druid"
+   ],
+   "description": "Ravens deal 80.0–1000.0%[x] increased damage and Shapeshifting into a different form or activating a Companion Skill Summons a Raven that attacks nearby enemies. Summoning a Raven has a chance to call forth an Unkindness for 10 seconds, increasing the number of Ravens Summoned to 3 for the duration."
+  },
+  {
+   "id": "chest-unique-druid-002",
+   "name": "Mad Wolf's Glee",
+   "name_en": "Mad Wolf's Glee",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "druid"
+   ],
+   "description": "Lacerate has no Cooldown, costs 100 Spirit to cast and deals 80–1000%[x] bonus damage but no longer grants Immunity.\r\n\r\nLacerate is also a Core Skill."
+  },
+  {
+   "id": "amulet-unique-druid-101",
+   "name": "Malefic Crescent",
+   "name_en": "Malefic Crescent",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "druid"
+   ],
+   "description": "Blood Howl is automatically cast when you Shapeshift into a Werewolf and every 4 seconds while in Werewolf form. In addition, you gain 26.7–1000%[x] bonus damage for 4 seconds whenever Blood Howl is triggered."
+  },
+  {
+   "id": "ring-unique-druid-05-x2",
+   "name": "Mark of the Old Wolf",
+   "name_en": "Mark of the Old Wolf",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "• Gain 15–500%[x] bonus Poisoning damage.\r\n• Direct damage from Werewolf Skills gain a bonus equal to 50%[x] of your bonus Poisoning damage, up to 50%[x].\r\n• Poison damage from Werewolf Skills gain a bonus equal to 100%[x] of your bonus Attack Speed and Critical Strike Chance, up to 50%[x]. \r\n\r\nCurrent Direct Damage bonus: #\r\nCurrent Poison Damage bonus: #"
+  },
+  {
+   "id": "ring-unique-druid-07-x2",
+   "name": "Might of the Ursine",
+   "name_en": "Might of the Ursine",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "Gain 7.0–300.0%[x] bonus Werebear damage for each stack of Resolve while in Werebear form. Additionally, you automatically gain 1 stack of Resolve every 1 seconds while in Werebear form."
+  },
+  {
+   "id": "ring-unique-druid-102",
+   "name": "Mjölnic Ryng",
+   "name_en": "Mjölnic Ryng",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "druid"
+   ],
+   "description": "While Cataclysm is active, you gain unlimited Spirit and deal 10–45%[x] increased damage."
+  },
+  {
+   "id": "gloves-unique-druid-95",
+   "name": "New Item [PH]",
+   "name_en": "New Item [PH]",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "druid"
+   ],
+   "description": "Lightning Storm gains 1 additional strike each time it grows and deals 20–500%[x] bonus damage."
+  },
+  {
+   "id": "2hmace-unique-druid-100-x2",
+   "name": "Purified Lightbringer",
+   "name_en": "Purified Lightbringer",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "druid"
+   ],
+   "description": "Pulverize pulls Distant enemies towards you. In addition, Pulverize deals 50–500%[x] bonus damage. This damage bonus is increased to 100–1000%[x] if the target was pulled towards you, is Unstoppable or a Boss."
+  },
+  {
+   "id": "2hmace-unique-druid-100",
+   "name": "Rotting Lightbringer",
+   "name_en": "Rotting Lightbringer",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "druid"
+   ],
+   "description": "Every 10 seconds, Pulverize forms a puddle that deals 200–2000%[x] of its damage as Poisoning damage over 6 seconds.\r\n\r\nPulverizing the puddle splashes an additional 20–2000%[x] of the puddle's total damage within the area and around it."
+  },
+  {
+   "id": "totem-unique-druid-101-x1",
+   "name": "Stone of Vehemen",
+   "name_en": "Stone of Vehemen",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "OffHandTotem",
+   "classes": [
+    "druid"
+   ],
+   "description": "Gain 40%[x] to All Resistances while channeling Stone Burst. Stone Burst's final explosion deals 250–500%[x] bonus damage split between all targets caught in the blast."
+  },
+  {
+   "id": "pants-unique-druid-001",
+   "name": "Storm's Companion",
+   "name_en": "Storm's Companion",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "druid"
+   ],
+   "description": "Your Wolf Companions are infused with the power of the storm, dealing 10–80%[x] increased Lightning damage and gaining the Storm Howl ability. \r\n\r\nWolves is also a Storm Skill."
+  },
+  {
+   "id": "helm-unique-druid-100",
+   "name": "Tempest Roar",
+   "name_en": "Tempest Roar",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "(PH) I need a new design! (Werewolf)"
+  },
+  {
+   "id": "s05-bsk-2hstaff-unique-druid-001",
+   "name": "The Basilisk",
+   "name_en": "The Basilisk",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "druid"
+   ],
+   "description": "Petrified enemies have a +40–+500% increased chance to be Critically Struck and take 30–500%[x] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds."
+  },
+  {
+   "id": "gloves-unique-druid-100",
+   "name": "Unsung Ascetic's Wraps",
+   "name_en": "Unsung Ascetic's Wraps",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "druid"
+   ],
+   "description": "Lightning Storm gains 1 additional strike each time it grows and deals 20–500%[x] bonus damage."
+  },
+  {
+   "id": "helm-unique-druid-101",
+   "name": "Vasily's Prayer",
+   "name_en": "Vasily's Prayer",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "(PH) I need a new design! (Werebear)"
+  },
+  {
+   "id": "1haxe-unique-druid-100",
+   "name": "Waxing Gibbous",
+   "name_en": "Waxing Gibbous",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe",
+   "classes": [
+    "druid"
+   ],
+   "description": "Shred deals 5–45%[x] more damage, and Shred has a 33.0% chance to land an additional strike, up to 4 times."
+  },
+  {
+   "id": "boots-unique-druid-100",
+   "name": "Wildheart Hunger",
+   "name_en": "Wildheart Hunger",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "druid"
+   ],
+   "description": "Rabies spreads 100% faster and deals 10%[x] bonus damage (max 120–300%[x]) each time it spreads. Bosses take maximum bonus damage."
+  },
+  {
+   "id": "helm-unique-druid-100-x2",
+   "name": "Will of Stone",
+   "name_en": "Will of Stone",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "Earth Spike is now a launched as a projectile. Upon impact, the projectile deals # damage to the target and summons 2-4 additional Earth Spikes."
+  },
+  {
+   "id": "gloves-unique-druid-97",
+   "name": "[PH]",
+   "name_en": "[PH]",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "druid"
+   ],
+   "description": "Lightning Storm gains 1 additional strike each time it grows and deals 20–500%[x] bonus damage."
+  },
+  {
+   "id": "gloves-unique-druid-98",
+   "name": "[PH] Gloves Unique Druid 98",
+   "name_en": "[PH] Gloves Unique Druid 98",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "druid"
+   ],
+   "description": "Cataclysm's lightning strikes now prioritize enemies.\r\n\r\nWhile Cataclysm is active, you gain unlimited Spirit and deal 20–40%[x] increased damage."
+  },
+  {
+   "id": "helm-unique-druid-98",
+   "name": "[PH] Helm Unique Druid 98",
+   "name_en": "[PH] Helm Unique Druid 98",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "druid"
+   ],
+   "description": "(PH) I need a new design! (Werewolf)"
+  },
+  {
+   "id": "pants-unique-druid-97",
+   "name": "[PH] Pants Unique Druid 97",
+   "name_en": "[PH] Pants Unique Druid 97",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "druid"
+   ],
+   "description": "Lightning Storm gains 1 additional strike each time it grows and deals 20–500%[x] bonus damage."
+  },
+  {
+   "id": "1hscythe-unique-necro-100",
+   "name": "Black River",
+   "name_en": "Black River",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Scythe",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Corpse Explosion consumes up to 4 additional Corpses around the initial Corpse, gaining 20–120%[x] damage and 40.0–42.0% Size per additional Corpse consumed."
+  },
+  {
+   "id": "chest-unique-necro-101",
+   "name": "Blood Artisan's Cuirass",
+   "name_en": "Blood Artisan's Cuirass",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "When you pick up 3–8 Blood Orbs, a free Bone Spirit is spawned, dealing bonus damage based on your current Life percent."
+  },
+  {
+   "id": "pants-unique-necro-100",
+   "name": "Blood Moon Breeches",
+   "name_en": "Blood Moon Breeches",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Summons have a 5% chance to randomly inflict Decrepify or Iron Maiden when they deal damage.  \r\n\r\nYou gain 10–25% Damage Reduction."
+  },
+  {
+   "id": "boots-unique-necro-102",
+   "name": "Blood Wake",
+   "name_en": "Blood Wake",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Blood Mist casts Corpse Explosion on surrounding Corpses. When Blood Mist detonates a Corpse, its Cooldown is reduced by 1 second and you gain +10–+50% increased Movement Speed for 3 seconds."
+  },
+  {
+   "id": "2hscythe-unique-necro-100",
+   "name": "Bloodless Scream",
+   "name_en": "Bloodless Scream",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Scythe2H",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Darkness Skills Chill enemies for up to 100% and deal 100–1000%[x] increased damage to Frozen enemies and bosses.\r\n\r\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
+  },
+  {
+   "id": "2hscythe-unique-generic-boost-nopowers",
+   "name": "Boost Scythe",
+   "name_en": "Boost Scythe",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Scythe2H",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "This is a test item used for max level boosts."
+  },
+  {
+   "id": "gloves-unique-necro-101",
+   "name": "Cruor's Embrace",
+   "name_en": "Cruor's Embrace",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Casting Blood Surge picks up 4 Blood Orbs around you to expel smaller blood novas, dealing 10–120% of normal damage."
+  },
+  {
+   "id": "gloves-unique-necro-104",
+   "name": "Deathgrip",
+   "name_en": "Deathgrip",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your maximum number of Skeleton Warriors is increased by 1. Skeleton Warriors cleave with their attacks and deal 40–1000%[x] increased damage.\r\n\r\nCommanding them onto a target increases the damage that target takes from your Skeleton Warriors by 40–1000%[x]."
+  },
+  {
+   "id": "helm-unique-necro-100",
+   "name": "Deathless Visage",
+   "name_en": "Deathless Visage",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Critical Strikes with Bone Spear form an echo that bursts, dealing 60–1000%[x] of its normal damage.\r\n\r\nBone Spear deals 10–80%[x] increased Critical Strike Damage."
+  },
+  {
+   "id": "amulet-unique-necro-100",
+   "name": "Deathspeaker's Pendant",
+   "name_en": "Deathspeaker's Pendant",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Blood Surge casts a mini nova on your Minions, dealing # damage. Damage is increased by 10% per target drained by the initial cast, up to 50%."
+  },
+  {
+   "id": "amulet-unique-necro-101",
+   "name": "Ebonpiercer",
+   "name_en": "Ebonpiercer",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Blight also shoots 4 smaller piercing projectiles, each dealing 10–40% of Blight's defiled area damage."
+  },
+  {
+   "id": "2hscythe-unique-af-001",
+   "name": "Eggcecutioner",
+   "name_en": "Eggcecutioner",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Scythe2H",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Slain enemies have a chance to lay an egg."
+  },
+  {
+   "id": "1hfocus-unique-necro-100",
+   "name": "Gospel of the Devotee",
+   "name_en": "Gospel of the Devotee",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "FocusBookOffHand",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Basic Skills gain all Upgrades for free. Damaging an enemy with a Basic Skill causes them to take 40–1000%[x] increased damage from your Basic Skills for 10 seconds."
+  },
+  {
+   "id": "gloves-unique-necro-105",
+   "name": "Gravewalker's Hand",
+   "name_en": "Gravewalker's Hand",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Essence Generation is increased by 10–30%. Your Bone Skills deal 0.5%[x] increased damage for each point of Essence you have when Cast, up to 10–60%[x]."
+  },
+  {
+   "id": "boots-unique-necro-100",
+   "name": "Greaves of the Empty Tomb",
+   "name_en": "Greaves of the Empty Tomb",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Sever leaves behind Desecrated Ground that deals # Corrupting damage over 2 seconds."
+  },
+  {
+   "id": "gloves-unique-necro-103",
+   "name": "Hangman's Hand",
+   "name_en": "Hangman's Hand",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Sever deals 35–500%[x] increased damage and sends out 1 additional specter to attack a nearby enemy."
+  },
+  {
+   "id": "gloves-unique-necro-100",
+   "name": "Howl from Below",
+   "name_en": "Howl from Below",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Instead of detonating immediately, Corpse Explosion now Summons a Volatile Skeleton that charges at a random enemy and explodes. \r\n\r\nCorpse Explosion deals 10–70%[x] increased damage."
+  },
+  {
+   "id": "pants-unique-necro-102",
+   "name": "Indira's Memory",
+   "name_en": "Indira's Memory",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Blood Wave is additionally a Bone Skill. It spawns a Bone Prison at its end point and increases your Blood Skill damage by 20–40%[x] for 8 seconds when Cast.\r\n\r\nAll Bone Spears are additionally Blood Skills. Your Bone Spears consume a Corpse to launch another Bone Spear and drain 10% of your Maximum Life."
+  },
+  {
+   "id": "pants-unique-necro-101",
+   "name": "Kessime's Legacy",
+   "name_en": "Kessime's Legacy",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Blood Wave now forms a wave on each side of you. Both waves converge at your feet, Pulling In all surrounding enemies and exploding for # damage."
+  },
+  {
+   "id": "1hshield-unique-necro-100",
+   "name": "Lidless Wall",
+   "name_en": "Lidless Wall",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Lucky Hit: While you have an active Bone Storm, hitting an enemy has up to a 10–35% chance to spawn a Bone Storm around their location. \r\n\r\nEach Sacrifice bonus increases this chance by 25% and allows you to spawn 1 additional Bone Storm. Each active Bone Storm grants 30%[x] Critical Strike Damage, up to 150%[x]."
+  },
+  {
+   "id": "1hmace-unique-necro-100",
+   "name": "Mace of King Leoric",
+   "name_en": "Mace of King Leoric",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Golem will consume one of your Skeleton Mages or Skeleton Warriors every 8 seconds, healing to full Life and gaining 10–100%[x] increased damage for 10 seconds."
+  },
+  {
+   "id": "chest-unique-necro-100",
+   "name": "Mutilator Plate",
+   "name_en": "Mutilator Plate",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "You are Blood Lanced, and when Blood Lance would deal damage to you, it instead Fortifies you for 5% of your Maximum Life and has a 10% chance to form a Blood Orb.\r\n\r\nBlood Lance deals 100%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-necro-102",
+   "name": "Omen of Pain",
+   "name_en": "Omen of Pain",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "A dark aura surrounds you, inflicting Decrepify and Iron Maiden on enemies around you and increasing your damage to Close enemies by 10.0–1000.0%[x].\r\n\r\nCurses inflicted this way spread to surrounding targets every second."
+  },
+  {
+   "id": "ring-unique-necro-100-x2",
+   "name": "Pact of Bone",
+   "name_en": "Pact of Bone",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Minions gain +5–+30% Attack Speed and Critical Strike Chance.\r\n\r\nWhen one of your Minions die, your other Minions enrage, dealing 5–30%[x] increased damage for 3 seconds."
+  },
+  {
+   "id": "boots-unique-necro-101",
+   "name": "Path of Trag'Oul",
+   "name_en": "Path of Trag'Oul",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Bone Prison traps a larger area and fires 5–30 Bone Splinters at enemies trapped within. \r\n\r\nYour Maximum Essence is increased by 2 for 10 seconds each time these Bone Splinters hit an enemy."
+  },
+  {
+   "id": "amulet-unique-necro-100-x2",
+   "name": "Red Blessing",
+   "name_en": "Red Blessing",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Gain 2 Maximum Overpower. Blood Orbs grant 2 stacks of Overpower.\r\n\r\nYour Blood Skills consume 1 stack of Overpower to deal 2–86.7%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-necro-100",
+   "name": "Ring of Mendeln",
+   "name_en": "Ring of Mendeln",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Every 6th attack from each Minion is empowered, exploding for # Physical damage."
+  },
+  {
+   "id": "ring-unique-necro-101",
+   "name": "Ring of the Sacrilegious Soul",
+   "name_en": "Ring of the Sacrilegious Soul",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Corpse Tendrils gains the effect of every Upgrade and is automatically triggered once every 16 seconds. This timer is reduced by 1.5–20.0 seconds each second while there are corpses by you."
+  },
+  {
+   "id": "2hsword-unique-necro-100",
+   "name": "Sanguivor, Blade of Zir",
+   "name_en": "Sanguivor, Blade of Zir",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword2H",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your Summons' damage afflict enemies with Vampiric Curse. Consuming a Corpse also contributes 3 souls to Vampiric Curse, which can now stack up to 20 souls.\r\n\r\nOnly Army of the Dead can now unleash the souls from Vampiric Curse, causing both Army of the Dead and the souls to deal 10–20%[x] increased damage per soul unleashed."
+  },
+  {
+   "id": "1hshield-unique-necro-101",
+   "name": "The Gloom Ward",
+   "name_en": "The Gloom Ward",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Shadow damage infects enemies with Shadowblight for 2 seconds. Every 6th time an enemy receives Shadow damage from you while they are affected by Shadowblight, they take an additional 100–500%[x] of that damage as Corrupting damage over 4 seconds."
+  },
+  {
+   "id": "gloves-unique-necro-102",
+   "name": "The Hand of Naz",
+   "name_en": "The Hand of Naz",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your maximum number of Skeleton Mages is increased by 1 and they are upgraded to Arch-Mages.\r\n\r\nArch-Mages teleport to safety when attacked and their attacks occasionally shatter on impact, dealing 80–1000%[x] increased damage to the enemy and up to 3 additional targets."
+  },
+  {
+   "id": "s05-bsk-1hdagger-unique-necro-001",
+   "name": "The Mortacrux",
+   "name_en": "The Mortacrux",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Every 8 Corpses you consume, your next base Core Skill is an Ultimate version that deals 10–120%[x] increased damage. \r\n\r\nYou passively consume Corpses around you."
+  },
+  {
+   "id": "helm-unique-necro-101",
+   "name": "The Undercrown",
+   "name_en": "The Undercrown",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Your maximum number of Skeleton Warriors and Skeleton Mages is increased by 4 and your Summon damage is increased by 15.0–1000.0%[x]. \r\n\r\nCommanding Skeleton Warriors also causes Skeleton Mages to focus the same target for 5 seconds."
+  },
+  {
+   "id": "helm-unique-necro-101-x1",
+   "name": "The Unmaker",
+   "name_en": "The Unmaker",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Soulrift's duration is increased by 0.5 seconds for every 30 Essence you spend while it's active, up to 8 seconds. \r\n\r\nSoulrift deals 10–300% of its Shadow damage per second to surrounding enemies for every 30 Essence you gain while it's active."
+  },
+  {
+   "id": "chest-unique-necro-101-x2",
+   "name": "Vengeful Sinew",
+   "name_en": "Vengeful Sinew",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Bone Spirit explodes an additional time, dealing 10–35% of normal damage. \r\n\r\nBone Spirit deals 10–30%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-necro-102",
+   "name": "Will of Rathma",
+   "name_en": "Will of Rathma",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "Vulnerable, Weakened, Crowd Controlled, or Corrupted enemies are Afflicted, taking 60%[x] increased damage from you.\r\n\r\nCurse Skills deal # Shadow damage when applied to Afflicted enemies."
+  },
+  {
+   "id": "helm-unique-necro-95",
+   "name": "[PH] ",
+   "name_en": "[PH] ",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "When you pick up 3–8 Blood Orbs, a free Bone Spirit is spawned, dealing bonus damage based on your current Life percent."
+  },
+  {
+   "id": "helm-unique-necro-98",
+   "name": "[PH] Unique Necro 98",
+   "name_en": "[PH] Unique Necro 98",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "necromancer"
+   ],
+   "description": "When you pick up 3–8 Blood Orbs, a free Bone Spirit is spawned, dealing bonus damage based on your current Life percent."
+  },
+  {
+   "id": "pants-unique-paladin-002",
+   "name": "Arcadia",
+   "name_en": "Arcadia",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Rally converts up to 50% of your Fortified Life into Barrier and grants 15–1000% Damage Reduction. Rally's Cooldown is reduced by 50%."
+  },
+  {
+   "id": "ring-unique-paladin-001",
+   "name": "Argent Veil",
+   "name_en": "Argent Veil",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Arbiter's Evade triggers a random equipped non-Channeled Core Skill for every 2.0 meters traveled. \r\n\r\nCore Skills deal 5–10%[x] increased damage during Arbiter's Evade and for 4 seconds after."
+  },
+  {
+   "id": "1hshield-unique-paladin-002",
+   "name": "Bastion of Sir Matthias",
+   "name_en": "Bastion of Sir Matthias",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Blocking has a 15% chance to retaliate with a Shield Bash. Your Shield Bash damage is increased by 80–1000%[x]."
+  },
+  {
+   "id": "1hshield-unique-paladin-005",
+   "name": "Cathedral's Song",
+   "name_en": "Cathedral's Song",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Consuming Judgement 100 times calls down Spear of the Heavens on a random enemy. Judgement on Bosses counts as 10.\r\n\r\nYour Spear of the Heavens damage is increased by 10–80%[x]."
+  },
+  {
+   "id": "gloves-unique-paladin-003",
+   "name": "Dawnfire",
+   "name_en": "Dawnfire",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Holy Light's passive now deals # Fire Damage every second in a small area around you. Each time an enemy dies within this aura, it increases its damage by 15%[x] and burn area by +10% for 20 seconds, up to 10 times.\r\n\r\nActivating Holy Light Aura refreshes this duration."
+  },
+  {
+   "id": "1hshield-unique-paladin-001",
+   "name": "Gate of the Red Dawn",
+   "name_en": "Gate of the Red Dawn",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Juggernaut Core Skills are empowered, dealing 10–100%[x] increased damage to the first enemy hit and storing the damage dealt to that target, up to 10 times. \r\n\r\nFortress unleashes this stored damage to all enemies within its area."
+  },
+  {
+   "id": "1hsword-unique-paladin-002",
+   "name": "Griswold's Opus",
+   "name_en": "Griswold's Opus",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Dealing direct damage grants 0.80–10.00%[x] increased Critical Strike Damage for each enemy hit within 10 seconds, up to 40–500%[x].\r\n\r\nAt Maximum you gain:\r\n\r\nLucky Hit: Critical Strikes have up to a 50% chance to deal double damage, Heal for 10–130 Life, and refresh the duration of the bonus."
+  },
+  {
+   "id": "1hshield-unique-paladin-004",
+   "name": "Herald of Zakarum",
+   "name_en": "Herald of Zakarum",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Gain 40–1000% increased Strength, Resistance, Armor and Retribution Chance.\r\n\r\nRetribution gains +50% increased Size."
+  },
+  {
+   "id": "1hmace-unique-paladin-001",
+   "name": "Herald's Morningstar",
+   "name_en": "Herald's Morningstar",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Blessed Hammer deals 80–1000%[x] increased damage.\r\n\r\nLucky Hit: Up to a 20% chance to spawn a base Blessed Hammer on the target hit."
+  },
+  {
+   "id": "amulet-unique-paladin-003",
+   "name": "Judgment of Auriel",
+   "name_en": "Judgment of Auriel",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Arbiter of Justice gains all Variants and grants you 0.53–10.00%[x] increased damage and Damage Reduction for each Skill Rank it has while in Arbiter form. This bonus doubles for 30 seconds after Arbiter of Justice lands."
+  },
+  {
+   "id": "helm-unique-paladin-002",
+   "name": "Judicant's Glaivehelm",
+   "name_en": "Judicant's Glaivehelm",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Lucky Hit: Judicator Skills have up to a 10–30% chance to call down a Blessed Spear that carries a Judgement mark and deals Judgement's damage on impact."
+  },
+  {
+   "id": "1hflail-unique-paladin-003",
+   "name": "Light's Rebuke",
+   "name_en": "Light's Rebuke",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Flail",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Enemies impaled by the first strike of Divine Lance take 10–150% increased damage from Divine Lance's subsequent hits."
+  },
+  {
+   "id": "chest-unique-paladin-001",
+   "name": "Mantle of the Grey",
+   "name_en": "Mantle of the Grey",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Juggernaut Oath makes your Juggernaut Skills 25% larger but Consumes up to 16 Resolve, granting # increased Juggernaut Skill damage for each point Consumed."
+  },
+  {
+   "id": "boots-unique-paladin-001",
+   "name": "March of the Stalwart Soul",
+   "name_en": "March of the Stalwart Soul",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Advance deals 100–1000%[x] increased damage, cleaves in an area around you, and travels twice as far."
+  },
+  {
+   "id": "2hsword-unique-paladin-002",
+   "name": "Red Sermon",
+   "name_en": "Red Sermon",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword2H",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Zeal gains the Death or Glory Variant for free and deals 70–1000%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-paladin-002",
+   "name": "Sanctis of Kethamar",
+   "name_en": "Sanctis of Kethamar",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Arbiter form increases Aura Potency by 30% and Wing Strike damage by 10–86.7%[x]"
+  },
+  {
+   "id": "ring-unique-paladin-002",
+   "name": "Seal of the Second Trumpet",
+   "name_en": "Seal of the Second Trumpet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Judgement deals 100–1000%[x] increased damage and has a 33.0% chance to explode twice when using the Judicator Oath."
+  },
+  {
+   "id": "1hflail-unique-paladin-004",
+   "name": "Sunbrand",
+   "name_en": "Sunbrand",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Flail",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Heaven's Fury gains 3 additional rays and deals 10–85% increased damage."
+  },
+  {
+   "id": "2haxe-unique-paladin-001",
+   "name": "Sundered Night",
+   "name_en": "Sundered Night",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe2H",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Casting an Aura Skill triggers a Consecration beneath you. \r\n\r\nYou gain 10–70% Aura Potency while standing in Consecration."
+  },
+  {
+   "id": "1hsword-unique-paladin-001",
+   "name": "Supplication",
+   "name_en": "Supplication",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Brandish unleashes in all directions dealing 10–120%[x] increased damage."
+  },
+  {
+   "id": "1hshield-unique-paladin-003",
+   "name": "Ward of the White Dove",
+   "name_en": "Ward of the White Dove",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Blessed Shield deals 77–1000%[x] increased damage. Casting another Skill makes your next 3 Blessed Shields double this bonus and cost 7 less Faith to Cast."
+  },
+  {
+   "id": "ring-unique-paladin-003",
+   "name": "Wreath of Auric Laurel",
+   "name_en": "Wreath of Auric Laurel",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "paladin"
+   ],
+   "description": "Lucky Hit: Holy Bolt has up to a 40% chance to trigger Purify. \r\n\r\nPurify causes enemies to take 10–60%[x] increased damage from you for 4 seconds."
+  },
+  {
+   "id": "1hdagger-unique-rogue-002",
+   "name": "Asheara's Khanjar",
+   "name_en": "Asheara's Khanjar",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Hits with this weapon increase your Attack Speed by # and damage by # for 4 seconds, up to # and # respectively."
+  },
+  {
+   "id": "boots-unique-rogue-101",
+   "name": "Assassin's Stride",
+   "name_en": "Assassin's Stride",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Shadow Imbuement gains 10–45%[x] increased potency and Mobility Skills are always Shadow Imbued. \r\n\r\nLucky Hit: Damaging an Elite or Boss with a Mobility Skill has up to a 10–45% chance to instantly trigger a free Shadow Imbuement explosion."
+  },
+  {
+   "id": "gloves-unique-rogue-102",
+   "name": "Bands of Ichorous Rose",
+   "name_en": "Bands of Ichorous Rose",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Lucky Hit: Poison or Cold Imbued Skills have up to a 35% chance to deploy a Poison Trap while it is equipped, depending on your equipped Poison Trap's element.\r\n\r\nPoison Trap gains the Infiltrator Variant for free and deals 10–75%[x] increased damage."
+  },
+  {
+   "id": "boots-unique-rogue-100",
+   "name": "Beastfall Boots",
+   "name_en": "Beastfall Boots",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "rogue"
+   ],
+   "description": "When you Cast a non-Channeled Ultimate Skill, it Consumes all of your Energy and deals 0.60–10.00%[x] increased damage per Energy Consumed.\r\n\r\nUsing a Cooldown restores 25 Energy."
+  },
+  {
+   "id": "2hbow-unique-rogue-002-x2",
+   "name": "Cassia's Grace",
+   "name_en": "Cassia's Grace",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Bow",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Arrow Storms last 2 seconds shorter, deal 10–60%[x] increased damage, and, when created, have a 50% chance  to create an additional Arrow Storm on a nearby target."
+  },
+  {
+   "id": "2hbow-unique-af-001",
+   "name": "Cluckeye",
+   "name_en": "Cluckeye",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Bow",
+   "classes": [
+    "rogue"
+   ],
+   "description": "25% chance to cluck on Cast."
+  },
+  {
+   "id": "1hdagger-unique-rogue-001",
+   "name": "Condemnation",
+   "name_en": "Condemnation",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Core Skills deal 10–45%[x] increased damage for 5 seconds when Consuming 3 Combo Points. Casting Basic Skills always generates 3 Combo Points.\r\n\r\nGenerating Combo Points allows you to generate the same amount of Combo Points for 1.5 seconds when you spend them."
+  },
+  {
+   "id": "helm-unique-rogue-001",
+   "name": "Cowl of the Nameless",
+   "name_en": "Cowl of the Nameless",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Lucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with 10–120%[x] Potency."
+  },
+  {
+   "id": "pants-unique-rogue-100",
+   "name": "Death's Pavane",
+   "name_en": "Death's Pavane",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Dance of Knives drops knives from enemies hit. Picking them up grants you 25 Energy and increases your Dance of Knives damage by 10.0–25.0%[x] for 5 seconds, stacking up to 3 times."
+  },
+  {
+   "id": "helm-unique-rogue-002",
+   "name": "Deathmask of Nirmitruq",
+   "name_en": "Deathmask of Nirmitruq",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Flurry gains the Transporter Variant for free. You can now overexert yourself while Casting Flurry, spending 3% life when you don't have enough Energy. Spending life to Cast Flurry increases its damage by 60.0–1000.0%[x] and your Attack Speed by 50% for 5 seconds."
+  },
+  {
+   "id": "boots-unique-rogue-001-x2",
+   "name": "Desperate March",
+   "name_en": "Desperate March",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Evading leaves behind Caltrops. Caltrops gain +50% increased Size and deal 10–75%[x] increased damage."
+  },
+  {
+   "id": "test-unique-rogue-xbow-001",
+   "name": "Eaglehorn",
+   "name_en": "Eaglehorn",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Bow",
+   "classes": [
+    "rogue"
+   ],
+   "description": "This is the descriptive text for the Unique Power 1 affix.\r\n\r\nLucky Hit: Your ranged attacks have up to a 30% chance to deal # additional damage and knock the target back."
+  },
+  {
+   "id": "1hdagger-unique-rogue-003-x2",
+   "name": "Etna's Lost Dagger",
+   "name_en": "Etna's Lost Dagger",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Dealing 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by 10–45%[x] and Non-Physical damage by 10–45%[x] for 8 seconds. \r\n\r\nBasic Skills are now Imbueable."
+  },
+  {
+   "id": "pants-unique-rogue-004",
+   "name": "Eyes in the Dark",
+   "name_en": "Eyes in the Dark",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Death Trap deals 10–75%[x] increased damage and will rearm itself after activating, once every 10 seconds."
+  },
+  {
+   "id": "gloves-unique-rogue-001-x2",
+   "name": "Fist of the Iron Rose",
+   "name_en": "Fist of the Iron Rose",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Damaging a Close enemy with Marksman or Cutthroat Skills each grant a +15% Attack Speed bonus for 8 seconds.\r\n\r\nWhile both Attack Speed bonuses are active, you deal 10.0–45.0%[x] increased damage to Close enemies."
+  },
+  {
+   "id": "gloves-unique-rogue-98",
+   "name": "Gladiator's Triumph",
+   "name_en": "Gladiator's Triumph",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "rogue"
+   ],
+   "description": "The first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains 10–90%[x] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower."
+  },
+  {
+   "id": "gloves-unique-rogue-100",
+   "name": "Grasp of Shadow",
+   "name_en": "Grasp of Shadow",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Casting a Marksman or Cutthroat Skill has a 10–45% chance to Summon a Shadow Clone that mimics that Skill."
+  },
+  {
+   "id": "1hsword-unique-rogue-001-x2",
+   "name": "Misericorde",
+   "name_en": "Misericorde",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Lucky Hit: Dealing damage to an enemy affected by a Trap Skill has up to a 40% chance to:\r\n•  Reduce the active Cooldowns of your Trap Skills by 30%\r\n•  Increase your Trap Skill damage by 9.0–10.0%[x] for 10 seconds, up to 45–50%[x]"
+  },
+  {
+   "id": "2hcrossbow-unique-rogue-100",
+   "name": "Orphan Maker",
+   "name_en": "Orphan Maker",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Crossbow2H",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Basic and Core Skills that use this weapon now Reload.\r\nReload Skills deal 10–75%[x] increased damage and every second Reload Skill increases this bonus by 100%[x] for 2 seconds."
+  },
+  {
+   "id": "x1-ring-unique-rogue-128",
+   "name": "Pitfighter's Gull",
+   "name_en": "Pitfighter's Gull",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Smoke Grenade's Duration and Size are increased by 16.7–18.7%[x] and bounces and detonates a second time. Grenade's skills deal 40.0–45.0%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-rogue-102",
+   "name": "Saboteur's Signet",
+   "name_en": "Saboteur's Signet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Grenades gain +50% increased Size and deal 10–75%[x] increased damage.\r\n\r\nEnemies damaged by Grenade Skills become either Vulnerable or Weakened for 4 seconds."
+  },
+  {
+   "id": "ring-unique-rogue-101",
+   "name": "Scoundrel's Kiss",
+   "name_en": "Scoundrel's Kiss",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Gain 1 Ferocity every 2 seconds as long as no enemies are Close to you.\r\n\r\nYour Marksman Skills deal 10–12%[x] increased damage per stack of Ferocity."
+  },
+  {
+   "id": "chest-unique-rogue-100",
+   "name": "Scoundrel's Leathers",
+   "name_en": "Scoundrel's Leathers",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Trap Skills can be thrown and deal 10–45%[x] increased damage."
+  },
+  {
+   "id": "gloves-unique-rogue-002-x2",
+   "name": "Sea Lord's Fine Gloves",
+   "name_en": "Sea Lord's Fine Gloves",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Casting or Channeling a Cutthroat Skill grants a stack of Momentum, up to 10. Casting a Marksman Skill removes a stack of Momentum.\r\n\r\nFor each stack of Momentum, you gain:\r\n•  2.50–10.00% Maximum Energy\r\n•  2.50–10.00%[x] Energy Regeneration\r\n•  5.00–20.00%[x] Increased Damage"
+  },
+  {
+   "id": "chest-unique-rogue-101",
+   "name": "Shroud of Khanduras",
+   "name_en": "Shroud of Khanduras",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Casting Dark Shroud makes you Immune for 2 seconds, but your Evade Cooldown is increased by 3 seconds.\r\n\r\nEvading while Dark Shroud is active leaves behind an explosion that deals # Shadow damage and Pulls In enemies."
+  },
+  {
+   "id": "pants-unique-rogue-001-x2",
+   "name": "Shrouded Gift",
+   "name_en": "Shrouded Gift",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Whenever you gain Stealth, you also gain Concealment. Gain 10–25% increased Damage Reduction while Stealthed and for 8 seconds after breaking it."
+  },
+  {
+   "id": "2hbow-unique-rogue-001",
+   "name": "Skyhunter",
+   "name_en": "Skyhunter",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Bow",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Every consecutive Cast of Rapid Fire increases the amount of arrows it fires by 2, up to 6. Rapid Fire deals 10–67.5%[x] increased damage."
+  },
+  {
+   "id": "1hdagger-unique-rogue-004-x2",
+   "name": "The Maestro",
+   "name_en": "The Maestro",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Twisting Blades impales an extra set of blades into its target, dealing 10–45%[x] increased damage and creating additional blades that return to you."
+  },
+  {
+   "id": "s05-bsk-1hdagger-unique-rogue-001",
+   "name": "The Umbracrux",
+   "name_en": "The Umbracrux",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Subterfuge Skills create an attackable Shade Totem for 6.0–10.0 seconds. Any damage it takes is replicated onto surrounding enemies at 50% effectiveness. \r\n\r\nThis effect is treated as a Trap Skill. You may only have 1 Shade Totems active at a time."
+  },
+  {
+   "id": "2hbow-unique-rogue-006",
+   "name": "Windforce",
+   "name_en": "Windforce",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Bow",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Hits of Barrage have a 10–25% chance to deal triple damage and Knock Down enemies."
+  },
+  {
+   "id": "amulet-unique-rogue-100",
+   "name": "Word of Hakan",
+   "name_en": "Word of Hakan",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Rain of Arrows is always Imbued with all Imbuements and deals 10–75%[x] increased damage to Distant enemies."
+  },
+  {
+   "id": "ring-unique-rogue-100",
+   "name": "Writhing Band of Trickery",
+   "name_en": "Writhing Band of Trickery",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "rogue"
+   ],
+   "description": "Your Subterfuge Skills create a Decoy Trap that Taunts and lures enemies, dealing # Corrupting damage over 6 seconds. This counts as a Trap Skill and only one Decoy can be active at a time."
+  },
+  {
+   "id": "pants-unique-sorc-101",
+   "name": "Axial Conduit",
+   "name_en": "Axial Conduit",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Chain Lightning has a 50% chance to activate 1 to 2–5 additional times."
+  },
+  {
+   "id": "ring-unique-sorc-100",
+   "name": "Blue Rose",
+   "name_en": "Blue Rose",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Skills that form Ice Spikes deal 10–80%[x] increased damage. \r\n\r\nLucky Hit: Up to a 15% chance to form an exploding Ice Spike, dealing # Cold damage."
+  },
+  {
+   "id": "gloves-unique-sorc-96",
+   "name": "Bucrani's Grip",
+   "name_en": "Bucrani's Grip",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Fire Bolt through your Firewall causes it to split into 3 bolts, each dealing 10–80%[x] increased damage."
+  },
+  {
+   "id": "pants-unique-sorc-96",
+   "name": "Bucrani's Resolve",
+   "name_en": "Bucrani's Resolve",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Chain Lightning has a 50% chance to activate 1 to 2–5 additional times."
+  },
+  {
+   "id": "boots-unique-sorc-96",
+   "name": "Bucrani's Tread",
+   "name_en": "Bucrani's Tread",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Your Critical Strike Chance is increased by 10–20% of your Movement Speed bonus.\r\n\r\nCurrent Bonus: #"
+  },
+  {
+   "id": "chest-unique-sorc-96",
+   "name": "Bucrani's Will",
+   "name_en": "Bucrani's Will",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Teleport pulls Close enemies to you and you gain 10–40 Damage Reduction for 8 seconds."
+  },
+  {
+   "id": "ring-unique-sorc-104-x2",
+   "name": "Drognan's Anguish",
+   "name_en": "Drognan's Anguish",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Pyromancy Skills Burns you for 5% of your Maximum Life over 10 seconds. You inflict 5–200%[x] increased Burning damage based on how much of your Life is Burning."
+  },
+  {
+   "id": "amulet-unique-sorc-103-x2",
+   "name": "Emberfury",
+   "name_en": "Emberfury",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Each Overpower you have increases your Pyromancy Skill damage by 5–13.3%[x] and size, Mana cost and Cooldowns by 10%."
+  },
+  {
+   "id": "amulet-unique-sorc-100",
+   "name": "Esadora's Overflowing Cameo",
+   "name_en": "Esadora's Overflowing Cameo",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Crackling Energy's discharge rate is increased by your Attack Speed, it's damage is increased by 66.7–666.7%[x], and each hit has a 25% chance to reduce a random Cooldown by 1 second."
+  },
+  {
+   "id": "boots-unique-sorc-100",
+   "name": "Esu's Heirloom",
+   "name_en": "Esu's Heirloom",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Your Critical Strike Chance is increased by 10–20% of your Movement Speed bonus.\r\n\r\nCurrent Bonus: #"
+  },
+  {
+   "id": "1hdagger-unique-sorc-100-x2",
+   "name": "Fang of the Vipermagi",
+   "name_en": "Fang of the Vipermagi",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Inferno constricts the area 2 more times and deals 5–20%[x] increased damage."
+  },
+  {
+   "id": "1hwand-unique-sorc-100",
+   "name": "Flamescar",
+   "name_en": "Flamescar",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Wand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Incinerate deals 80–1000%[x] increased damage. While at maximum Intensity, Incinerate's damage is dealt to surrounding enemies."
+  },
+  {
+   "id": "gloves-unique-sorc-101",
+   "name": "Flameweaver",
+   "name_en": "Flameweaver",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Fire Bolt through your Firewall causes it to split into 3 bolts, each dealing 10–80%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-sorc-101",
+   "name": "Fractured Winterglass",
+   "name_en": "Fractured Winterglass",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting a Core Skill has a 25% chance to summon a Conjuration of the same element.\r\n\r\nEach active Conjuration grants:\r\n•  1.3–666.7%[x] increased damage\r\n•  1 Mana per second\r\n•  +5% Movement Speed\r\n•  +2.5% Damage Reduction"
+  },
+  {
+   "id": "ring-unique-sorc-102",
+   "name": "Galvanic Azurite",
+   "name_en": "Galvanic Azurite",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Cast Shock Skill damage leaves enemies Magnetized for 4 seconds, causing them to emit Crackling Energy and receive 10.0–40.0%[x] increased Shock damage from you. \r\n\r\nCrackling Energy's damage Pulls Magnetized enemies together."
+  },
+  {
+   "id": "boots-unique-sorc-101-x2",
+   "name": "Gift of Frost",
+   "name_en": "Gift of Frost",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Ice Armor gains the Permafrost Variant for free and has 5–20% increased potency."
+  },
+  {
+   "id": "gloves-unique-sorc-002",
+   "name": "Gloves of the Illuminator",
+   "name_en": "Gloves of the Illuminator",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Fireball now bounces as it travels, exploding each time it hits the ground, but its explosion deals 20–70% of normal damage."
+  },
+  {
+   "id": "helm-unique-sorc-101",
+   "name": "Hail of Verglas",
+   "name_en": "Hail of Verglas",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Gain Ice Shards' Piercing Cold upgrade. Ice Shards deals 30–1000%[x] bonus damage."
+  },
+  {
+   "id": "pants-unique-sorc-100",
+   "name": "Iceheart Brais",
+   "name_en": "Iceheart Brais",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Your Conjurations periodically unleash Frost Nova. Enemies affected by Frost Nova take 5–20%[x] increased damage from you."
+  },
+  {
+   "id": "gloves-unique-sorc-102-x2",
+   "name": "Levin Grasp",
+   "name_en": "Levin Grasp",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Spark shocks enemies 1-9 additional times and deals 10–20%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-sorc-103-x2",
+   "name": "Molten Band",
+   "name_en": "Molten Band",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Your Pyromancy Critical Strike Damage is increased by 10–60%[x] against Healthy enemies and your Pyromancy Critical Strike Chance is increased by 10–40%[x] against Injured enemies.\r\n\r\nKilling an enemy with a Critical Strike or hitting a Boss grants both bonuses against all enemies as well as +50% Attack Speed for 8 seconds."
+  },
+  {
+   "id": "1hfocus-unique-sorc-101",
+   "name": "Okun's Catalyst",
+   "name_en": "Okun's Catalyst",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "FocusBookOffHand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "(PH) I need a new design! (Ball Lightning)"
+  },
+  {
+   "id": "1hfocus-unique-sorc-103-x2",
+   "name": "Onyx Soul",
+   "name_en": "Onyx Soul",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "FocusBookOffHand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Frozen Orb now returns to you dealing 100–400%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-sorc-102",
+   "name": "Ophidian Iris",
+   "name_en": "Ophidian Iris",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Hydra is now a Core Skill with increased Mana cost and its attacks now explode dealing 73.3–333.3%[x] increased damage."
+  },
+  {
+   "id": "1hmace-unique-sorc-100",
+   "name": "Orsivane",
+   "name_en": "Orsivane",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "For each Defensive Skill not on your Action Bar, you deal 10.0–15.0%[x] increased damage and gain its associated Enchantment effect."
+  },
+  {
+   "id": "chest-unique-sorc-002",
+   "name": "Raiment of the Infinite",
+   "name_en": "Raiment of the Infinite",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Teleport pulls Close enemies to you and you gain 10–40 Damage Reduction for 8 seconds."
+  },
+  {
+   "id": "chest-unique-sorc-100-x2",
+   "name": "Raiment of the Sea",
+   "name_en": "Raiment of the Sea",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Blizzard's effects linger on enemies for an additional 100–1000% of its duration and you gain 25% Damage Reduction while inside a Blizzard and for 8 seconds after."
+  },
+  {
+   "id": "gloves-unique-sorc-103-x2",
+   "name": "Rimeblood",
+   "name_en": "Rimeblood",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Frost Bolt pierces through Crowd Controlled and Unstoppable enemies and deals 80–1000%[x] increased damage."
+  },
+  {
+   "id": "1hfocus-unique-sorc-102-x2",
+   "name": "Shanar's Resonance",
+   "name_en": "Shanar's Resonance",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "FocusBookOffHand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Deep Freeze gains the Glacier Variant for free and its final blast deals 10–400%[x] increased damage."
+  },
+  {
+   "id": "gloves-unique-sorc-143-x1",
+   "name": "Sidhe Bindings",
+   "name_en": "Sidhe Bindings",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Gain Familiar's Enchantment and Familiar's Potency is increased by 60–1000%[x]."
+  },
+  {
+   "id": "2hstaff-unique-sorc-002",
+   "name": "Staff of Endless Rage",
+   "name_en": "Staff of Endless Rage",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Fireball deals 10–70%[x] increased damage and every 3rd Cast launches 2 additional projectiles."
+  },
+  {
+   "id": "2hstaff-unique-sorc-100",
+   "name": "Staff of Lam Esen",
+   "name_en": "Staff of Lam Esen",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Charged Bolts deal 5–55%[x] increased damage, last 300% longer and seek enemies."
+  },
+  {
+   "id": "2hstaff-unique-sorc-101-x2",
+   "name": "Staff of Zerae",
+   "name_en": "Staff of Zerae",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Unstable Currents increases your Armor and Resistances by +100% and kills increase your damage by 2.0–500.0%[x] for the duration."
+  },
+  {
+   "id": "helm-unique-sorc-100",
+   "name": "Starfall Coronet",
+   "name_en": "Starfall Coronet",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Meteor Casts consume Overpower when possible, dropping an additional Meteor for every 2 Overpower consumed. \r\n\r\nMeteor deals 10–80%[x] increased damage."
+  },
+  {
+   "id": "1hfocus-unique-sorc-100",
+   "name": "Strike of Stormhorn",
+   "name_en": "Strike of Stormhorn",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "FocusBookOffHand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Ball Lightning deals 10–75%[x] increased damage and explodes for 50% of its total damage when dissipating."
+  },
+  {
+   "id": "ring-unique-sorc-101",
+   "name": "Tal Rasha's Iridescent Loop",
+   "name_en": "Tal Rasha's Iridescent Loop",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting a Pyromancy, Shock, or Frost Skill increases your damage by 10.0%[x] for 8 seconds, stacking once per Element. Casting again refreshes all bonuses if the previous skill was a different Element."
+  },
+  {
+   "id": "1hwand-unique-sorc-101",
+   "name": "The Oculus",
+   "name_en": "The Oculus",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Wand",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Each enemy hit by Teleport increases the damage by 5–10%[x] and reduces the Cooldown by 0.50 of the next Cast. Becoming Injured will Teleport you to a random location."
+  },
+  {
+   "id": "helm-unique-sorc-102-x2",
+   "name": "Vision of the Firestorm",
+   "name_en": "Vision of the Firestorm",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Firewall has 80–1000%[x] increased damage and its size is overcapped by 100%."
+  },
+  {
+   "id": "s05-bsk-2hstaff-unique-sorcerer-001",
+   "name": "Vox Omnium",
+   "name_en": "Vox Omnium",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting a Core Skill triggers a random equipped Basic Skill at a random enemy which deals 30–150%[x] increased damage."
+  },
+  {
+   "id": "pants-unique-sorc-98",
+   "name": "[ph_Hope's Respite]",
+   "name_en": "[ph_Hope's Respite]",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "sorcerer"
+   ],
+   "description": "Casting Chain Lightning has a 50% chance to activate 1 to 2–5 additional times."
+  },
+  {
+   "id": "template-unique-spiritborn-000-x1",
+   "name": "(PH) Template Unique",
+   "name_en": "(PH) Template Unique",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "(PH) Skill has +10% random rolled Stat against enemies with 4 static Stat and Keyword."
+  },
+  {
+   "id": "pants-unique-spiritborn-100",
+   "name": "Balazan's Maxtlatl",
+   "name_en": "Balazan's Maxtlatl",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Casts damage Close enemies for 125–500% of your Thorns and also deals 100% of this damage as Poisoning over 3 seconds.\r\n\r\nEach time you've retaliated with Thorns, for 5 seconds the Poisoning damage is increased by 100%, up to 300%."
+  },
+  {
+   "id": "ring-unique-spiritborn-003-x1",
+   "name": "Band of First Breath",
+   "name_en": "Band of First Breath",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Casting Evade consumes 1 stacks of Resolve to increase your damage dealt by 10–60%[x] for 5 seconds.\r\n\r\nGain Armored Hide's Passive Effect."
+  },
+  {
+   "id": "gloves-unique-spiritborn-007-x1",
+   "name": "Craze of the Dead God",
+   "name_en": "Craze of the Dead God",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Direct damage is distributed as Poisoning over the next 10 seconds and reduced by 10–1000%.\r\n\r\nLucky Hit: Direct damage has up to a 25% chance based on your Poisoned Life percentage to infect an enemy with Touch of Death."
+  },
+  {
+   "id": "amulet-unique-spiritborn-101",
+   "name": "Echo of Kwatli",
+   "name_en": "Echo of Kwatli",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "You deal 10–53.3%[x] increased damage to Vulnerable enemies.\r\n\r\nAfter making an enemy Vulnerable, your next direct damage dealt to them:\r\n•  Heals you for 5% of your Maximum Life\r\n•  Generates 10 Vigor\r\n•  Removes the Vulnerable effect"
+  },
+  {
+   "id": "helm-unique-spiritborn-009-x1",
+   "name": "Harmony of Ebewaka",
+   "name_en": "Harmony of Ebewaka",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "According to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\r\n\r\nYour Skills deal 20–500%[x] increased damage per Spirit type they have."
+  },
+  {
+   "id": "gloves-unique-spiritborn-100",
+   "name": "Hesha e Kesungi",
+   "name_en": "Hesha e Kesungi",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "The Protector can be invoked at range and Pulls inward with its smashes. Enemies in its area take 50–1000%[x] increased damage from your Gorilla Skills, doubled while they are Knocked Down or a Boss."
+  },
+  {
+   "id": "chest-unique-spiritborn-013-x1",
+   "name": "Jacinth Shell",
+   "name_en": "Jacinth Shell",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Each of your active Cooldowns grants 6–300% Damage Reduction, and each second, they drain 10% of your Maximum Vigor to reduce their durations by 1.5 seconds."
+  },
+  {
+   "id": "helm-unique-spiritborn-011-x1",
+   "name": "Loyalty's Mantle",
+   "name_en": "Loyalty's Mantle",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "While your Spirit Hall choices match:\r\n•  Their bonuses are 100% more potent.\r\n•  Skills of their Base Spirit gain 50–1000% Vigor Cost Reduction and Cooldown Reduction.\r\n•  Skills of their Base Spirit deal 50–1000%[x] increased damage."
+  },
+  {
+   "id": "boots-unique-spiritborn-001",
+   "name": "Path of the Emissary",
+   "name_en": "Path of the Emissary",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "You invoke up to 5–8 base Core Skills from your primary Spirit Hall split across every 50 meters you move.\r\n\r\nWhile Ravager is active, Casting Core Skills instantly dashes you to your target."
+  },
+  {
+   "id": "ring-unique-spiritborn-004-x1",
+   "name": "Peacemonger's Signet",
+   "name_en": "Peacemonger's Signet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "While you have at least 4 stacks of Ferocity, you gain 30–500%[x] increased damage and +80–+500% increased Armor.\r\n\r\nGaining Ferocity also grants Resolve."
+  },
+  {
+   "id": "amulet-unique-spiritborn-102",
+   "name": "Protean Heart",
+   "name_en": "Protean Heart",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "The Base Spirit of a Skill cast grants:\r\n•  Eagle: # Movement Speed\r\n•  Gorilla: # Damage Reduction\r\n•  Jaguar: # Attack Speed\r\n•  Centipede: # Life per Second\r\n\r\nCasting a Skill of a different Base Spirit:\r\n•  Swaps to the new bonus\r\n•  Increases Core Stats by +100% for 7 seconds."
+  },
+  {
+   "id": "pants-unique-spiritborn-015-x1",
+   "name": "Protection of the Prime",
+   "name_en": "Protection of the Prime",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "While moving and for 2 seconds after, you gain 25–500% Dodge Chance and Damage Reduction.\r\n\r\nAfter standing still for 2 seconds, you become Unstoppable until you move."
+  },
+  {
+   "id": "ring-unique-spiritborn-002-x1",
+   "name": "Ring of Writhing Moon",
+   "name_en": "Ring of Writhing Moon",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "A Pestilent Swarm spawns from you every 4 seconds, dealing # Poison damage per hit. \r\n\r\nYour Pestilent Swarms now orbit around you and reduce an equipped Eagle Skill's cooldown by 0.25 seconds per hit."
+  },
+  {
+   "id": "ring-unique-spiritborn-005-x1",
+   "name": "Ring of the Midday Hunt",
+   "name_en": "Ring of the Midday Hunt",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Maximum Vigor is increased by 50%, and killing an enemy grants you 3–7 Vigor. \r\n\r\nWhile you have Ferocity, your new Poisoning effects last 33.0% longer."
+  },
+  {
+   "id": "ring-unique-spiritborn-006-x1",
+   "name": "Ring of the Midnight Sun",
+   "name_en": "Ring of the Midnight Sun",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "When you Critically Strike, you regain +40–+1000% of the Vigor you've spent in the last 2 seconds.\r\n\r\nGain Counterattack's Passive Effect."
+  },
+  {
+   "id": "quarterstaff-unique-spiritborn-016-x1",
+   "name": "Rod of Kepeleke",
+   "name_en": "Rod of Kepeleke",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Quarterstaff",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Core Skills are now additionally Basic Skills and free to cast.\r\n\r\nWhen cast at Maximum Vigor, your Core Skills Consume all Vigor to cast at their largest Size, and become guaranteed Critical Strikes, with 0.5–1000%[x] increased Critical Strike Damage for each point of Vigor spent this way."
+  },
+  {
+   "id": "boots-unique-spiritborn-008-x1",
+   "name": "Scorn of the Earth",
+   "name_en": "Scorn of the Earth",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Evade is now Soar.\r\n\r\nSoar deals 125–500%[x] increased damage and triggers Vortex at its landing location"
+  },
+  {
+   "id": "quarterstaff-unique-spiritborn-012-x1",
+   "name": "Sepazontec",
+   "name_en": "Sepazontec",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Quarterstaff",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Basic Skills deal 90–1000% increased damage and always use their 3rd attack. \r\n\r\nEvery 3rd cast of a Basic Skill strikes three times."
+  },
+  {
+   "id": "amulet-unique-spiritborn-100",
+   "name": "Sunbird's Gorget",
+   "name_en": "Sunbird's Gorget",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Picking up a Storm Feather forms a firestorm around you for 12 seconds dealing # Fire damage every 0.5 seconds.\r\n\r\nEvery 5 additional Storm Feathers you pick up intensifies the firestorm, increasing its damage by 100%[x] but not refreshing its duration. Storm Feathers are now Jaguar Skills and the firestorm is an Eagle, Jaguar, and Storm Feather Skill."
+  },
+  {
+   "id": "quarterstaff-unique-spiritborn-001",
+   "name": "Sunstained War-Crozier",
+   "name_en": "Sunstained War-Crozier",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Quarterstaff",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Focus Skills benefit from all their Upgrades, and they increase the damage of your Potency Skills by 5–30%[x] for 8 seconds, up to 25–150%[x]. \r\n\r\nYour Potency Skills gain 1 additional Charge"
+  },
+  {
+   "id": "amulet-unique-spiritborn-103",
+   "name": "Widow's Web",
+   "name_en": "Widow's Web",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Your Critical Strikes cause your Poisoning on an enemy to burst, dealing 5–166.7% of the total Poisoning instantly to them and 10% of the burst to surrounding enemies before removing the Poisoning effect from the primary target."
+  },
+  {
+   "id": "ring-unique-spiritborn-001-x1",
+   "name": "Wound Drinker",
+   "name_en": "Wound Drinker",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Every time you deal Thorns damage, you gain 3–7 Vigor.\r\n\r\nGain Toxic Skin's Passive Effect."
+  },
+  {
+   "id": "glaive-unique-spiritborn-010-x1",
+   "name": "Wushe Nak Pa",
+   "name_en": "Wushe Nak Pa",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Glaive",
+   "classes": [
+    "spiritborn"
+   ],
+   "description": "Casting an Ultimate Skill grants or amplifies its matching Primary Spirit Hall Bonus with +175–+250% potency for 15 seconds.\r\n\r\nYour Ultimate Skills each gain an additional Skill Type:\r\n•  The Seeker is a Focus Skill.\r\n•  The Hunter is a Mobility Skill.\r\n•  The Devourer is a Potency Skill.\r\n•  The Protector is a Defensive Skill."
+  },
+  {
+   "id": "chest-unique-warlock-002",
+   "name": "Ae'grom's Schism",
+   "name_en": "Ae'grom's Schism",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Ae'grom and its summons deal 120–2000%[x] increased damage. You additionally summon Ae'grom's other half and gain a second Charge of Command Ae'grom."
+  },
+  {
+   "id": "2hsword-unique-warlock-001",
+   "name": "Anathema of the Primes",
+   "name_en": "Anathema of the Primes",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword2H",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hitting enemies with a Core Skill increases the damage they take from you by 15–1000%[x] per Skill, up to 45–3000%[x]. Archfiend Demonform Skill Variants are Core Skills and cost Wrath."
+  },
+  {
+   "id": "pants-unique-warlock-003",
+   "name": "Bindings of Attrition",
+   "name_en": "Bindings of Attrition",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Casting Dark Prison consumes -952.0–48.0% of your Maximum Life to reset its Cooldown. You gain 25–1000% Damage Reduction while Dark Prison is active."
+  },
+  {
+   "id": "helm-unique-warlock-005",
+   "name": "Bridle of Tor'Baalos",
+   "name_en": "Bridle of Tor'Baalos",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Brimstones and Molten Bomb deal 160–1000%[x] increased damage. Molten Bomb explodes all Brimstones instantly if there are at least 4 total but enemy proximity no longer detonates them."
+  },
+  {
+   "id": "helm-unique-warlock-003",
+   "name": "Cage of Madness",
+   "name_en": "Cage of Madness",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Evade transforms you into an angry Lunatic for up to 15 seconds that explodes dealing Command Fallen's Base damage and you gain 100–1000%[x] increased Command Fallen damage every second you are transformed.\r\n\r\nWhile you are an angry Lunatic, your Movement speed is increased by 60%[x] and you periodically spawn a Mini Lunatic that seeks enemies. \r\n\r\nCommand Fallen deals 100–1000%[x] increased damage."
+  },
+  {
+   "id": "helm-unique-warlock-002",
+   "name": "Cowl of Malefic Torment",
+   "name_en": "Cowl of Malefic Torment",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hex dooms enemies, maintaining the Hex and dealing 100–1000% of Doom's damage every second until they die. Doom deals 140–1000%[x] increased damage."
+  },
+  {
+   "id": "2haxe-unique-warlock-001",
+   "name": "Dirge of Odium",
+   "name_en": "Dirge of Odium",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe2H",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Basic Skills deal 0.40–1000.00%[x] increased damage per Wrath you have but you lose 10% Wrath per second. Every 50 Wrath gained beyond your Maximum generates 1 Dominance."
+  },
+  {
+   "id": "1hsword-unique-warlock-001",
+   "name": "Elegy",
+   "name_en": "Elegy",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Blazing Scream is now an Archfiend Skill and deals 30–1000%[x] increased damage. Blazing Scream gains the Skull Splitter Variant for free and its Lesser Demon skulls spawn twice as quickly and deal the same damage as the main skull for the other Variants."
+  },
+  {
+   "id": "1hfocus-unique-warlock-002",
+   "name": "Eye of Baal",
+   "name_en": "Eye of Baal",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Focus",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Soul Shard Skills and their demons deal 60–1000%[x] increased damage. Casting a Soul Shard Skill increases all your damage by 8–1000%[x] for 15 seconds, up to 40–5000%[x]."
+  },
+  {
+   "id": "chest-unique-warlock-001",
+   "name": "Fleshwrit Carapace",
+   "name_en": "Fleshwrit Carapace",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Sigil Skills deal 70–1000%[x] increased damage. Active Sigils gain 1 kills every second and unused kills are saved when they expire."
+  },
+  {
+   "id": "boots-unique-warlock-001",
+   "name": "Footfalls of the Waning World",
+   "name_en": "Footfalls of the Waning World",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Evade is now Nether Step and your Evade Cooldown is reduced by 0.60–10.00 seconds as you lose or consume Shadowform stacks."
+  },
+  {
+   "id": "gloves-unique-warlock-001",
+   "name": "Gauntlets of Sheol",
+   "name_en": "Gauntlets of Sheol",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "warlock"
+   ],
+   "description": "While Fiend of Abaddon is alive you periodically sacrifice all other Archfiend Summons, dealing Fiend of Abaddon's damage around them and increasing Fiend of Abaddon's damage by 40–1000%[x] per demon killed, up to 600–15000%[x] for 60 seconds."
+  },
+  {
+   "id": "gloves-unique-warlock-002",
+   "name": "Hand of Apotheosis",
+   "name_en": "Hand of Apotheosis",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Any Demonform grants you all Metamorphosis Upgrades for free and they are +50–+1000% more potent."
+  },
+  {
+   "id": "gloves-unique-warlock-004",
+   "name": "Hands of the Worldbreaker",
+   "name_en": "Hands of the Worldbreaker",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Apocalypse deals up to 250–1000%[x] increased damage when cast while within Sigil of Chaos based on the number of kills the Sigil has stored. \r\n\r\nApocalypse is now also a Sigil Skill."
+  },
+  {
+   "id": "ring-unique-warlock-003",
+   "name": "Hecaton Chasm",
+   "name_en": "Hecaton Chasm",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Tyrant's Grasp deals 100–1000%[x] increased damage and summons 5 additional demonic hands in all directions."
+  },
+  {
+   "id": "ring-unique-warlock-006",
+   "name": "Hellbrand Signet",
+   "name_en": "Hellbrand Signet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Sigil of Chaos gains the Diabolic Rebuke Variant for free and you always gain the benefits of being within Sigil of Chaos. Enemies hit by Sigil of Chaos take 60–1000%[x] increased Occult Skill damage for 10 seconds."
+  },
+  {
+   "id": "boots-unique-warlock-002",
+   "name": "Hellhound's Sabatons",
+   "name_en": "Hellhound's Sabatons",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Abodian deals 200–1000%[x] increased damage. Command Abodian periodically triggers your Non-Archfiend Hellfire Skills while moving and its Cooldown is reduced by 50%."
+  },
+  {
+   "id": "1hfocus-unique-warlock-001",
+   "name": "Infernal Homunculus",
+   "name_en": "Infernal Homunculus",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Focus",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Archfiend Skills deal 75–1000%[x] increased damage and casting any Archfiend Skill activates all their Lesser Demon Upgrades for free with 200% longer durations."
+  },
+  {
+   "id": "pants-unique-warlock-001",
+   "name": "Kabraxis' Will",
+   "name_en": "Kabraxis' Will",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Wall of Agony gains the Fallen Army Variant for free and deals 20–1000%[x] increased damage."
+  },
+  {
+   "id": "1hdagger-unique-warlock-001",
+   "name": "Litany of Sable",
+   "name_en": "Litany of Sable",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Dread Claws deals 100–1000%[x] increased damage and additional claws fire out when you gain a stack of Shadowform. Gaining more than one stack at once will fire a full Dread Claws."
+  },
+  {
+   "id": "ring-unique-warlock-001",
+   "name": "Lurid Pact",
+   "name_en": "Lurid Pact",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Rampage deals 200–1000%[x] increased damage. Each enemy or demon killed by Rampage increases the size of the brute and its smashes by 5%, up to 50%."
+  },
+  {
+   "id": "amulet-unique-warlock-002",
+   "name": "Moloch's Beating Flame",
+   "name_en": "Moloch's Beating Flame",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hellfire Skills deal 10–666.7%[x] increased damage for every Skill you have Empowered by Volatility. Casting a Volatility Empowered Skill increases you Core Stats by +5% for 10 seconds, up to +50%."
+  },
+  {
+   "id": "pants-unique-warlock-004",
+   "name": "Morlu Fleshward",
+   "name_en": "Morlu Fleshward",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "warlock"
+   ],
+   "description": "You cannot recover above 60–1000% of your Maximum Life but your Defensive Skills deal 300–1000%[x] increased damage."
+  },
+  {
+   "id": "helm-unique-warlock-001",
+   "name": "Nails of the Gore-Crowned",
+   "name_en": "Nails of the Gore-Crowned",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hellion Sting deals 80–1000%[x] increased damage and bursts out of enemies when you Eviscerate them. Hellion Sting gains +0.5–+10% Eviscerate Chance each second it has not Eviscerated."
+  },
+  {
+   "id": "amulet-unique-warlock-003",
+   "name": "Night Terror",
+   "name_en": "Night Terror",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Abyss Skills deal 6–10%[x] increased damage for each stack of Shadowform. This bonus is increased by 100% while you have Stealth."
+  },
+  {
+   "id": "helm-unique-warlock-004",
+   "name": "Rictus of Terror",
+   "name_en": "Rictus of Terror",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Command Laalish is now an Ultimate Skill and deals 180–1000%[x] increased damage. You gain the effects of the Unfathomable Fragment for free with +100% increased Potency."
+  },
+  {
+   "id": "pants-unique-warlock-002",
+   "name": "Sashes of the Wretched",
+   "name_en": "Sashes of the Wretched",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Summon a Tortured Wretch when your Current Life drops below 55% of your Maximum Life. Enemies Tortured Wretch attempts to Taunt take 10–1000%[x] increased damage and deal 10–1000%[x] less damage for 20 seconds."
+  },
+  {
+   "id": "2hmace-unique-warlock-001",
+   "name": "Scepter of the Three",
+   "name_en": "Scepter of the Three",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "warlock"
+   ],
+   "description": "You can now equip all Ultimate Skills and gain 15 Ranks in them. Hitting enemies with Non-Ultimate Skills builds up your Ultimate Skill damage by 0.9–1000%[x], up to 85–100000%[x]. After starting Ultimate Skills the damage bonus is reset once all have ended."
+  },
+  {
+   "id": "1hflail-unique-warlock-001",
+   "name": "Scourge of Duriel",
+   "name_en": "Scourge of Duriel",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Flail",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Umbral Chains is additionally a Greater Demonology Skill and gains the Epicenter Variant for free. Umbral Chains deals 60–1000%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-warlock-004",
+   "name": "Seal of the Ophanim",
+   "name_en": "Seal of the Ophanim",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Profane Sentinel deals 230–1000%[x] increased damage and summons an additional eye that follows you for 10 seconds."
+  },
+  {
+   "id": "amulet-unique-warlock-001",
+   "name": "Seed of Horazon",
+   "name_en": "Seed of Horazon",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Your Demonology Skills deal 0.50–666.67%[x] increased damage per Wrath you have and you take +0.17–+220.00% reduced damage per Dominance you have."
+  },
+  {
+   "id": "ring-unique-warlock-002",
+   "name": "Sire of Sin",
+   "name_en": "Sire of Sin",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Infernal Breath gains the Explosive Death Variant for free and deals 120–1000%[x] increased damage."
+  },
+  {
+   "id": "1hmace-unique-warlock-001",
+   "name": "Spine of Tathamet",
+   "name_en": "Spine of Tathamet",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hell Fracture deals 100–1000%[x] increased damage and every 3rd cast creates a triple fracture."
+  },
+  {
+   "id": "1hsword-unique-warlock-002",
+   "name": "The Blade of Sight Aflame",
+   "name_en": "The Blade of Sight Aflame",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Hitting a Lesser Demon with Bombardment explodes it for 400–1000%[x] of a Bombardment impact if the Demon has less than 3 seconds duration left. Bombardment deals 100–1000%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-warlock-007",
+   "name": "The Eightfold Idol",
+   "name_en": "The Eightfold Idol",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Blazing Scream leaves Sigil of Subversion Shadow or Lava trails behind. You deal 55–1000%[x] increased Abyss or Hellfire Skill damage to enemies on Sigil of Subversion trails based on their type."
+  },
+  {
+   "id": "ring-unique-warlock-005",
+   "name": "The Fecund Seal",
+   "name_en": "The Fecund Seal",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Sigil of Summons is now additionally an Occult Skill and deals 100–1000%[x] increased damage. You can summon 3 additional Lesser Demons and every 10 kills outside the ritual can also summon them."
+  },
+  {
+   "id": "amulet-unique-warlock-004",
+   "name": "The Hemat Stone",
+   "name_en": "The Hemat Stone",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Bonuses from Command Valloch and the Ritualist Shard and its Fragments have +51.3–+666.7% increased Potency. Your Occult Skills deal 26.7–666.7%[x] increased damage."
+  },
+  {
+   "id": "gloves-unique-warlock-003",
+   "name": "Thrice-Woven Nightmare",
+   "name_en": "Thrice-Woven Nightmare",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [
+    "warlock"
+   ],
+   "description": "Terror Swarm gains the Devouring Swarm Variant for free and deals 60–1000%[x] increased damage."
+  },
+  {
+   "id": "amulet-unique-generic-101",
+   "name": "Banished Lord's Talisman",
+   "name_en": "Banished Lord's Talisman",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "After you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strikes damage by 3–53.3%[x] for 8 seconds."
+  },
+  {
+   "id": "opal-amulet-unique-generic-100",
+   "name": "Bell of the Bovine",
+   "name_en": "Bell of the Bovine",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "Lucky Hit: Up to a 30% chance to Moo when hitting an enemy.\r\n\r\nLucky Moo: Up to a 50% chance to summon a Cow that explodes for # Fire damage. This damage is increased by 50% on Tuesdays."
+  },
+  {
+   "id": "amulet-unique-generic-102",
+   "name": "Blood-Mad Idol",
+   "name_en": "Blood-Mad Idol",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "You are always Berserking but take 200%[x] increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional 5–80%[x] increased damage."
+  },
+  {
+   "id": "helm-unique-generic-boost-nopowers",
+   "name": "Boost Helm",
+   "name_en": "Boost Helm",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "This is a test item used for max level boosts."
+  },
+  {
+   "id": "pants-unique-generic-boost-nopowers",
+   "name": "Boost Pants",
+   "name_en": "Boost Pants",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [],
+   "description": "This is a test item used for max level boosts."
+  },
+  {
+   "id": "s05-bsk-helm-unique-generic-001",
+   "name": "Crown of Lucion",
+   "name_en": "Crown of Lucion",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "Each time you use a Skill with a Primary Resource Cost, gain 5.0%[x] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times."
+  },
+  {
+   "id": "s05-bsk-gloves-unique-generic-001",
+   "name": "Endurant Faith",
+   "name_en": "Endurant Faith",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "When you would be damaged for at least 30% of your Maximum Life at once, it is instead distributed over the next 4 seconds and reduced by 10–15%."
+  },
+  {
+   "id": "gloves-unique-generic-002",
+   "name": "Fists of Fate",
+   "name_en": "Fists of Fate",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "Your attacks randomly deal 1% to 10–250% of their normal damage."
+  },
+  {
+   "id": "boots-unique-generic-002",
+   "name": "Flickerstep",
+   "name_en": "Flickerstep",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [],
+   "description": "Each enemy you Evade through reduces your active Ultimate Cooldown by 3.0–5.0 seconds, up to 10 seconds."
+  },
+  {
+   "id": "gloves-unique-generic-003",
+   "name": "Frostburn",
+   "name_en": "Frostburn",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "Lucky Hit: Up to a 50% chance to Freeze enemies for 1 second.\r\n\r\nYou deal 10–40%[x] increased damage to Frozen enemies."
+  },
+  {
+   "id": "helm-unique-generic-003",
+   "name": "Godslayer Crown",
+   "name_en": "Godslayer Crown",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "When you attempt to Incapacitate an enemy, you mark them and all surrounding enemies, pulling them in and dealing 7.5–10.0%[x] increased damage to them."
+  },
+  {
+   "id": "helm-unique-generic-005",
+   "name": "Leoric's Crown",
+   "name_en": "Leoric's Crown",
+   "rarity": "unique",
+   "slot": "helm",
+   "type": "Helm",
+   "classes": [],
+   "description": "This item counts as Jewelry and increases the effect of any gem socketed into the helm by 15–35%[x]"
+  },
+  {
+   "id": "s05-bsk-amulet-unique-generic-001",
+   "name": "Locran's Talisman",
+   "name_en": "Locran's Talisman",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "Critical Strikes deal 80–1000%[x] increased damage but your Critical Strike Chance is reduced by +50%."
+  },
+  {
+   "id": "ring-unique-generic-100",
+   "name": "Mother's Embrace",
+   "name_en": "Mother's Embrace",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "If a Core Skill hits 4 or more enemies, 10–50% of the Resource cost is refunded."
+  },
+  {
+   "id": "gloves-unique-generic-006",
+   "name": "Nemesis Bracers",
+   "name_en": "Nemesis Bracers",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "Shrines will spawn an Elite Pack."
+  },
+  {
+   "id": "pacttest-amulet-unique",
+   "name": "Pact Amulet",
+   "name_en": "Pact Amulet",
+   "rarity": "unique",
+   "slot": "amulet",
+   "type": "Amulet",
+   "classes": [],
+   "description": "If you have at least 2 Blue Pacts, double in size."
+  },
+  {
+   "id": "gloves-unique-generic-004",
+   "name": "Paingorger's Gauntlets",
+   "name_en": "Paingorger's Gauntlets",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "Damaging enemies with a Non-Basic Skill cast marks them for 3 seconds. When a Basic Skill first hits a marked enemy, the Basic Skill's damage is echoed to all marked enemies, dealing 5–100%[x] increased damage."
+  },
+  {
+   "id": "boots-unique-generic-001",
+   "name": "Penitent Greaves",
+   "name_en": "Penitent Greaves",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [],
+   "description": "You are permanently Unhindered and leave behind a trail of frost that Chills enemies. \r\n\r\nYour Chill effects cause enemies to take 5–10%[x] increased damage from you."
+  },
+  {
+   "id": "s05-bsk-boots-unique-generic-001",
+   "name": "Rakanoth's Wake",
+   "name_en": "Rakanoth's Wake",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [],
+   "description": "When you cast a Skill with a Cooldown, you explode, dealing # Fire damage."
+  },
+  {
+   "id": "chest-unique-generic-100",
+   "name": "Razorplate",
+   "name_en": "Razorplate",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [],
+   "description": "Thorns has a 30% chance to deal 5–200%[x] increased damage."
+  },
+  {
+   "id": "ring-unique-generic-106-x2",
+   "name": "Sliver of Hate",
+   "name_en": "Sliver of Hate",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "Chance on being hit to unleash Hatred, Fearing and inflicting # Corrupting damage over 5 seconds to surrounding enemies."
+  },
+  {
+   "id": "chest-unique-generic-101",
+   "name": "Soulbrand",
+   "name_en": "Soulbrand",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [],
+   "description": "Your Healing Potions grant a Barrier for 100% of your Maximum Life for 1 second.\r\n\r\nYou gain 5–25% Damage Reduction while you have a Barrier and may drink your Healing Potion while at full Life."
+  },
+  {
+   "id": "chest-unique-generic-104",
+   "name": "Squirt's Blouse",
+   "name_en": "Squirt's Blouse",
+   "rarity": "unique",
+   "slot": "chest",
+   "type": "ChestArmor",
+   "classes": [],
+   "description": "While not taking damage, you take up to 50% more damage and deal up to 35–300%[x] more damage. This bonus is reset upon getting hit."
+  },
+  {
+   "id": "ring-unique-generic-108",
+   "name": "Stone of Jordan",
+   "name_en": "Stone of Jordan",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "Your Resistances are each equal to your highest, and you deal 15–1000%[x] more damage of that Element."
+  },
+  {
+   "id": "pants-unique-generic-101",
+   "name": "Tassets of the Dawning Sky",
+   "name_en": "Tassets of the Dawning Sky",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [],
+   "description": "When you take damage from a Non-Physical damage type, you gain +10.0–+130.0% Resistance to that damage type for 6 seconds. This effect can only apply to one damage type at a time."
+  },
+  {
+   "id": "pants-unique-generic-100",
+   "name": "Temerity",
+   "name_en": "Temerity",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [],
+   "description": "Effects that Heal you beyond 100% Life grant you Barrier equal to 10–80% of the overhealed amount that lasts for 4 seconds. \r\n\r\nYou may now drink your Healing Potion while at full Life."
+  },
+  {
+   "id": "pants-unique-generic-102",
+   "name": "Tibault's Will",
+   "name_en": "Tibault's Will",
+   "rarity": "unique",
+   "slot": "pants",
+   "type": "Legs",
+   "classes": [],
+   "description": "You deal 5–15%[x] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after."
+  },
+  {
+   "id": "ring-unique-generic-103",
+   "name": "Wendigo Brand",
+   "name_en": "Wendigo Brand",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "Every 15 enemies killed in the last 10–50 seconds increases your damage by 2%[x], and Armor by +1%."
+  },
+  {
+   "id": "gloves-unique-rogue-101",
+   "name": "Wilted Potential",
+   "name_en": "Wilted Potential",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "This item is worthless as its power has been lost."
+  },
+  {
+   "id": "gloves-unique-generic-005",
+   "name": "Wyrdskin",
+   "name_en": "Wyrdskin",
+   "rarity": "unique",
+   "slot": "gloves",
+   "type": "Gloves",
+   "classes": [],
+   "description": "Attacks apply Vulnerable to Distant Enemies, and Weakened to Close Enemies. You deal 10–30%[x] increased damage to Enemies that are both Vulnerable and Weakened."
+  },
+  {
+   "id": "ring-unique-generic-102",
+   "name": "X'Fal's Corroded Signet",
+   "name_en": "X'Fal's Corroded Signet",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "Each Damage over Time type you apply explodes every second, dealing # damage over 4 seconds to surrounding enemies."
+  },
+  {
+   "id": "boots-unique-generic-003",
+   "name": "Yen's Blessing",
+   "name_en": "Yen's Blessing",
+   "rarity": "unique",
+   "slot": "boots",
+   "type": "Boots",
+   "classes": [],
+   "description": "Casting a Skill has a 10–40% chance to trigger a Non-Mobility, Non-Ultimate Skill that is currently on Cooldown. Can only occur once every 8 seconds."
+  },
+  {
+   "id": "x1-ring-unique-generic-104",
+   "name": "[PH] Thorn Pulse",
+   "name_en": "[PH] Thorn Pulse",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [],
+   "description": "You continually pulse Thorns damage every 5 seconds. The frequency increases up to 1s for 10 enemies."
+  },
+  {
+   "id": "2haxe-unique-generic-001",
+   "name": "Messerschmidt's Reaver",
+   "name_en": "Messerschmidt's Reaver",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe2H",
+   "classes": [
+    "druid",
+    "barbarian",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Lucky Hit: Attacks have up to a 10–20% chance to explode, dealing # Fire Damage and reducing your Cooldowns by 1 second."
+  },
+  {
+   "id": "1haxe-unique-generic-001",
+   "name": "The Butcher's Cleaver",
+   "name_en": "The Butcher's Cleaver",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe",
+   "classes": [
+    "druid",
+    "barbarian",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Your attacks Critically Strike Injured Enemies. Killing Elites Fears and Slows nearby enemies by 10–85% for 2 seconds."
+  },
+  {
+   "id": "2hmace-unique-generic-001",
+   "name": "The Furnace",
+   "name_en": "The Furnace",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Mace2H",
+   "classes": [
+    "druid",
+    "barbarian",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "You deal 10–75%[x] more damage to Elites."
+  },
+  {
+   "id": "1haxe-unique-generic-003",
+   "name": "Thousand-Eye Reaver",
+   "name_en": "Thousand-Eye Reaver",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Axe",
+   "classes": [
+    "druid",
+    "barbarian",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Moving grants Ferocity, and Maximum Ferocity is increased by 2. Ferocity also increases Movement Speed by +2–+6% per stack."
+  },
+  {
+   "id": "2hpolearm-unique-generic-002",
+   "name": "Arioc's Needle",
+   "name_en": "Arioc's Needle",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Polearm",
+   "classes": [
+    "druid",
+    "barbarian",
+    "spiritborn"
+   ],
+   "description": "Gain +50% Deadly Strike Chance. Your Deadly Strikes deal 10–35%[x] increased damage."
+  },
+  {
+   "id": "2hpolearm-unique-af-001",
+   "name": "Coop de Grâce",
+   "name_en": "Coop de Grâce",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Polearm",
+   "classes": [
+    "druid",
+    "barbarian",
+    "spiritborn"
+   ],
+   "description": "Lucky Hit: Damage to Injured enemies has up to a 5–10% chance to spawn a flock of explosive chickens."
+  },
+  {
+   "id": "1hshield-unique-af-001",
+   "name": "Eggis",
+   "name_en": "Eggis",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Shield",
+   "classes": [
+    "necromancer",
+    "paladin"
+   ],
+   "description": "Blocking an attack has a chance to turn the attacker into a Feared chicken for 2.0–3.0 seconds."
+  },
+  {
+   "id": "2hstaff-unique-generic-boost-nopowers-8",
+   "name": "Boost Staff",
+   "name_en": "Boost Staff",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer",
+    "druid"
+   ],
+   "description": "This is a test item used for max level boosts."
+  },
+  {
+   "id": "2hstaff-unique-af-001",
+   "name": "Cluckonomicon",
+   "name_en": "Cluckonomicon",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Staff",
+   "classes": [
+    "sorcerer",
+    "druid"
+   ],
+   "description": "Pecking loose stones grant Henlightenment."
+  },
+  {
+   "id": "1hsword-unique-generic-100",
+   "name": "Azurewrath",
+   "name_en": "Azurewrath",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "After Freeze expires, enemies take 10–120% of the damage you dealt to them while Frozen."
+  },
+  {
+   "id": "1hdagger-unique-generic-boost-nopowers1",
+   "name": "Boost Dagger",
+   "name_en": "Boost Dagger",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "This is a test item used for max level boosts."
+  },
+  {
+   "id": "1hsword-unique-generic-103",
+   "name": "In-Geom",
+   "name_en": "In-Geom",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Defeating an Elite pack reduces your Skill Cooldowns by 2–8 seconds for 15 seconds."
+  },
+  {
+   "id": "s05-bsk-1hsword-unique-generic-001",
+   "name": "Shard of Verathiel",
+   "name_en": "Shard of Verathiel",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Sword",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "description": "Basic Skills deal 10–70%[x] increased damage but additionally cost 25 Primary Resource."
+  },
+  {
+   "id": "1hdagger-unique-generic-001",
+   "name": "Rustbitten Dirk",
+   "name_en": "Rustbitten Dirk",
+   "rarity": "unique",
+   "slot": "weapon",
+   "type": "Dagger",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "rogue",
+    "necromancer",
+    "warlock"
+   ],
+   "description": "Deal 10–90%[x] increased damage to isolated enemies."
+  },
+  {
+   "id": "ring-unique-generic-104-x2",
+   "name": "Thundergod's Blessing",
+   "name_en": "Thundergod's Blessing",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "description": "Lightning damage against Close enemies has a 25% chance to grant Resolve and deal 10–300%[x] increased damage."
+  },
+  {
+   "id": "1hfocus-unique-generic-001",
+   "name": "Henri's Perquisition",
+   "name_en": "Henri's Perquisition",
+   "rarity": "unique",
+   "slot": "offhand",
+   "type": "Focus",
+   "classes": [
+    "sorcerer",
+    "necromancer",
+    "warlock"
+   ],
+   "description": "You gain Primary Stat equal to 10–85%[x] of your Dexterity."
+  },
+  {
+   "id": "ring-unique-generic-105-x2",
+   "name": "Signet of Pelghain",
+   "name_en": "Signet of Pelghain",
+   "rarity": "unique",
+   "slot": "ring",
+   "type": "Ring",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "description": "Your Freeze effects cause enemies to permanently take 5–10%[x] increased Cold damage from you for each second they are Frozen."
+  }
+ ]
+}

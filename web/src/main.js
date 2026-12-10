@@ -8,6 +8,8 @@ const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: "/", component: Home, meta: { title: "My-Diablo｜庇護之地資料站" } },
+    { path: "/uniques", component: () => import("./pages/Uniques.vue"), meta: { title: "暗金裝備｜My-Diablo" } },
+    { path: "/legendaries", component: () => import("./pages/Legendaries.vue"), meta: { title: "傳奇威能｜My-Diablo" } },
     { path: "/guestbook", component: () => import("./pages/Guestbook.vue"), meta: { title: "留言板｜My-Diablo" } },
     { path: "/about", component: () => import("./pages/About.vue"), meta: { title: "關於本站｜My-Diablo" } },
     { path: "/:path(.*)*", component: () => import("./pages/NotFound.vue"), meta: { title: "找不到頁面｜My-Diablo" } }

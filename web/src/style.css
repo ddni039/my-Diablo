@@ -87,4 +87,19 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 #list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
 #list li { padding: 16px 20px; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--blood); overflow-wrap: anywhere; }
 
+/* 傳奇威能查詢 */
+.notice { padding: 10px 14px; border-left: 3px solid var(--blood); background: rgb(179 38 30 / .12); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+.chip { min-height: 40px; padding: 6px 14px; font-weight: 400; color: var(--muted); background: var(--card); border-color: var(--border); }
+.chip:hover { color: var(--fg); background: var(--card-hi); box-shadow: none; }
+.chip[aria-pressed="true"] { color: var(--fg); background: rgb(179 38 30 / .35); border-color: var(--gold); }
+.count { font-size: 14px; margin-bottom: 12px; }
+.card h3 { padding-right: 64px; overflow-wrap: anywhere; }
+.card .en { font-size: 13px; margin-bottom: 6px; }
+.source { font-size: 13px; margin-top: 24px; }
+.filter-label { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--gold); }
+.filter-label + .chips { margin-top: 8px; }
+.card p.desc { white-space: pre-line; }
+.card p.slots { margin-top: 10px; font-size: 13px; color: var(--gold); opacity: .8; }
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

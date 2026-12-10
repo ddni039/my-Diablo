@@ -18,8 +18,8 @@ const timers = computed(() => {
 });
 
 const databases = [
-  { title: "暗金裝備", desc: "依職業、部位篩選，看完整特殊效果" },
-  { title: "威能", desc: "傳奇威能效果與取得方式" },
+  { title: "暗金裝備", desc: "依職業、部位篩選，看完整特殊效果", to: "/uniques" },
+  { title: "威能", desc: "傳奇威能效果與取得方式", to: "/legendaries" },
   { title: "赫拉迪姆詞綴", desc: "S16 新增詞綴一覽" },
   { title: "Boss 掉落", desc: "各 Boss 的專屬掉落物" }
 ];
@@ -57,7 +57,10 @@ onUnmounted(() => clearInterval(timer));
     <section id="data" class="section">
       <h2>資料庫</h2>
       <div class="grid">
-        <div v-for="d in databases" :key="d.title" class="card"><span class="tag">籌備中</span><h3>{{ d.title }}</h3><p>{{ d.desc }}</p></div>
+        <template v-for="d in databases" :key="d.title">
+          <RouterLink v-if="d.to" :to="d.to" class="card"><h3>{{ d.title }}</h3><p>{{ d.desc }}</p></RouterLink>
+          <div v-else class="card"><span class="tag">籌備中</span><h3>{{ d.title }}</h3><p>{{ d.desc }}</p></div>
+        </template>
       </div>
     </section>
 

@@ -1,0 +1,5848 @@
+{
+ "season": "S16",
+ "sample": false,
+ "source": "DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）",
+ "items": [
+  {
+   "id": "legendary_barb_102",
+   "name": "Aspect of Anemia",
+   "name_en": "Aspect of Anemia",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Damaging enemies affected by Damage over Time or Vulnerable enemies has up to a 20–30% chance to Stun them for 2 seconds."
+  },
+  {
+   "id": "legendary_barb_022",
+   "name": "Aspect of Berserk Fury",
+   "name_en": "Aspect of Berserk Fury",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "You gain 7.0–11.0 Fury per second while Berserking."
+  },
+  {
+   "id": "legendary_barb_001",
+   "name": "Aspect of Berserk Ripping",
+   "name_en": "Aspect of Berserk Ripping",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While Berserking, your direct damage inflicts 40–60% bonus Bleeding damage over 5 seconds."
+  },
+  {
+   "id": "legendary_barb_010_x2",
+   "name": "Aspect of Booming Voice",
+   "name_en": "Aspect of Booming Voice",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Shout Skill effect durations are increased by +20–+35% and Weaken enemies for 5 seconds."
+  },
+  {
+   "id": "legendary_barb_020",
+   "name": "Aspect of Encroaching Wrath",
+   "name_en": "Aspect of Encroaching Wrath",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "After spending 100 Fury, you deal 40–60%[x] increased Brawling Skill damage for 4 seconds."
+  },
+  {
+   "id": "legendary_barb_013_x2",
+   "name": "Aspect of Furious Impulse",
+   "name_en": "Aspect of Furious Impulse",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Each time you swap weapons, gain 7–14.5 Fury."
+  },
+  {
+   "id": "legendary_barb_117",
+   "name": "Aspect of Incendiary Fissures",
+   "name_en": "Aspect of Incendiary Fissures",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Earthquakes deal 80–120%[x] increased damage and their damage is converted into Fire."
+  },
+  {
+   "id": "legendary_barb_110",
+   "name": "Aspect of Limitless Rage",
+   "name_en": "Aspect of Limitless Rage",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Each point of Fury you generate increases your damage by 0.50–0.75%[x], up to 350 Fury. This bonus is lost after 4 seconds."
+  },
+  {
+   "id": "legendary_barb_003_x2",
+   "name": "Aspect of Walloping",
+   "name_en": "Aspect of Walloping",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Skills while wielding a Bludgeoning weapon deal 40–60%[x] increased damage if the enemy is Incapacitated or Vulnerable."
+  },
+  {
+   "id": "legendary_barb_001_x2",
+   "name": "Aspect of the Warpath",
+   "name_en": "Aspect of the Warpath",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While you have Overpower charges, your attacks while wielding a Bludgeoning weapon deal 40–60%[x] increased damage."
+  },
+  {
+   "id": "legendary_barb_011_x2",
+   "name": "Battle Fervor's Aspect",
+   "name_en": "Battle Fervor's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Brawling Skills grant Berserking for 5 seconds on their first hit. Gain 10.0–17.5% Damage Reduction while Berserking."
+  },
+  {
+   "id": "legendary_barb_058_x2",
+   "name": "Battle-Mad Aspect",
+   "name_en": "Battle-Mad Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "After swapping weapons 5 times gain Berserking for 4 seconds. Additionally, you deal 10.0–15.0%[x] increased damage while Berserking."
+  },
+  {
+   "id": "legendary_barb_107",
+   "name": "Bear Clan Berserker's Aspect",
+   "name_en": "Bear Clan Berserker's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Kills while Berserking increases the Cooldown Rate of your Brawling Skills by 50–75% for 2 seconds."
+  },
+  {
+   "id": "legendary_barb_004_x2",
+   "name": "Cut to the Bone Aspect",
+   "name_en": "Cut to the Bone Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Damage Over Time effects deal 40.0–60.0%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_barb_006_x2",
+   "name": "Heavy Hitting Aspect",
+   "name_en": "Heavy Hitting Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your skills that create Iron Shrapnel, Earthquakes, or Dust Devils deal 40.0–60.0%[x] increased damage."
+  },
+  {
+   "id": "legendary_barb_005",
+   "name": "Iron Blood Aspect",
+   "name_en": "Iron Blood Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain 3.9–5.9% Damage Reduction for each Nearby Bleeding enemy up to 19.5–29.5% maximum."
+  },
+  {
+   "id": "legendary_barb_008_x2",
+   "name": "Irrepressible Aspect",
+   "name_en": "Irrepressible Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Casting a Weapon Mastery Skill Fortifies you for 5% of your Maximum Life. Increase your Maximum Life by +30–+45%."
+  },
+  {
+   "id": "legendary_barb_015_x2",
+   "name": "Progenitor's Aspect",
+   "name_en": "Progenitor's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your skills that summon Ancients deal 40.0–60.0%[x] increased damage."
+  },
+  {
+   "id": "legendary_barb_007_x2",
+   "name": "Raid Leader's Aspect",
+   "name_en": "Raid Leader's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Shouts grant you 7–10%[x] Damage Reduction and also Heal allies for 4.0–6.0%[x] of their Maximum Life per second."
+  },
+  {
+   "id": "legendary_barb_003",
+   "name": "Skullbreaker's Aspect",
+   "name_en": "Skullbreaker's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Incapacitating a Bleeding enemy deals 40–60% of their total Bleeding amount as Physical damage."
+  },
+  {
+   "id": "legendary_barb_112",
+   "name": "Wanton Rupture Aspect",
+   "name_en": "Wanton Rupture Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "All Damage Over Time durations and damage is increased by 19.5–29.5%[x]."
+  },
+  {
+   "id": "legendary_barb_004",
+   "name": "Weapon Master's Aspect",
+   "name_en": "Weapon Master's Aspect",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Weapon Mastery Skills Stun enemies for 1.0–2.5 seconds. Enemies can be Stunned this way once every 5 seconds. Your Weapon Mastery Skills have an additional Charge and deal 10–25%[x] increased damage."
+  },
+  {
+   "id": "legendary_druid_104_x2",
+   "name": "Archdruid's Aspect",
+   "name_en": "Archdruid's Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain an additional passive bonus for each Druid form:\r\n\r\n•  Human: 45–60%[x] increased damage to Distant enemies.\r\n•  Werewolf: 45–60%[x] increased Critical Strike Damage to Close enemies.\r\n•  Werebear: 45–60%[x] increased damage while you have Resolve."
+  },
+  {
+   "id": "legendary_druid_074_x2",
+   "name": "Aspect of Human Ingenuity",
+   "name_en": "Aspect of Human Ingenuity",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Human Skills' first hit Pull Close enemies towards the hit enemy and Immobilize them for 2 seconds. May only occur once every 5 seconds.\r\n\r\nEnemies take 60–75%[x] increased damage from your Human Skills."
+  },
+  {
+   "id": "legendary_druid_026_x2",
+   "name": "Aspect of Mending Stone",
+   "name_en": "Aspect of Mending Stone",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Earth Skills Fortify you for 4.00–6.00% of your Maximum Life when first dealing damage."
+  },
+  {
+   "id": "legendary_druid_029",
+   "name": "Aspect of Natural Balance",
+   "name_en": "Aspect of Natural Balance",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting a Storm Skill grants your Earth Skills 50.0–70.0%[x] Critical Strike Damage for 4 seconds.\r\n\r\nCasting a Earth Skill increases the Critical Strike Chance of Storm Skills by +10.0–+20.0% for 4 seconds."
+  },
+  {
+   "id": "legendary_druid_062_x2",
+   "name": "Aspect of Natural Instincts",
+   "name_en": "Aspect of Natural Instincts",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Druid form gains a bonus every 5.0–7.0 seconds:\r\n\r\n•  Wolf 1 stack of Ferocity.\r\n•  Bear 1 stack of  Overpower.\r\n•  Human 1 stack of  Resolve."
+  },
+  {
+   "id": "legendary_druid_038",
+   "name": "Aspect of the Changeling's Debt",
+   "name_en": "Aspect of the Changeling's Debt",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 40–60%[x] increased Werebear Skill damage to Poisoned enemies or Werewolf Skill damage to Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_druid_013_x2",
+   "name": "Aspect of the Followed Path",
+   "name_en": "Aspect of the Followed Path",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Skills Cast in the base Shapeshift form gain 65–80%[x] increased damage."
+  },
+  {
+   "id": "legendary_druid_002_x2",
+   "name": "Aspect of the Shapeshifter",
+   "name_en": "Aspect of the Shapeshifter",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your form bonuses are maintained and you deal 12.0–19.5% increased damage for 4 seconds when shapeshifting into a different form."
+  },
+  {
+   "id": "legendary_druid_117",
+   "name": "Aspect of the Stampede",
+   "name_en": "Aspect of the Stampede",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 1 additional Companion. In addition, your Companion Skills deal 35–55%[x] bonus damage."
+  },
+  {
+   "id": "legendary_druid_066_x2",
+   "name": "Aspect of the Ursine Horror",
+   "name_en": "Aspect of the Ursine Horror",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While in Werebear form, you receive 15% additional Healing from all sources. In addition, every 2.0–4.0 seconds, gain 1 stack of Overpower."
+  },
+  {
+   "id": "legendary_druid_106_x2",
+   "name": "Aspect of the Wildrage",
+   "name_en": "Aspect of the Wildrage",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Companion Skills gain 1 additional charge and their Cooldowns are reduced by 5.0–12.5 seconds."
+  },
+  {
+   "id": "legendary_druid_060",
+   "name": "Balanced Aspect",
+   "name_en": "Balanced Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Maximum Spirit is increased by 50. Casting a Skill with a Cooldown increases Spirit Generation by 20–35 for 8 seconds."
+  },
+  {
+   "id": "legendary_druid_023",
+   "name": "Crashstone Aspect",
+   "name_en": "Crashstone Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Earth Skills deal 50–70%[x] increased damage to Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_druid_077_x2",
+   "name": "Envenomed Aspect",
+   "name_en": "Envenomed Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You gain +45–+65% increased Damage to Poisoned enemies. Poisoning an enemy makes them Vulnerable."
+  },
+  {
+   "id": "legendary_druid_115",
+   "name": "Lightning Dancer's Aspect",
+   "name_en": "Lightning Dancer's Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Dancing Bolt deals 100–145%[x] increased damage and moves 50% faster."
+  },
+  {
+   "id": "legendary_druid_005",
+   "name": "Mangled Aspect",
+   "name_en": "Mangled Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "While Shapeshifted, you gain +20–+35% increased Spirit Generation."
+  },
+  {
+   "id": "legendary_druid_078_x2",
+   "name": "Nature's Reach Aspect",
+   "name_en": "Nature's Reach Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Human Skills deal an additional 65–85%[x] bonus damage to Distant enemies."
+  },
+  {
+   "id": "legendary_druid_028_x2",
+   "name": "Overcharged Aspect",
+   "name_en": "Overcharged Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Storm Skill damage makes enemies Vulnerable for 4 seconds. You deal 15.0–22.5%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_druid_113_x2",
+   "name": "Powershifting Aspect",
+   "name_en": "Powershifting Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 10.0–15.0%[x] bonus damage for 6 seconds whenever you Shapeshift into a different form. Stacks up to 4 times."
+  },
+  {
+   "id": "legendary_druid_122_x2",
+   "name": "Raw Might Aspect",
+   "name_en": "Raw Might Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Werebear Skill damage Stuns enemies for 2.0–3.5 seconds. Enemies can be Stunned this way every 5 seconds."
+  },
+  {
+   "id": "legendary_druid_047_x2",
+   "name": "Seismic-shift Aspect",
+   "name_en": "Seismic-shift Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Earth Skills deal 120–180%[x] damage to Healthy enemies."
+  },
+  {
+   "id": "legendary_druid_080",
+   "name": "Shepherd's Aspect",
+   "name_en": "Shepherd's Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Companion Skills deal an additional 2.0–3.0%[x] damage per Companion you have."
+  },
+  {
+   "id": "legendary_druid_109_x2",
+   "name": "Shifter's Aspect",
+   "name_en": "Shifter's Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your form bonuses are increased by 60–80%[x].\r\n\r\nShifting into any form grants you 7.0–10.0%[x] Damage Reduction for 5 seconds."
+  },
+  {
+   "id": "legendary_druid_111",
+   "name": "Stoneworker's Aspect",
+   "name_en": "Stoneworker's Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Tectonic Spikes gain 80–100%[x] increased damage, and its Size is increased by 50%."
+  },
+  {
+   "id": "legendary_druid_100",
+   "name": "Vigorous Aspect",
+   "name_en": "Vigorous Aspect",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain 20–35%[x] Damage Reduction while Shapeshifted into a Werewolf or Human."
+  },
+  {
+   "id": "legendary_necro_133",
+   "name": "Aspect of Amplified Damage",
+   "name_en": "Aspect of Amplified Damage",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 40–60%[x] increased damage to Cursed enemies."
+  },
+  {
+   "id": "legendary_necro_101",
+   "name": "Aspect of Bursting Bones",
+   "name_en": "Aspect of Bursting Bones",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Bone Skills gain 0.3–0.4%[x] increased damage for every 1 Maximum Essence you have, up to 200."
+  },
+  {
+   "id": "legendary_necro_028",
+   "name": "Aspect of Coalesced Blood",
+   "name_en": "Aspect of Coalesced Blood",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Skills deal 50–70%[x] increased damage while you are Healthy."
+  },
+  {
+   "id": "x1_legendary_necro_129",
+   "name": "Aspect of Compound Fracture",
+   "name_en": "Aspect of Compound Fracture",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "After Critically Striking 10 times with Bone Skills, your Bone Skills deal 50–70%[x] increased damage for 5 seconds."
+  },
+  {
+   "id": "legendary_necro_132",
+   "name": "Aspect of Creeping Cadaver",
+   "name_en": "Aspect of Creeping Cadaver",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 20 meters traveled triggers a random equipped Corpse Skill. Consuming a Corpse increases your Movement Speed by 10–25% for 4 seconds."
+  },
+  {
+   "id": "legendary_necro_067_x2",
+   "name": "Aspect of Death's Defense",
+   "name_en": "Aspect of Death's Defense",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You and your Minions gain 30–50%[x] increased Maximum Life."
+  },
+  {
+   "id": "legendary_necro_022_x2",
+   "name": "Aspect of Debilitating Darkness",
+   "name_en": "Aspect of Debilitating Darkness",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Desecrated Ground deals 30–45%[x] increased damage and makes enemies Vulnerable."
+  },
+  {
+   "id": "legendary_necro_107",
+   "name": "Aspect of Decay",
+   "name_en": "Aspect of Decay",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 65–85%[x] increased Corrupting and Frostbite damage."
+  },
+  {
+   "id": "legendary_necro_036",
+   "name": "Aspect of Gloom",
+   "name_en": "Aspect of Gloom",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "When you damage enemies with Darkness Skills, they take 15–30%[x] increased damage from your Darkness Skills for 2 seconds, stacking up to 4 times."
+  },
+  {
+   "id": "legendary_necro_115",
+   "name": "Aspect of Hardened Bones",
+   "name_en": "Aspect of Hardened Bones",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You gain 25–40% increased Damage Reduction. When you take damage, you have a 5–20% chance to form a Corpse."
+  },
+  {
+   "id": "legendary_necro_003_x2",
+   "name": "Aspect of Hewed Flesh",
+   "name_en": "Aspect of Hewed Flesh",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a 25% chance to form a Corpse at the target's location. Your Corpse Skills deal 15.0–22.5%[x] increased damage."
+  },
+  {
+   "id": "x1_legendary_necro_130",
+   "name": "Aspect of Natural Selection",
+   "name_en": "Aspect of Natural Selection",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While you have only 1 active Minion type, that Minion type deals 50–70%[x] increased damage and gains 40–60%[x] increased Maximum Life."
+  },
+  {
+   "id": "legendary_necro_113",
+   "name": "Aspect of Potent Blood",
+   "name_en": "Aspect of Potent Blood",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Orbs grant 20–35 Essence."
+  },
+  {
+   "id": "legendary_necro_125",
+   "name": "Aspect of Rapid Ossification",
+   "name_en": "Aspect of Rapid Ossification",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Every 100 Essence you spend reduces the cooldowns of your Bone Skills by 2–17 seconds. Your Bone damage is increased by 20%[x]."
+  },
+  {
+   "id": "legendary_necro_111",
+   "name": "Aspect of Rathma's Chosen",
+   "name_en": "Aspect of Rathma's Chosen",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Skills have +40–+60% increased Attack Speed while you are Fortified."
+  },
+  {
+   "id": "legendary_necro_038",
+   "name": "Aspect of Serration",
+   "name_en": "Aspect of Serration",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Corpse and Bone Skills gain +10% increased Critical Strike Chance and 40–60%[x] increased Critical Strike Damage."
+  },
+  {
+   "id": "legendary_necro_054_x2",
+   "name": "Aspect of Shielding Bones",
+   "name_en": "Aspect of Shielding Bones",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Bone Skill grants 2 stacks of Resolve. Gain +30–+40% increased All Resistances while you have Resolve."
+  },
+  {
+   "id": "legendary_necro_104",
+   "name": "Aspect of Terror",
+   "name_en": "Aspect of Terror",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Darkness Skills deal 25.0–35.0%[x] increased damage to Crowd Controlled enemies and 25.0–35.0%[x] increased damage to Elites. These bonuses can stack."
+  },
+  {
+   "id": "legendary_necro_029",
+   "name": "Aspect of Thickened Blood",
+   "name_en": "Aspect of Thickened Blood",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Skills deal up to 60–90%[x] increased damage based on how Fortified you are."
+  },
+  {
+   "id": "legendary_necro_100",
+   "name": "Aspect of Torment",
+   "name_en": "Aspect of Torment",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Critical Strikes with Bone Skills increase your Essence Regeneration by 300.0–500.0%[x] for # seconds."
+  },
+  {
+   "id": "legendary_necro_122",
+   "name": "Aspect of Transfusion",
+   "name_en": "Aspect of Transfusion",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Blood Skills have up to a 30–50% chance to create a Blood Orb at the target's location."
+  },
+  {
+   "id": "legendary_necro_121",
+   "name": "Aspect of Ultimate Shadow",
+   "name_en": "Aspect of Ultimate Shadow",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Desecrated Ground deals 80–120%[x] increased damage and Slows enemies by 50%."
+  },
+  {
+   "id": "legendary_necro_112",
+   "name": "Aspect of Untimely Death",
+   "name_en": "Aspect of Untimely Death",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Every 10% of your Maximum Life Healed grants you grants you 60–90%[x] increased Blood Skill damage for 4 seconds."
+  },
+  {
+   "id": "legendary_necro_120_x2",
+   "name": "Aspect of the Embalmer",
+   "name_en": "Aspect of the Embalmer",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Consuming a Corpse has a 25% chance to spawn a Blood Orb. Blood Orb Healing is increased by 60–75%."
+  },
+  {
+   "id": "s05_bsk_malignant_necro_001",
+   "name": "Aspect of the Great Feast",
+   "name_en": "Aspect of the Great Feast",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While you have active Minions, your Summons deal 70–110%[x] increased damage, but each Minion Drains 2 Essence from you per second. \r\n\r\nWhile you have no active Minions, you deal 70–110%[x] increased damage, but 14 Essence Drains per second."
+  },
+  {
+   "id": "legendary_necro_124",
+   "name": "Aspect of the Long Shadow",
+   "name_en": "Aspect of the Long Shadow",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Your Corrupting effects have a 50.0–80.0% chance to generate 3 Essence."
+  },
+  {
+   "id": "legendary_necro_017",
+   "name": "Aspect of the Void",
+   "name_en": "Aspect of the Void",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Darkness Skills Weaken enemies for 4 seconds. Darkness Skills deal 10–25%[x] increased damage to Weakened enemies."
+  },
+  {
+   "id": "legendary_necro_016",
+   "name": "Bone Breaker's Aspect",
+   "name_en": "Bone Breaker's Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Bone Skills deal 60–100%[x] increased damage. This bonus is reduced by 10% per subsequent enemy hit."
+  },
+  {
+   "id": "legendary_necro_119",
+   "name": "Cadaverous Aspect",
+   "name_en": "Cadaverous Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Consuming a Corpse increases your damage by 9–16%[x] for 5 seconds, up to 45–80%[x]."
+  },
+  {
+   "id": "legendary_necro_110",
+   "name": "Fastblood Aspect",
+   "name_en": "Fastblood Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Orbs reduce your Ultimate Cooldown by 2.00–3.50 seconds."
+  },
+  {
+   "id": "legendary_necro_031",
+   "name": "Necrotic Carapace Aspect",
+   "name_en": "Necrotic Carapace Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 10–25% Damage Reduction. When a Corpse is formed from your Skills or your Minions, Fortify for 7% of your Maximum Life."
+  },
+  {
+   "id": "legendary_necro_117",
+   "name": "Requiem Aspect",
+   "name_en": "Requiem Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "You gain 7.0–22.0 Maximum Essence per active Minion."
+  },
+  {
+   "id": "legendary_necro_116",
+   "name": "Sacrificial Aspect",
+   "name_en": "Sacrificial Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Sacrifice bonuses are increased by 70–100%."
+  },
+  {
+   "id": "legendary_necro_032",
+   "name": "Shadow-Soaked Aspect",
+   "name_en": "Shadow-Soaked Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "While standing in Desecrated Ground and for 6 seconds after leaving it you gain +20–+40% Movement Speed and are Unhindered."
+  },
+  {
+   "id": "legendary_necro_012",
+   "name": "Splintering Aspect",
+   "name_en": "Splintering Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Bone Skills deal 50–70%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_necro_108",
+   "name": "Tides of Blood Aspect",
+   "name_en": "Tides of Blood Aspect",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Blood Skills deal 25–40%[x] increased damage while you have a stack of Overpower. This bonus is doubled while you are Healthy."
+  },
+  {
+   "id": "legendary_paladin_068",
+   "name": "Aspect of Angelic Masterwork",
+   "name_en": "Aspect of Angelic Masterwork",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your All Resistance is increased by 100–140% while in Arbiter form."
+  },
+  {
+   "id": "legendary_paladin_047",
+   "name": "Aspect of Ascension",
+   "name_en": "Aspect of Ascension",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting a Skill that grants Arbiter form increases your damage by 5.0–7.0%[x], stacking up to 10 times. All stacks are lost when leaving Arbiter form."
+  },
+  {
+   "id": "legendary_paladin_005",
+   "name": "Aspect of Celestial Strife",
+   "name_en": "Aspect of Celestial Strife",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While in Arbiter, kills grant 1.0–1.5%[x] increased Vulnerable damage, up to a maximum of 50–75%[x]."
+  },
+  {
+   "id": "legendary_paladin_075",
+   "name": "Aspect of Chastisement",
+   "name_en": "Aspect of Chastisement",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Juggernaut Skills deal 55–75%[x] increased damage to Bosses and Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_paladin_072",
+   "name": "Aspect of Contemplation",
+   "name_en": "Aspect of Contemplation",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Every time you consume Judgement, reduce one of your active Cooldowns by 0.10–0.20 seconds."
+  },
+  {
+   "id": "legendary_paladin_065",
+   "name": "Aspect of Dazzling Light",
+   "name_en": "Aspect of Dazzling Light",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "The first time you apply Judgement to an enemy, you Daze them for  1.0–3.0 seconds."
+  },
+  {
+   "id": "legendary_paladin_066",
+   "name": "Aspect of Dedication",
+   "name_en": "Aspect of Dedication",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 5–25 Faith every 10 times you consume Judgement."
+  },
+  {
+   "id": "legendary_paladin_076_x2",
+   "name": "Aspect of Excellence",
+   "name_en": "Aspect of Excellence",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Losing 8 Resolve grants 30–50% increased Retribution chance for 10 seconds.\r\n\r\nRetribution gains +50% increased Size."
+  },
+  {
+   "id": "legendary_paladin_062",
+   "name": "Aspect of Firm Decree",
+   "name_en": "Aspect of Firm Decree",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Judging an enemy grants you 20–35% Damage Reduction for 8 seconds."
+  },
+  {
+   "id": "legendary_paladin_080",
+   "name": "Aspect of Holy Cadence",
+   "name_en": "Aspect of Holy Cadence",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "When Judgement detonates you gain 25.0–35.0%[x] increased Movement Speed for 8 seconds."
+  },
+  {
+   "id": "legendary_paladin_082",
+   "name": "Aspect of Holy Punishment",
+   "name_en": "Aspect of Holy Punishment",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Holy and Fire damage are increased by 40.0–60.0%[x]."
+  },
+  {
+   "id": "legendary_paladin_038",
+   "name": "Aspect of Jacques' Fervor",
+   "name_en": "Aspect of Jacques' Fervor",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Each stack of Fervor drains 5 Faith per second to increase your damage by 25.0–30.0%[x]."
+  },
+  {
+   "id": "legendary_paladin_012",
+   "name": "Aspect of Lagera's Sovereignty",
+   "name_en": "Aspect of Lagera's Sovereignty",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Disciple Skills deal 40.0–60.0%[x] increased damage."
+  },
+  {
+   "id": "legendary_paladin_055",
+   "name": "Aspect of Militance",
+   "name_en": "Aspect of Militance",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Critically Striking has up to a 25% chance to Fortify for 0.2–0.5% of your Maximum Life for each stack of Fervor you have."
+  },
+  {
+   "id": "legendary_paladin_050",
+   "name": "Aspect of Pilgrim's Progress",
+   "name_en": "Aspect of Pilgrim's Progress",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Disciple Skills with Cooldowns generate up to 20–60 Faith based on how far your travel with them."
+  },
+  {
+   "id": "legendary_paladin_006",
+   "name": "Aspect of Proselytizing",
+   "name_en": "Aspect of Proselytizing",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Judicator Skills have a 40% chance to chain to a Close enemy for 50–150%[x] of their damage. If no enemy is within range, damage the initial target instead."
+  },
+  {
+   "id": "legendary_paladin_045",
+   "name": "Aspect of Tyrael's Jurisdiction",
+   "name_en": "Aspect of Tyrael's Jurisdiction",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Arbiter's Wing Strikes now seek nearby enemies and deal 160–240%[x] increased damage."
+  },
+  {
+   "id": "legendary_paladin_081",
+   "name": "Aspect of Utmost Glory",
+   "name_en": "Aspect of Utmost Glory",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While Healthy your Skills deal 20–35%[x] increased damage. Double this bonus against Weakened enemies."
+  },
+  {
+   "id": "legendary_paladin_052",
+   "name": "Aspect of Valiance",
+   "name_en": "Aspect of Valiance",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Valor Skills generate 1–6 Resolve when cast."
+  },
+  {
+   "id": "legendary_paladin_049",
+   "name": "Aspect of Watkins' Law",
+   "name_en": "Aspect of Watkins' Law",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Judicator Skills deal 45.0–65.0%[x] increased damage against enemies affected by Judgement, then consume and reapply Judgement. Consuming and reapplying can only happen once every 3 seconds per enemy."
+  },
+  {
+   "id": "legendary_paladin_071",
+   "name": "Aspect of the Arbiter's Zephyr",
+   "name_en": "Aspect of the Arbiter's Zephyr",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Arbiter's evade cooldown is reduced by 1.0–3.0 Seconds."
+  },
+  {
+   "id": "legendary_paladin_059_x2",
+   "name": "Aspect of the Disciple",
+   "name_en": "Aspect of the Disciple",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Disciple skills now Weaken enemies for 8 seconds. You take 10–25% reduced damage from Weakened enemies."
+  },
+  {
+   "id": "legendary_paladin_061",
+   "name": "Aspect of the Golden Hour",
+   "name_en": "Aspect of the Golden Hour",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Judgement detonations can detonate other Judgements early. \r\n\r\nJudgement deals 60–100%[x] increased damage."
+  },
+  {
+   "id": "legendary_paladin_048",
+   "name": "Aspect of the Judicator",
+   "name_en": "Aspect of the Judicator",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Increase the damage and size of Judgement's explosion by 60–80%[x]."
+  },
+  {
+   "id": "legendary_paladin_033",
+   "name": "Aspect of the Juggernaut's Covenant",
+   "name_en": "Aspect of the Juggernaut's Covenant",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Consuming Resolve stacks with Juggernaut Oath grants an additional 60–100%[x] damage."
+  },
+  {
+   "id": "legendary_paladin_063_x2",
+   "name": "Aspect of the Light's Mending",
+   "name_en": "Aspect of the Light's Mending",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Consuming Judgement Heals 2.5–5.5% of your Maximum Life to you and Nearby Allies."
+  },
+  {
+   "id": "legendary_paladin_007",
+   "name": "Aspect of the Valintyr",
+   "name_en": "Aspect of the Valintyr",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Justice Skills deal 60.0–80.0%[x] increased damage."
+  },
+  {
+   "id": "legendary_paladin_036",
+   "name": "Aspect of the Zealot's Covenant",
+   "name_en": "Aspect of the Zealot's Covenant",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Additional hits from Zealot Oath deal 100–120%[x] increased damage.\r\n\r\nYour Maximum Fervor is increased by 1 and its duration is increased by 2 seconds."
+  },
+  {
+   "id": "legendary_paladin_009_x2",
+   "name": "Lord of Blood's Aspect",
+   "name_en": "Lord of Blood's Aspect",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Zealot Skills have up to a 20% chance to heal you for 4.0–6.0% of your missing Life."
+  },
+  {
+   "id": "legendary_paladin_084",
+   "name": "Revelator's Aspect",
+   "name_en": "Revelator's Aspect",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Hitting enemies with Zealot Skills increases the damage they take from you by 1.40–1.80%[x], up to 70.00–90.00%[x]."
+  },
+  {
+   "id": "legendary_paladin_040",
+   "name": "The Penitent's Aspect",
+   "name_en": "The Penitent's Aspect",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Spending Health on a Skill grants you 5.0–15.0% Critical Strike Chance and 35–55%[x] Critical Strike Damage for 4 seconds."
+  },
+  {
+   "id": "legendary_paladin_011",
+   "name": "Vanguard's Aspect",
+   "name_en": "Vanguard's Aspect",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Juggernaut Skills deal 100–140%[x] increased damage to the first 3 enemies hit."
+  },
+  {
+   "id": "legendary_paladin_074",
+   "name": "Virtuous Aspect",
+   "name_en": "Virtuous Aspect",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Using a Valor skill increases your damage by 40–60%[x] for 7 seconds."
+  },
+  {
+   "id": "legendary_rogue_118",
+   "name": "Agile Aspect",
+   "name_en": "Agile Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting an Agility Skill increases your Movement Speed by 20–30%[x] and your Dodge Chance by 10% for 10 seconds."
+  },
+  {
+   "id": "legendary_rogue_153_x2",
+   "name": "Aspect of Aftermath",
+   "name_en": "Aspect of Aftermath",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting an Ultimate Skill generates 5.0–12.5 Energy per Skill Rank it has."
+  },
+  {
+   "id": "legendary_rogue_142_x2",
+   "name": "Aspect of Alchemical Advantage",
+   "name_en": "Aspect of Alchemical Advantage",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Dealing Non-Physical damage increases your Attack Speed and Lucky Hit Chance by +4.0–+6.0% for 8 seconds, up to +40.0–+60.0%."
+  },
+  {
+   "id": "legendary_rogue_028",
+   "name": "Aspect of Arrow Storms",
+   "name_en": "Aspect of Arrow Storms",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Every time you create an Arrow Storm, their damage is increased by 22.5–30.0%[x], up to 90.0–120.0%[x], for 3 seconds."
+  },
+  {
+   "id": "legendary_rogue_127",
+   "name": "Aspect of Artful Initiative",
+   "name_en": "Aspect of Artful Initiative",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "The amount of Stun Grenades you release is increased by 50%. Stun Grenades deal 40.0–50.0%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_136",
+   "name": "Aspect of Bitter Infection",
+   "name_en": "Aspect of Bitter Infection",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Imbuement Skills have up to a 100% chance to deal 80–120%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_148_x2",
+   "name": "Aspect of Concussive Blend",
+   "name_en": "Aspect of Concussive Blend",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Stun Grenades gain # increased Size and +60–+90% increased Crowd Control Duration."
+  },
+  {
+   "id": "legendary_rogue_138",
+   "name": "Aspect of Contamination",
+   "name_en": "Aspect of Contamination",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "When your Poison damage Critically Strikes, you deal 40–60%[x] increased Non-Physical damage for 9 seconds."
+  },
+  {
+   "id": "legendary_rogue_113",
+   "name": "Aspect of Corruption",
+   "name_en": "Aspect of Corruption",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Imbuement Skill effects have 40–60%[x] increased potency."
+  },
+  {
+   "id": "legendary_rogue_011",
+   "name": "Aspect of Encircling Blades",
+   "name_en": "Aspect of Encircling Blades",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Cutthroat Skills deal 40–55%[x] increased damage. This bonus increases to 50.9–70.0%[x] against Injured enemies."
+  },
+  {
+   "id": "legendary_rogue_145_x2",
+   "name": "Aspect of Entrapment",
+   "name_en": "Aspect of Entrapment",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies damaged by Trap or Grenade Skills take 8.0–12.0%[x] increased damage from you, up to 40–60%[x], for 4 seconds."
+  },
+  {
+   "id": "legendary_rogue_102_x2",
+   "name": "Aspect of Explosive Verve",
+   "name_en": "Aspect of Explosive Verve",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Whenever you arm a Trap or drop Grenades, you gain +25–+35% increased Movement Speed for 6 seconds."
+  },
+  {
+   "id": "legendary_rogue_003",
+   "name": "Aspect of Imitated Imbuement",
+   "name_en": "Aspect of Imitated Imbuement",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Shadow Clones and Shades also mimic the Imbuements applied to your Skills. \r\nCasting an Imbuement Skill increases your Non-physical damage by 40–60%[x] increased damage for 9 seconds."
+  },
+  {
+   "id": "legendary_rogue_149_x2",
+   "name": "Aspect of Iron Rain",
+   "name_en": "Aspect of Iron Rain",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Arrow Storms deal 15.0–25.0%[x] increased damage and continuously apply Vulnerable."
+  },
+  {
+   "id": "legendary_rogue_150_x2",
+   "name": "Aspect of Malice",
+   "name_en": "Aspect of Malice",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 40–55%[x] increased damage to Vulnerable enemies, and 14.5–20.0%[x] increased damage to Knocked Down enemies."
+  },
+  {
+   "id": "legendary_rogue_152_x2",
+   "name": "Aspect of Mending Obscurity",
+   "name_en": "Aspect of Mending Obscurity",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When entering Stealth and every second while Stealthed, you Heal for 10.5–21.8% of your Maximum Life. Breaking Stealth Fortifies you for 7.0–14.5% of your Maximum Life."
+  },
+  {
+   "id": "legendary_rogue_129_x2",
+   "name": "Aspect of Poisonous Clouds",
+   "name_en": "Aspect of Poisonous Clouds",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When entering Stealth, create a cloud that deals # Poison damage and Immobilizes enemies over 6 seconds. Poisoned enemies deal 7–10%[x] less damage to you."
+  },
+  {
+   "id": "legendary_rogue_135",
+   "name": "Aspect of Siphoning Strikes",
+   "name_en": "Aspect of Siphoning Strikes",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Cutthroat Skills have up to a 45–65% chance to Heal you for 3% of your Maximum Life."
+  },
+  {
+   "id": "legendary_rogue_108",
+   "name": "Aspect of Stolen Vigor",
+   "name_en": "Aspect of Stolen Vigor",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Weakening or Crowd Controlling enemies increases your Cutthroat Skill damage by 40–60%[x] for 6 seconds."
+  },
+  {
+   "id": "legendary_rogue_119_x2",
+   "name": "Aspect of Synergy",
+   "name_en": "Aspect of Synergy",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Using an Agility Skill reduces the Cooldown of a random Subterfuge Skill by 5.0–12.5 seconds, and vice versa."
+  },
+  {
+   "id": "s05_bsk_rogue_002",
+   "name": "Aspect of True Sight",
+   "name_en": "Aspect of True Sight",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 120–200%[x] increased damage to enemies marked by Inner Sight. While Inner Sight is full, you gain 60–100%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_020",
+   "name": "Aspect of Unstable Imbuements",
+   "name_en": "Aspect of Unstable Imbuements",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "When casting an Imbuement Skill you trigger an explosion around yourself, applying the Imbuement effects at 40–60%[x] increased potency and dealing # damage of the same type."
+  },
+  {
+   "id": "legendary_rogue_101_x2",
+   "name": "Blast-Trapper's Aspect",
+   "name_en": "Blast-Trapper's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Dealing damage to enemies affected by your Trap Skills has a 15–35% chance to cause an explosion that deals # Shadow damage and applies Vulnerable for 4 seconds."
+  },
+  {
+   "id": "legendary_rogue_131",
+   "name": "Breakneck Bandit's Aspect",
+   "name_en": "Breakneck Bandit's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Cutthroat Skills have up to a 50% chance to Execute enemies.\r\n\r\nCutthroat Skills deal 40–55%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_111",
+   "name": "Cheat's Aspect",
+   "name_en": "Cheat's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You gain +15.0–+20.0% Damage Reduction and +10% increased Movement Speed. \r\nThese bonuses are doubled while below 50% Maximum Life."
+  },
+  {
+   "id": "legendary_rogue_010",
+   "name": "Deadeye's Aspect",
+   "name_en": "Deadeye's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Marksman Skills deal 40–60%[x] increased Critical Strike Damage."
+  },
+  {
+   "id": "legendary_rogue_123",
+   "name": "Frostbitten Aspect",
+   "name_en": "Frostbitten Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies hit by your Stun Grenades have a chance equal to your Critical Strike Chance to be Frozen for 2 seconds. \r\n\r\nYou deal 50–75%[x] increased Critical Strike Damage against Frozen or Stunned enemies."
+  },
+  {
+   "id": "legendary_rogue_132",
+   "name": "Galvanized Slasher's  Aspect",
+   "name_en": "Galvanized Slasher's  Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Damaging an enemy with a Mobility Skill has up to a 25–45% chance to restore 50 Energy. \r\n\r\nYour Maximum Energy is increased by 19.5–29.5."
+  },
+  {
+   "id": "legendary_rogue_147_x2",
+   "name": "Grenadier's Aspect",
+   "name_en": "Grenadier's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Grenade Skills deal 45–60%[x] increased damage. This bonus increases to 75.0–100.0%[x] against Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_rogue_100",
+   "name": "High Velocity Aspect",
+   "name_en": "High Velocity Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Marksman Skills deal 40–55%[x] increased damage. This bonus increases to 58.2–80.0%[x] against Healthy enemies."
+  },
+  {
+   "id": "legendary_rogue_024_x2",
+   "name": "Icy Alchemist's Aspect",
+   "name_en": "Icy Alchemist's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Shadow damage has up to a 75% chance to release an explosion that deals # Cold damage to the target and surrounding enemies, Chilling for 25% and Weakening them for 3.0–10.5 seconds."
+  },
+  {
+   "id": "legendary_rogue_139_x2",
+   "name": "Impairing Aspect",
+   "name_en": "Impairing Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Marksman Skills have up to a 40% chance to deal 19.5–29.5%[x] increased damage and Immobilize an enemy for 2 seconds."
+  },
+  {
+   "id": "legendary_rogue_151_x2",
+   "name": "Nightstalker's Aspect",
+   "name_en": "Nightstalker's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Shade Skills deal 40–60%[x] increased damage and gain a 50% chance to spawn an additional Shade."
+  },
+  {
+   "id": "legendary_rogue_109",
+   "name": "Opportunist's Aspect",
+   "name_en": "Opportunist's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "When you enter or break Stealth, you drop a cluster of exploding Stun Grenades around you that deal # total Physical damage and Stun enemies for # second.\r\n\r\nYour Stun Grenades deal 90–120%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_141_x2",
+   "name": "Prepared Assailant's Aspect",
+   "name_en": "Prepared Assailant's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Breaking Stealth grants 4 Resolve. Gain an additional +19.5–+29.5% Armor while you have Resolve."
+  },
+  {
+   "id": "legendary_rogue_124",
+   "name": "Ranger's Aspect",
+   "name_en": "Ranger's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Marksman Skills deal 40–60%[x] increased damage to Distant enemies."
+  },
+  {
+   "id": "legendary_rogue_106",
+   "name": "Ravenous Aspect",
+   "name_en": "Ravenous Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Killing a Vulnerable or Weakened enemy grants you 75.0–115.0%[x] increased Energy Regeneration for 4 seconds."
+  },
+  {
+   "id": "legendary_rogue_023",
+   "name": "Toxic Alchemist's Aspect",
+   "name_en": "Toxic Alchemist's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Shadow damage has up to a 75% chance to create a toxic explosion that applies # Poisoning damage over 5 seconds to the target and surrounding enemies. You deal 40–60%[x] increased Non-Physical damage to enemies affected by this Poison."
+  },
+  {
+   "id": "legendary_rogue_146_x2",
+   "name": "Trapper's Aspect",
+   "name_en": "Trapper's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Trap Skills deal 40–60%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_rogue_144_x2",
+   "name": "Trickster's Aspect",
+   "name_en": "Trickster's Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Trap and Grenade Skills deal 40–60%[x] increased damage."
+  },
+  {
+   "id": "legendary_rogue_105",
+   "name": "Vengeful Aspect",
+   "name_en": "Vengeful Aspect",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Arrow Storms deal 90–120%[x] increased damage and gain +50% increased Size."
+  },
+  {
+   "id": "legendary_sorc_134",
+   "name": "Aspect of Abundant Energy",
+   "name_en": "Aspect of Abundant Energy",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Crackling Energy has a 20% chance to chain to an additional enemy and also deals 40–60%[x] increased damage."
+  },
+  {
+   "id": "legendary_sorc_101_x2",
+   "name": "Aspect of Ancient Flame",
+   "name_en": "Aspect of Ancient Flame",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Pyromancy Skills with a Cooldown deal 20–35%[x] increased damage per second of Cooldown they incurred."
+  },
+  {
+   "id": "legendary_sorc_006_x2",
+   "name": "Aspect of Arcane Ward",
+   "name_en": "Aspect of Arcane Ward",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your Mastery Skills grant 20–35% Damage Reduction while their effects are active."
+  },
+  {
+   "id": "legendary_sorc_043_x2",
+   "name": "Aspect of Armageddon",
+   "name_en": "Aspect of Armageddon",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Ultimate Skill grants you 50.0–80.0% increased damage of its element type for 15 seconds."
+  },
+  {
+   "id": "s05_bsk_sorcerer_002_x2",
+   "name": "Aspect of Arrogance",
+   "name_en": "Aspect of Arrogance",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Shock Skills deal 30–45%[x] increased damage to Close or Stunned enemies. These bonuses can stack."
+  },
+  {
+   "id": "s05_bsk_sorcerer_001_x2",
+   "name": "Aspect of Cold Judgement",
+   "name_en": "Aspect of Cold Judgement",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Frost Skills deal 60–90%[x] increased damage while no enemies are Close to you."
+  },
+  {
+   "id": "legendary_sorc_139_x2",
+   "name": "Aspect of Combustion",
+   "name_en": "Aspect of Combustion",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Pyromancy Skills deal 70.0–100.0% increased Critical Strike Damage to Burning enemies."
+  },
+  {
+   "id": "legendary_sorc_128",
+   "name": "Aspect of Concentration",
+   "name_en": "Aspect of Concentration",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Casting a Conjuration Skill grants you 15.0–30.0%[x] Damage Reduction for 5 seconds."
+  },
+  {
+   "id": "legendary_sorc_144",
+   "name": "Aspect of Elemental Acuity",
+   "name_en": "Aspect of Elemental Acuity",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting a Pyromancy, Shock, or Frost Skill grants 6–21 Mana Regeneration for 4 seconds, once per Element."
+  },
+  {
+   "id": "legendary_sorc_126_x2",
+   "name": "Aspect of Elemental Attunement",
+   "name_en": "Aspect of Elemental Attunement",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Up to a 20% chance to reduce the Cooldown of one of your Defensive Skills by 8.0–15.5 seconds."
+  },
+  {
+   "id": "x1_legendary_sorc_141_x2",
+   "name": "Aspect of Elemental Constellation",
+   "name_en": "Aspect of Elemental Constellation",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While you have an equal number of Frost, Pyromancy, and Shock Skills equipped, you deal 45.0–60.0% increased damage."
+  },
+  {
+   "id": "legendary_sorc_035_x2",
+   "name": "Aspect of Merciless Cold",
+   "name_en": "Aspect of Merciless Cold",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Cold direct damage causes enemies to take 10.0–17.5% increased Cold damage for 4 seconds, stacking up to 10 times."
+  },
+  {
+   "id": "legendary_sorc_146",
+   "name": "Aspect of Mind's Awakening",
+   "name_en": "Aspect of Mind's Awakening",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Cast Skills grant a bonus based on their element:\r\n• Pyromancy Immobilizes enemies for 1.0–2.5 seconds\r\n• Shock grants 10–25% bonus Movement Speed for 4 seconds\r\n• Frost grants a Barrier for # of your Maximum Life for 4 seconds\r\n\r\nIf you've dealt damage with each element in the last 4 seconds, Skills grant all bonuses regardless of their element."
+  },
+  {
+   "id": "legendary_sorc_117_x2",
+   "name": "Aspect of Overwhelming Currents",
+   "name_en": "Aspect of Overwhelming Currents",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Shock Skill Critical Strikes frequently grant 2.00–3.50%[x] Shock damage for 4 seconds. Stacks do not refresh the duration."
+  },
+  {
+   "id": "legendary_sorc_012_x2",
+   "name": "Aspect of Piercing Static",
+   "name_en": "Aspect of Piercing Static",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Crackling Energy charges grant 4.0–11.5% increased Critical Strike Damage and 2.5% Attack Speed."
+  },
+  {
+   "id": "legendary_sorc_017_x2",
+   "name": "Aspect of Refutation",
+   "name_en": "Aspect of Refutation",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Defensive Skills gain additional 1–16 charges."
+  },
+  {
+   "id": "legendary_sorc_106_x2",
+   "name": "Aspect of Searing Impact",
+   "name_en": "Aspect of Searing Impact",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Meteorites deal 100.0–120.0% bonus damage as Burning over 4 seconds."
+  },
+  {
+   "id": "legendary_sorc_138_x2",
+   "name": "Aspect of Shredding Blades",
+   "name_en": "Aspect of Shredding Blades",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Conjuration damage makes enemies Vulnerable for 4 seconds. You deal 15.0–22.5%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_sorc_121_x2",
+   "name": "Aspect of Splintering Energy",
+   "name_en": "Aspect of Splintering Energy",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Shock Skills deal 120.0–180.0%[x] increased damage, but this bonus is reduced by 10% per subsequent hit."
+  },
+  {
+   "id": "legendary_sorc_141",
+   "name": "Aspect of Tenuous Agility",
+   "name_en": "Aspect of Tenuous Agility",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +20.0–+80.0% Movement Speed. This bonus is removed for 10 seconds after you Cast any Defensive Skill."
+  },
+  {
+   "id": "legendary_sorc_140",
+   "name": "Aspect of Tenuous Survival",
+   "name_en": "Aspect of Tenuous Survival",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "While you have no Defensive Skills equipped, gain 20–35% Damage Reduction."
+  },
+  {
+   "id": "legendary_sorc_142_x2",
+   "name": "Aspect of the Enchanter",
+   "name_en": "Aspect of the Enchanter",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain 15.0–22.5% Enchantment potency."
+  },
+  {
+   "id": "legendary_sorc_109_x2",
+   "name": "Aspect of the Frozen Wake",
+   "name_en": "Aspect of the Frozen Wake",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Forming an Ice Spike increases their damage by 3.0–4.5%[x] for 2 seconds, stacking up to 30 times."
+  },
+  {
+   "id": "legendary_sorc_008_x2",
+   "name": "Aspect of the Untarnished Blaze",
+   "name_en": "Aspect of the Untarnished Blaze",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While Healthy, your Pyromancy Skills deal 50–70%[x] increased damage."
+  },
+  {
+   "id": "legendary_sorc_137_x2",
+   "name": "Battle Caster's Aspect",
+   "name_en": "Battle Caster's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Conjuration damage has up to a 15% chance to increase its damage by 5.0–6.5% and Lucky Hit Chance by +2.5% for 8 seconds, stacking up to 10 times."
+  },
+  {
+   "id": "legendary_sorc_116_x2",
+   "name": "Blasting Aspect",
+   "name_en": "Blasting Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Ice Spikes and Meteorites deal 80–100%[x] increased damage and have +50%  increased size."
+  },
+  {
+   "id": "legendary_sorc_027",
+   "name": "Charged Aspect",
+   "name_en": "Charged Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Collecting Crackling Energy increases your Movement Speed by +15–+30% for 8 seconds."
+  },
+  {
+   "id": "legendary_sorc_039_x2",
+   "name": "Conjuration Master's Aspect",
+   "name_en": "Conjuration Master's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your maximum number of Conjurations is increased by 1 and your Conjuration damage is increased by 40–60%[x]."
+  },
+  {
+   "id": "legendary_sorc_127",
+   "name": "Elementalist's Aspect",
+   "name_en": "Elementalist's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Skill Casts at or above 100 Mana gain a +25.0–+45.0% increased Critical Strike Chance."
+  },
+  {
+   "id": "x1_legendary_sorc_140_x2",
+   "name": "Joltkeeper's Aspect",
+   "name_en": "Joltkeeper's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Crackling Energy has a 25% chance to preserve its charge and deals 40–60%[x] increased damage."
+  },
+  {
+   "id": "legendary_sorc_107_x2",
+   "name": "Lingering Aspect",
+   "name_en": "Lingering Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Mastery Skills deal 30.0–45.0%[x] increased damage every second they are active."
+  },
+  {
+   "id": "legendary_sorc_120_x2",
+   "name": "Mage-Lord's Aspect",
+   "name_en": "Mage-Lord's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Dealing Shock damage to Close enemies grants 30–45% Damage Reduction for 6 seconds."
+  },
+  {
+   "id": "legendary_sorc_125",
+   "name": "Prodigy's Aspect",
+   "name_en": "Prodigy's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Using a Cooldown grants you 20–35 Mana Regeneration for 4 seconds."
+  },
+  {
+   "id": "legendary_sorc_118_x2",
+   "name": "Recharging Aspect",
+   "name_en": "Recharging Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Absorbing Crackling Energy grants you 4.0–11.5 Mana Regeneration for 2 seconds, stacking up to 5 times."
+  },
+  {
+   "id": "s05_bsk_sorcerer_003_x2",
+   "name": "Scornful Aspect",
+   "name_en": "Scornful Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Pyromancy Skills deal 30–45%[x] increased damage against enemies you have attempted to Pull or Immobilize in the last 5 seconds. These bonuses can stack."
+  },
+  {
+   "id": "legendary_sorc_124_x2",
+   "name": "Storm Splitter's Aspect",
+   "name_en": "Storm Splitter's Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your non-Channeled Shock Skills deal 30–45%[x] increased damage and have a 15% chance to trigger themselves on Cast."
+  },
+  {
+   "id": "legendary_sorc_115_x2",
+   "name": "Sunderfrost Aspect",
+   "name_en": "Sunderfrost Aspect",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Frost damage is increased by 50–75% against Vulnerable enemies."
+  },
+  {
+   "id": "legendary_spiritborn_040_x1",
+   "name": "Aspect of Apprehension",
+   "name_en": "Aspect of Apprehension",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Once an enemy is Slowed by at least 80%, they also become Feared for 3 seconds. You deal 30–40%[x] increased damage to Feared enemies."
+  },
+  {
+   "id": "legendary_spiritborn_006_x1",
+   "name": "Aspect of Combined Strikes",
+   "name_en": "Aspect of Combined Strikes",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Each different Basic Skill you use increases all your damage by 30–40%[x] for 10 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_046_x1",
+   "name": "Aspect of Empowered Feathers",
+   "name_en": "Aspect of Empowered Feathers",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Eagle Skills have up to a 25–40% chance to spawn a Storm Feather at your target. \r\n\r\nEach Storm Feather you pick up now also reduces your Mobility Skill Cooldowns by # seconds."
+  },
+  {
+   "id": "legendary_spiritborn_049",
+   "name": "Aspect of Endless Talons",
+   "name_en": "Aspect of Endless Talons",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Spirit Storms Spark enemies for an additional 100–120% of the Spirit Storm's total damage over 3 seconds after they leave one."
+  },
+  {
+   "id": "legendary_spiritborn_003_x1",
+   "name": "Aspect of Exhilaration",
+   "name_en": "Aspect of Exhilaration",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Hitting an enemy has up to a 20–35% chance to reduce your Evade Cooldown by 5 seconds. Each stack of Ferocity you have increases this chance by 5%."
+  },
+  {
+   "id": "legendary_spiritborn_010_x2",
+   "name": "Aspect of Falling Feathers",
+   "name_en": "Aspect of Falling Feathers",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Moving with a Mobility Skill or Evade spawns Storm Feathers behind you.\r\n\r\nStorm Feathers now drop from the sky as they are spawned, each dealing # Lightning damage on impact."
+  },
+  {
+   "id": "legendary_spiritborn_024_x1",
+   "name": "Aspect of Fleet Wings",
+   "name_en": "Aspect of Fleet Wings",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Eagle Skill damage is increased by 25.0–35.0%[x] of your Movement Speed."
+  },
+  {
+   "id": "legendary_spiritborn_035_x1",
+   "name": "Aspect of Forest Power",
+   "name_en": "Aspect of Forest Power",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Gorilla Skill in Mystic Circles empowers them to periodically grant you a Barrier for 30.0% of your Maximum Life which increases your Armor by # while active."
+  },
+  {
+   "id": "legendary_spiritborn_044_x1",
+   "name": "Aspect of Haste",
+   "name_en": "Aspect of Haste",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Every second while moving gain +20–+30% Bonus Movement Speed for 1.5 seconds, up to +60–+90%."
+  },
+  {
+   "id": "legendary_spiritborn_007_x1",
+   "name": "Aspect of Infestation",
+   "name_en": "Aspect of Infestation",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Pestilent Swarms now also deal 60–90% of their normal damage as Poisoning damage over 6 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_051",
+   "name": "Aspect of Intricacy",
+   "name_en": "Aspect of Intricacy",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Upon casting an Ultimate Skill, the last different Potency, Defensive, or Focus Skill you Cast prior is reset and can be Cast for free up to 3–5 times in the next 10 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_037_x1",
+   "name": "Aspect of Kinetic Suppression",
+   "name_en": "Aspect of Kinetic Suppression",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Non-Basic Mobility Skill grants 3 Resolve.\r\n\r\nCasting a Defensive Skill with 8 stacks of Resolve increases its damage by 100–175%[x]."
+  },
+  {
+   "id": "legendary_spiritborn_043_x1",
+   "name": "Aspect of Momentum",
+   "name_en": "Aspect of Momentum",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "After you Evade, your next Core Skill dashes to your target and increases your Movement Speed by 25–35%[x] for 5 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_016_x1",
+   "name": "Aspect of Pestilence",
+   "name_en": "Aspect of Pestilence",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Pestilent Swarms deal 30–60%[x] increased damage, last 50% longer, and spiral outwards."
+  },
+  {
+   "id": "legendary_spiritborn_027_x1",
+   "name": "Aspect of Plains Power",
+   "name_en": "Aspect of Plains Power",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by # per stack while you remain within."
+  },
+  {
+   "id": "legendary_spiritborn_047_x1",
+   "name": "Aspect of Potent Exchange",
+   "name_en": "Aspect of Potent Exchange",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 1 Resolve when you Dodge an attack. Your Potency Skills consume 2 Resolve to deal 20–30%[x] increased damage."
+  },
+  {
+   "id": "legendary_spiritborn_025_x2",
+   "name": "Aspect of Recalling Feathers",
+   "name_en": "Aspect of Recalling Feathers",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Focus Skill recalls all Nearby Storm Feathers, dealing # Lightning damage and makes enemies Vulnerable for 4 seconds. \r\n\r\nIf you recall no Storm Feathers, spawn 10 around you."
+  },
+  {
+   "id": "legendary_spiritborn_045_x1",
+   "name": "Aspect of Sky Power",
+   "name_en": "Aspect of Sky Power",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Eagle Skill in Mystic Circles empowers them to move with you and explode for # Lightning damage when you Evade."
+  },
+  {
+   "id": "legendary_spiritborn_042_x1",
+   "name": "Aspect of Soil Power",
+   "name_en": "Aspect of Soil Power",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Centipede Skill in Mystic Circles empowers them to periodically apply # Poisoning damage over 6 seconds to enemies within while extending any Crowd Controls affecting them."
+  },
+  {
+   "id": "legendary_spiritborn_052",
+   "name": "Aspect of Supremacy",
+   "name_en": "Aspect of Supremacy",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by 6–9%[x], up to 60–90%[x]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy, but you begin to lose one stack every second."
+  },
+  {
+   "id": "legendary_spiritborn_032_x1",
+   "name": "Aspect of Tenacity",
+   "name_en": "Aspect of Tenacity",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain Resolve for each 15–25 Vigor you gain while at Maximum Vigor. This can overfill your Resolve by 5 stacks."
+  },
+  {
+   "id": "legendary_spiritborn_005_x1",
+   "name": "Aspect of Unyielding Hits",
+   "name_en": "Aspect of Unyielding Hits",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting a Gorilla Skill increases your Weapon Damage by 20–30% of your Armor for 3 seconds. Maximum 2000 bonus Weapon Damage."
+  },
+  {
+   "id": "legendary_spiritborn_004_x1",
+   "name": "Aspect of Wild Claws",
+   "name_en": "Aspect of Wild Claws",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Hitting enemies with Jaguar Skills increases the damage they take from you by 0.70–0.90%[x], up to 70.00–90.00%[x]."
+  },
+  {
+   "id": "legendary_spiritborn_036_x1",
+   "name": "Fell Soothsayer's Aspect",
+   "name_en": "Fell Soothsayer's Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When you cast an Incarnate Skill enemies around you become Vulnerable for 5 seconds. Killing a Vulnerable enemy echoes 70–100% of the killing blow's damage to another Nearby enemy."
+  },
+  {
+   "id": "legendary_spiritborn_018_x1",
+   "name": "Insatiable Aspect",
+   "name_en": "Insatiable Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Centipede Skills deal 30.0–45.0%[x] increased damage, further increased to 60.0–90.0%[x] against Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_spiritborn_011_x1",
+   "name": "Raider's Aspect",
+   "name_en": "Raider's Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +50% Poison Resistance. Heal for 10–15% Maximum Life when you Poison a Healthy enemy."
+  },
+  {
+   "id": "legendary_spiritborn_012_x1",
+   "name": "Reaper's Aspect",
+   "name_en": "Reaper's Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies you Poison have 100% Reduced Healing and your Eagle Skills gain +30–+50% increased Critical Strike Chance and 30%[x] increased damage against them."
+  },
+  {
+   "id": "legendary_spiritborn_015_x1",
+   "name": "Rebounding Aspect",
+   "name_en": "Rebounding Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain +60.0% increased Dodge Chance during Evade.\r\n\r\nWhenever you Evade or use a Non-Basic Mobility Skill, you gain 40–60%[x] Critical Strike Chance and  10–15%[x] Movement Speed for 4 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_001_x1",
+   "name": "Ruthless Aspect",
+   "name_en": "Ruthless Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Jaguar Skills gain +30–+50% Critical Strike Chance and they deal 30%[x] increased damage to Injured enemies."
+  },
+  {
+   "id": "legendary_spiritborn_020_x1",
+   "name": "Tormentor's Aspect",
+   "name_en": "Tormentor's Aspect",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Poisoning effects cause enemies to take 150–200% of your Thorns damage per second."
+  },
+  {
+   "id": "legendary_warlock_006_x2",
+   "name": "Aggressive Aspect",
+   "name_en": "Aggressive Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While moving, gain 8.0–12.0%[x] increased damage for 2 seconds, up to 40–60%[x]. Hitting Close enemies refreshes the duration."
+  },
+  {
+   "id": "legendary_warlock_035_x2",
+   "name": "Aspect of Authority",
+   "name_en": "Aspect of Authority",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain +10–+40 Maximum Dominance. Your Greater Demon Skill damage is increased by 15%[x]."
+  },
+  {
+   "id": "legendary_warlock_004_x2",
+   "name": "Aspect of Calamity",
+   "name_en": "Aspect of Calamity",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Hex increases your Critical Strike Chance against an enemy by +10.0–+20.0% per stack."
+  },
+  {
+   "id": "legendary_warlock_022_x2",
+   "name": "Aspect of Cauterization",
+   "name_en": "Aspect of Cauterization",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While you have Volatility, all incoming Direct Damage is converted into Fire Damage and has a 40% chance to Fortify you for 3–6% of your Maximum Life."
+  },
+  {
+   "id": "legendary_warlock_019_x2",
+   "name": "Aspect of Deeper Shadows",
+   "name_en": "Aspect of Deeper Shadows",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Maximum Shadowform stacks increased by 2–6. Your Shadow Resistance is increased by +50%."
+  },
+  {
+   "id": "legendary_warlock_018_x2",
+   "name": "Aspect of Diabolical Armor",
+   "name_en": "Aspect of Diabolical Armor",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Demonform grants 20% Damage Reduction plus an additional 1.0–1.5% for 5 seconds any time you take Fire damage, up to 10–15%."
+  },
+  {
+   "id": "legendary_warlock_011_x2",
+   "name": "Aspect of Fathomless Dark",
+   "name_en": "Aspect of Fathomless Dark",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Abyss Skills deal increased damage equal to 65–85% of your Shadow Resistance Damage Reduction."
+  },
+  {
+   "id": "legendary_warlock_026_x2",
+   "name": "Aspect of Fiendish Oppression",
+   "name_en": "Aspect of Fiendish Oppression",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Summoning a Greater Demon Knocks Down enemies around it for 5 seconds. Your Lesser Demon Skills deal 10–20%[x] increased damage to Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_warlock_012_x2",
+   "name": "Aspect of Heresy",
+   "name_en": "Aspect of Heresy",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Each different Occult Skill you cast increases all your damage by 10–14%[x] for 20 seconds."
+  },
+  {
+   "id": "legendary_warlock_014_x2",
+   "name": "Aspect of Ignition",
+   "name_en": "Aspect of Ignition",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Skills empowered by Volatility deal an additional 60%[x] increased damage and you have a 50.0–70.0% chance for Volatility to persist on casting an empowered Skill."
+  },
+  {
+   "id": "legendary_warlock_027_x2",
+   "name": "Aspect of Immolation",
+   "name_en": "Aspect of Immolation",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "The duration of any Volatility or Demonform you gain is increased by +160–+200% if you have the other. Your Fire Resistance is increased by +50%."
+  },
+  {
+   "id": "legendary_warlock_034_x2",
+   "name": "Aspect of Impetus",
+   "name_en": "Aspect of Impetus",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +30–+50% increased Movement Speed while Close to your Demons."
+  },
+  {
+   "id": "legendary_warlock_016_x2",
+   "name": "Aspect of Lava",
+   "name_en": "Aspect of Lava",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Brimstones explode into lava pools, dealing 260–340% of their damage over 5 seconds. Standing in lava pools grants you Volatility."
+  },
+  {
+   "id": "legendary_warlock_025_x2",
+   "name": "Aspect of Malevolence",
+   "name_en": "Aspect of Malevolence",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain Overpower for each 10–30 Wrath you gain while at Maximum Wrath."
+  },
+  {
+   "id": "legendary_warlock_032_x2",
+   "name": "Aspect of Misfortune",
+   "name_en": "Aspect of Misfortune",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Hexed enemies deal 15% less damage to you and have a 15.0–30.0% chance to be Knocked Down for 3 seconds when they try to attack."
+  },
+  {
+   "id": "legendary_warlock_013_x2",
+   "name": "Aspect of Mutilation",
+   "name_en": "Aspect of Mutilation",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "If you fail to Eviscerate an enemy you still apply 20.0–30.0% of its Bleeding damage for 3 seconds."
+  },
+  {
+   "id": "legendary_warlock_015_x2",
+   "name": "Aspect of Peril",
+   "name_en": "Aspect of Peril",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Making an enemy Vulnerable increases the damage you do to them by 2.0–3.4%[x], up to 40–68%[x]."
+  },
+  {
+   "id": "legendary_warlock_036_x2",
+   "name": "Aspect of Ritual Synthesis",
+   "name_en": "Aspect of Ritual Synthesis",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting Hellfire Skills grants Occult Skills 30–50% Cooldown Reduction for 3 seconds. Casting Abyss Skills grants Occult Skills 30–50% Resource Cost Reduction for 3 seconds."
+  },
+  {
+   "id": "legendary_warlock_010_x2",
+   "name": "Aspect of Scorching Heat",
+   "name_en": "Aspect of Scorching Heat",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Hellfire Skills deal increased damage equal to 65–85% of your Fire Resistance Damage Reduction."
+  },
+  {
+   "id": "legendary_warlock_017_x2",
+   "name": "Aspect of Scorn",
+   "name_en": "Aspect of Scorn",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain 15% Damage Reduction and when you would lose at least 10% of your Maximum Life, you instead kill Lesser Demons that each absorb up to 6–10% of your Maximum Life in damage."
+  },
+  {
+   "id": "legendary_warlock_028_x2",
+   "name": "Bane-Link Aspect",
+   "name_en": "Bane-Link Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Hexed enemies are Slowed by 50–70% for 3 seconds when you make them Vulnerable or become Vulnerable for 3 seconds when you attempt to Slow them. You deal 15%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_warlock_001_x2",
+   "name": "Brutal Aspect",
+   "name_en": "Brutal Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You gain 165–185% of your Attack Speed as increased damage but no longer attack faster.\r\n\r\nCurrent Bonus: #"
+  },
+  {
+   "id": "legendary_warlock_009_x2",
+   "name": "Demonic Aspect",
+   "name_en": "Demonic Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Each hit with Demonology Skills increases the damage you deal with Demonology Skills by 2.2–3.2%[x] for 10 seconds, up to 45–65%[x]."
+  },
+  {
+   "id": "legendary_warlock_023_x2",
+   "name": "Enfeebling Aspect",
+   "name_en": "Enfeebling Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Making an enemy Vulnerable also Weakens them for 3 seconds. Weakened enemies deal 10.0–20.0% reduced damage to you."
+  },
+  {
+   "id": "legendary_warlock_021_x2",
+   "name": "Gorefeast Aspect",
+   "name_en": "Gorefeast Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "If you have Eviscerated an enemy in the last 10 seconds, you gain +30–+50% increased Fortify and it refills your Life +200% faster. While Fortified you deal 50%[x] increased Bleeding damage."
+  },
+  {
+   "id": "legendary_warlock_003_x2",
+   "name": "Insidious Aspect",
+   "name_en": "Insidious Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Abyss Skills deal 60–80%[x] increased damage to enemies who have not hit you in the last 2 seconds."
+  },
+  {
+   "id": "legendary_warlock_002_x2",
+   "name": "Malicious Aspect",
+   "name_en": "Malicious Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While in Demonform, you deal 2.5–4.5%[x] increased damage for every Demon or enemy Close to you, up to 50–90%[x]."
+  },
+  {
+   "id": "legendary_warlock_033_x2",
+   "name": "Methodical Aspect",
+   "name_en": "Methodical Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Standing still reduces the Cooldown of Mobility Skills by 10.0–14.0% per second. After 5 seconds, they become free to Cast."
+  },
+  {
+   "id": "legendary_warlock_020_x2",
+   "name": "Misanthropic Aspect",
+   "name_en": "Misanthropic Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "If no more than 1 of your Demons has been alive for longer than 2 seconds then you gain 25–45% Damage Reduction and every 1% Base Life you lose from Direct Damage generates 0.1 Dominance."
+  },
+  {
+   "id": "legendary_warlock_031_x2",
+   "name": "Nefarious Aspect",
+   "name_en": "Nefarious Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While you have Shadowform, all incoming Direct Damage is converted into Shadow Damage and has a 20–40% chance to steal Unstoppable from your attacker. While you have Stealth, Small Missiles pass through you harmlessly."
+  },
+  {
+   "id": "legendary_warlock_007_x2",
+   "name": "Ominous Aspect",
+   "name_en": "Ominous Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While standing still, gain 15.0–19.0%[x] increased Greater Demon Skill damage for 2 seconds, up to 75–95%[x]."
+  },
+  {
+   "id": "legendary_warlock_008_x2",
+   "name": "Overwhelming Aspect",
+   "name_en": "Overwhelming Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Occult Skills deal 5–7%[x] increased damage against Elite enemies per stack of Overpower you have. This bonus is doubled if the enemy is Hexed."
+  },
+  {
+   "id": "legendary_warlock_030_x2",
+   "name": "Pyroclastic Aspect",
+   "name_en": "Pyroclastic Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Brimstone explosions are 50% larger and deal 10–15%[x] increased damage. Brimstones instantly detonate when you run over them in Demonform."
+  },
+  {
+   "id": "legendary_warlock_005_x2",
+   "name": "Remorseless Aspect",
+   "name_en": "Remorseless Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Killing at least 30 enemies or Demons within 10 seconds increases your damage by 40–60%[x] for 10 seconds."
+  },
+  {
+   "id": "legendary_warlock_029_x2",
+   "name": "Sadistic Aspect",
+   "name_en": "Sadistic Aspect",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When killing your Demons, you have a 30–50% chance for each to count as two kills. Your Life on Kill is increased by +1% of your Maximum Life."
+  },
+  {
+   "id": "legendary_generic_110",
+   "name": "Accelerating Aspect",
+   "name_en": "Accelerating Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Critical Strikes with Core Skills increase your Attack Speed by +30.0–+50.0% for 5 seconds."
+  },
+  {
+   "id": "legendary_generic_122",
+   "name": "Aspect of Accursed Touch",
+   "name_en": "Aspect of Accursed Touch",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a 30.0–45.0% chance for your Skills to inflict Vampiric Curse on enemies. Enemies afflicted with Vampiric Curse are also Vulnerable.\r\n\r\nVampiric Curse's stored souls deal 40.0–70.0% increased damage."
+  },
+  {
+   "id": "legendary_generic_116",
+   "name": "Aspect of Adaptability",
+   "name_en": "Aspect of Adaptability",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Basic Skills generate 15–30 additional Primary Resource, once per Skill."
+  },
+  {
+   "id": "legendary_spiritborn_048_x1",
+   "name": "Aspect of Alacrity",
+   "name_en": "Aspect of Alacrity",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Defensive and Mobility Skills gain 50–75% Cooldown Rate while moving."
+  },
+  {
+   "id": "legendary_generic_126_x2",
+   "name": "Aspect of Apogeic Furor",
+   "name_en": "Aspect of Apogeic Furor",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting an Ultimate Skill reduces the Cooldowns of your other Skills by 6.5–14.0 seconds."
+  },
+  {
+   "id": "legendary_generic_113",
+   "name": "Aspect of Audacity",
+   "name_en": "Aspect of Audacity",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 10–15% Damage Reduction against Close enemies. When there are at least 5 Close enemies, Stun them for # seconds. Can only occur once every 20 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_009_x1",
+   "name": "Aspect of Binding Morass",
+   "name_en": "Aspect of Binding Morass",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Close enemies or those you deal indirect damage to are Slowed by 50–70% for 3 seconds. You deal 40–55% increased damage to Slowed enemies."
+  },
+  {
+   "id": "legendary_generic_128_x2",
+   "name": "Aspect of Deluge",
+   "name_en": "Aspect of Deluge",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Overpower stacks increase your Primary Maximum Resource by 6–21 and regeneration by 2."
+  },
+  {
+   "id": "legendary_generic_036",
+   "name": "Aspect of Disobedience",
+   "name_en": "Aspect of Disobedience",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your Damage over Time grants you 1.0–2.5% Damage Reduction for 2 seconds, stacking up to 30 times."
+  },
+  {
+   "id": "legendary_paladin_053_x2",
+   "name": "Aspect of Dominance",
+   "name_en": "Aspect of Dominance",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Crowd Controlling an enemy grants 1–16 Resolve."
+  },
+  {
+   "id": "legendary_sorc_132",
+   "name": "Aspect of Efficiency",
+   "name_en": "Aspect of Efficiency",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Cast Basic Skills have up to a 35.0–50.0% chance to make your next Core Skill cost no Primary Resource, stacks up to 3 times."
+  },
+  {
+   "id": "legendary_generic_114",
+   "name": "Aspect of Elemental Fate",
+   "name_en": "Aspect of Elemental Fate",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 40–60%[x] increased damage to a set of damage types for 7 seconds alternating randomly between 2 sets: \r\n• Fire, Lightning, Holy, and Physical. \r\n• Cold, Poison, and Shadow.\r\n\r\nFate can favor you granting the same bonus more than once, stacking up to 6 times. At Maximum, it's your lucky day!"
+  },
+  {
+   "id": "legendary_rogue_121_x2",
+   "name": "Aspect of Elusive Menace",
+   "name_en": "Aspect of Elusive Menace",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Dodge Chance increases by +20–+35% whenever you take damage. Successfully Dodging resets this bonus."
+  },
+  {
+   "id": "legendary_paladin_067",
+   "name": "Aspect of Exorcism ",
+   "name_en": "Aspect of Exorcism ",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Up to a 30–45% chance to Execute enemies."
+  },
+  {
+   "id": "legendary_sorc_112",
+   "name": "Aspect of Fortune",
+   "name_en": "Aspect of Fortune",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain 15.0–22.5%[x] Lucky Hit Chance against Elite enemies."
+  },
+  {
+   "id": "legendary_barb_116",
+   "name": "Aspect of Forward Momentum",
+   "name_en": "Aspect of Forward Momentum",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Knock Back and Pull effects grant you 25–35%[x] Movement Speed for 4 seconds."
+  },
+  {
+   "id": "legendary_paladin_085",
+   "name": "Aspect of Heavenly Strength",
+   "name_en": "Aspect of Heavenly Strength",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "While wielding a Two-Handed Weapon, gain 20–35% Damage Reduction."
+  },
+  {
+   "id": "legendary_generic_014",
+   "name": "Aspect of Inner Calm",
+   "name_en": "Aspect of Inner Calm",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While standing still, deal up to 50–75%[x] increased damage."
+  },
+  {
+   "id": "legendary_generic_121",
+   "name": "Aspect of Metamorphosis",
+   "name_en": "Aspect of Metamorphosis",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Evade transforms you into a cloud of bats, dealing # Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by 2.5–10.0 seconds."
+  },
+  {
+   "id": "legendary_generic_009",
+   "name": "Aspect of Might",
+   "name_en": "Aspect of Might",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Basic Skills grant 20–35% Damage Reduction for 4 seconds."
+  },
+  {
+   "id": "legendary_rogue_130",
+   "name": "Aspect of Nebulous Brews",
+   "name_en": "Aspect of Nebulous Brews",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Healing Potions grant 20–30%[x] Movement Speed for 8 seconds. Every 80 meters you travel refills a Healing Potion."
+  },
+  {
+   "id": "legendary_spiritborn_002_x1",
+   "name": "Aspect of Rallying Reversal",
+   "name_en": "Aspect of Rallying Reversal",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and 10–15% Damage Reduction for 4 seconds."
+  },
+  {
+   "id": "legendary_generic_038_x2",
+   "name": "Aspect of Retribution",
+   "name_en": "Aspect of Retribution",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Distant enemies have a 20% chance to be Stunned for 2 seconds when they hit you. You deal 15–30%[x] increased damage to Distant enemies."
+  },
+  {
+   "id": "legendary_druid_063_x2",
+   "name": "Aspect of Shelter",
+   "name_en": "Aspect of Shelter",
+   "classes": [],
+   "slots": [
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Casting a Defensive Skill grants you +30–+50% increased All Resistances for 10 seconds."
+  },
+  {
+   "id": "legendary_generic_115",
+   "name": "Aspect of Slaughter",
+   "name_en": "Aspect of Slaughter",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +30.0–+45.0% increased Movement Speed. Taking damage from Close enemies Slows you by 30% for 2 seconds."
+  },
+  {
+   "id": "legendary_barb_013",
+   "name": "Aspect of Voracious Rage",
+   "name_en": "Aspect of Voracious Rage",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Killing an enemy with a Core Skill refunds 20.0–30.0% of its base cost. Can only happen once per Skill cast."
+  },
+  {
+   "id": "legendary_generic_067",
+   "name": "Aspect of the Expectant",
+   "name_en": "Aspect of the Expectant",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "The first time a Basic Skill deals damage to an enemy, your damage is increased by 6.0–8.0%[x] for 4 seconds, stacking up to 10 times."
+  },
+  {
+   "id": "s05_bsk_barbarian_004",
+   "name": "Aspect of the Fortress",
+   "name_en": "Aspect of the Fortress",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain up to 40–60% Damage Reduction based on how Injured you are."
+  },
+  {
+   "id": "legendary_generic_120",
+   "name": "Aspect of the Moonrise",
+   "name_en": "Aspect of the Moonrise",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Damaging an enemy with a Basic Skill grants you 4% Attack Speed for 10 seconds, stacking up to 5 times. Upon reaching maximum stacks, you enter a Vampiric Bloodrage, gaining 60–100%[x] Basic Skill damage and 15% Movement Speed for 10 seconds."
+  },
+  {
+   "id": "legendary_generic_131_x2",
+   "name": "Aspect of the Orange Herald",
+   "name_en": "Aspect of the Orange Herald",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Cast Core Skill damage reduces the Cooldown of one of your Skills by 0.7–2.2 |4seconds;second."
+  },
+  {
+   "id": "legendary_generic_011",
+   "name": "Aspect of the Protector",
+   "name_en": "Aspect of the Protector",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Damaging an Elite enemy grants you a Barrier for 70–100% of your Maximum Life for 10 seconds. This effect can only happen once every 20 seconds."
+  },
+  {
+   "id": "legendary_generic_021",
+   "name": "Aspect of the Umbral",
+   "name_en": "Aspect of the Umbral",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Incapacitating enemies generates 4.0–11.5 Primary Resource."
+  },
+  {
+   "id": "legendary_generic_123_x2",
+   "name": "Blood Boiling Aspect",
+   "name_en": "Blood Boiling Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 6 seconds, gain 1 stack of Overpower. Spending Overpower spawns 1 Volatile Blood Drop, and collecting it causes it to explode, dealing # Physical damage around you."
+  },
+  {
+   "id": "legendary_spiritborn_008_x1",
+   "name": "Bruiser's Aspect",
+   "name_en": "Bruiser's Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain +4% increased Armor and # Thorns per 1% missing Maximum Life."
+  },
+  {
+   "id": "legendary_generic_027",
+   "name": "Conceited Aspect",
+   "name_en": "Conceited Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Deal 40–60%[x] increased damage while you have a Barrier active."
+  },
+  {
+   "id": "legendary_generic_112",
+   "name": "Craven Aspect",
+   "name_en": "Craven Aspect",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Nearby Hindered enemy grants you +1.0–+2.5% increased Movement Speed."
+  },
+  {
+   "id": "legendary_generic_063",
+   "name": "Edgemaster's Aspect",
+   "name_en": "Edgemaster's Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Skills deal up to 40–60%[x] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource."
+  },
+  {
+   "id": "legendary_generic_103",
+   "name": "Eluding Aspect",
+   "name_en": "Eluding Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Becoming Crowd Controlled grants you Unstoppable and 10–25% Damage Reduction for 4 seconds. This effect has a 6 second Cooldown."
+  },
+  {
+   "id": "legendary_rogue_004",
+   "name": "Enshrouding Aspect",
+   "name_en": "Enshrouding Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Using a Healing Potion increases your Resistance to All Elements by +19.5–+29.5% for 8 seconds.\r\n\r\nYou may now drink your Healing Potion while at full Life."
+  },
+  {
+   "id": "legendary_generic_130_x2",
+   "name": "Everliving Aspect",
+   "name_en": "Everliving Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Each Crowd Controlled enemy Nearby grants 2.0–3.5% Damage Reduction, up to 13 enemies."
+  },
+  {
+   "id": "legendary_generic_111",
+   "name": "Exploiter's Aspect",
+   "name_en": "Exploiter's Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You have +50% increased Crowd Control Duration. While enemies are Unstoppable, you deal 30–50%[x] increased damage to them."
+  },
+  {
+   "id": "legendary_generic_100",
+   "name": "Ghostwalker Aspect",
+   "name_en": "Ghostwalker Aspect",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "While Unstoppable and for 4 seconds after, you gain 10.0–20.0%[x] increased Movement Speed and are Unhindered."
+  },
+  {
+   "id": "legendary_generic_117",
+   "name": "Juggernaut's Aspect",
+   "name_en": "Juggernaut's Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You gain +100–+150% Total Armor, but your Evade has 100% increased Cooldown."
+  },
+  {
+   "id": "legendary_generic_106",
+   "name": "Needleflare Aspect",
+   "name_en": "Needleflare Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Thorns damage dealt has a 40–60% chance to deal damage to all enemies around you and your Minions."
+  },
+  {
+   "id": "legendary_generic_034",
+   "name": "Protecting Aspect",
+   "name_en": "Protecting Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "When hit while not Healthy, you form a protective bubble that grants all Players inside Immune. The bubble lasts for 4.0–11.5 seconds and can only form once every 90 seconds."
+  },
+  {
+   "id": "legendary_generic_006",
+   "name": "Starlight Aspect",
+   "name_en": "Starlight Aspect",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Every 10% of your Life that you Heal grants you 20–35% Primary Resource Cost Reduction for 2 seconds, up to 6 seconds."
+  },
+  {
+   "id": "legendary_generic_119",
+   "name": "Undying Aspect",
+   "name_en": "Undying Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Skill Heals you for 2–3.5% of your Maximum Life. Double this bonus while Injured."
+  },
+  {
+   "id": "legendary_sorc_129",
+   "name": "Vanquishing Aspect",
+   "name_en": "Vanquishing Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 60–90%[x] more damage to Incapacitated enemies."
+  },
+  {
+   "id": "legendary_generic_127",
+   "name": "Vehement Brawler's Aspect",
+   "name_en": "Vehement Brawler's Aspect",
+   "classes": [],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Casting an Ultimate Skill increases your damage by 35–55%[x] for 8 seconds. Gain 2 additional Ultimate Skill Ranks."
+  },
+  {
+   "id": "legendary_generic_129_x2",
+   "name": "Vulpine's Aspect",
+   "name_en": "Vulpine's Aspect",
+   "classes": [],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 15–30 Primary Resource per second while you have a Barrier."
+  },
+  {
+   "id": "s05_bsk_generic_005",
+   "name": "Wildbolt Aspect",
+   "name_en": "Wildbolt Aspect",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 1.5–3.5 seconds, Distant enemies are Pulled In to you and take 15%[x] increased damage from you for 3 seconds. This effect cannot occur while you are in Stealth."
+  },
+  {
+   "id": "legendary_generic_016",
+   "name": "Wind Striker Aspect",
+   "name_en": "Wind Striker Aspect",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Critical Strikes grant +30.0–+50.0% Movement Speed for 1 second, up to 6 seconds."
+  },
+  {
+   "id": "legendary_barb_105",
+   "name": "Aspect of Tempering Blows",
+   "name_en": "Aspect of Tempering Blows",
+   "classes": [
+    "barbarian",
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "After swapping weapons 5 times, gain 20–35% Damage Reduction for 10 seconds."
+  },
+  {
+   "id": "legendary_barb_014_x2",
+   "name": "Earthstriker's Aspect",
+   "name_en": "Earthstriker's Aspect",
+   "classes": [
+    "barbarian",
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 1 Overpower stack each time you swap weapons. You deal 15.5–23.0%[x] increased damage while you have Overpower."
+  },
+  {
+   "id": "s05_bsk_barbarian_001_x2",
+   "name": "Aspect of Anger Management",
+   "name_en": "Aspect of Anger Management",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While above 50 Primary Resource, deal 15.0–25.0%[x] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration."
+  },
+  {
+   "id": "legendary_barb_007",
+   "name": "Aspect of Vocalized Empowerment",
+   "name_en": "Aspect of Vocalized Empowerment",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Shout Skills grant you 10.0–17.5 Primary Resource Regeneration while active."
+  },
+  {
+   "id": "legendary_barb_057",
+   "name": "Bold Chieftain's Aspect",
+   "name_en": "Bold Chieftain's Aspect",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Shout Skill Cooldowns are reduced by 8.0–15.5 seconds."
+  },
+  {
+   "id": "legendary_barb_055_x2",
+   "name": "Steadfast Berserker's Aspect",
+   "name_en": "Steadfast Berserker's Aspect",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 4.0–6.0% of your Maximum Life as Fortify whenever you deal direct damage while Berserking."
+  },
+  {
+   "id": "legendary_necro_023_x2",
+   "name": "Aspect of Coagulation",
+   "name_en": "Aspect of Coagulation",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain +30% increased Fortify generation and 15–23% Damage Reduction while Fortified."
+  },
+  {
+   "id": "legendary_druid_049_x2",
+   "name": "Crushing Aspect",
+   "name_en": "Crushing Aspect",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While Fortified, you deal 45–65%[x] increased damage."
+  },
+  {
+   "id": "legendary_druid_114_x2",
+   "name": "Embattled Aspect",
+   "name_en": "Embattled Aspect",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Fortify's Drain Rate is increased by +150–+200%."
+  },
+  {
+   "id": "legendary_necro_118",
+   "name": "Aspect of Reanimation",
+   "name_en": "Aspect of Reanimation",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Summons gain increased damage while alive, up to 60–90%[x] after 10 seconds."
+  },
+  {
+   "id": "legendary_paladin_031",
+   "name": "Aspect of Glynn's Anvil",
+   "name_en": "Aspect of Glynn's Anvil",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your maximum Resolve is increased by 2 and you gain 2.5–4.0% Damage Reduction per Resolve, up to 25–40%."
+  },
+  {
+   "id": "legendary_paladin_054",
+   "name": "Aspect of Swift Spirit",
+   "name_en": "Aspect of Swift Spirit",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Losing Resolve grants 3.0–5.0%[x] Movement Speed for 10 seconds, stacking up to 5 times."
+  },
+  {
+   "id": "legendary_spiritborn_014_x1",
+   "name": "Unrelenting Aspect",
+   "name_en": "Unrelenting Aspect",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "spiritborn",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Knock Downs cause enemies to take 50–65%[x] damage from you for 6 seconds."
+  },
+  {
+   "id": "legendary_rogue_104",
+   "name": "Aspect of Debilitating Toxins",
+   "name_en": "Aspect of Debilitating Toxins",
+   "classes": [
+    "druid",
+    "rogue",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You gain 20.0–35.0% Damage Reduction, and Poisoned enemies deal 15% less damage to you."
+  },
+  {
+   "id": "legendary_druid_116_x2",
+   "name": "Neurotoxic Aspect",
+   "name_en": "Neurotoxic Aspect",
+   "classes": [
+    "druid",
+    "rogue",
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 40–60%[x] increased Non-Physical damage to enemies that are Hindered or Weakened."
+  },
+  {
+   "id": "legendary_paladin_019",
+   "name": "Aspect of Akarat's Blessing",
+   "name_en": "Aspect of Akarat's Blessing",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Blocks have a 10–17.5% chance to reduce all Cooldowns by 1 second."
+  },
+  {
+   "id": "legendary_spiritborn_034_x2",
+   "name": "Aspect of Interdiction",
+   "name_en": "Aspect of Interdiction",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +2.0–+3.0% Block Chance per Resolve stack."
+  },
+  {
+   "id": "legendary_paladin_042",
+   "name": "Aspect of Lapa's Scripture",
+   "name_en": "Aspect of Lapa's Scripture",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Losing Resolve grants you # Thorns for 10 seconds. Stacks up to 20 times."
+  },
+  {
+   "id": "legendary_spiritborn_033_x1",
+   "name": "Aspect of Layered Wards",
+   "name_en": "Aspect of Layered Wards",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your Blocked Damage Reduction is increased by 30–40%."
+  },
+  {
+   "id": "legendary_spiritborn_021_x1",
+   "name": "Aspect of Redirected Force",
+   "name_en": "Aspect of Redirected Force",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain increased Critical Strike Damage equal to 40–60%[x] of your Block Chance. Blocking doubles this bonus for 10 seconds."
+  },
+  {
+   "id": "legendary_necro_102_x2",
+   "name": "Aspect of Spiked Armor",
+   "name_en": "Aspect of Spiked Armor",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain +40–+60% increased Total Armor, # Thorns, and +15% increased Block Chance."
+  },
+  {
+   "id": "legendary_paladin_020",
+   "name": "Aspect of the Indomitable",
+   "name_en": "Aspect of the Indomitable",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Gain Armor and Impairment Reduction equal to 30–45% of your Block Chance.\r\n\r\nCurrent Bonus: #"
+  },
+  {
+   "id": "legendary_paladin_022",
+   "name": "Aspect of the Northern Guard",
+   "name_en": "Aspect of the Northern Guard",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Blocks have a 25–45% chance to Freeze the attacker for 3 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_019_x1",
+   "name": "Bristleback Aspect",
+   "name_en": "Bristleback Aspect",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "When you Dodge or Block an attack you trigger a 200–300% Thorns attack against the attacker."
+  },
+  {
+   "id": "legendary_paladin_008_x2",
+   "name": "Bulwark's Aspect",
+   "name_en": "Bulwark's Aspect",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "You no longer Dodge, but you gain 20–35% Block Damage Reduction and +15% Block Chance."
+  },
+  {
+   "id": "legendary_necro_126",
+   "name": "Aphotic Aspect",
+   "name_en": "Aphotic Aspect",
+   "classes": [
+    "rogue",
+    "necromancer",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Shadow damage gains 20–35%[x] increased Lucky Hit Chance."
+  },
+  {
+   "id": "legendary_necro_105",
+   "name": "Aspect of Crippling Darkness",
+   "name_en": "Aspect of Crippling Darkness",
+   "classes": [
+    "rogue",
+    "necromancer",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Shadow damage has up to a 15% chance to deal 20–35%[x] increased damage, Fear and Immobilize for 1 second."
+  },
+  {
+   "id": "legendary_spiritborn_029_x1",
+   "name": "Aspect of Endurance",
+   "name_en": "Aspect of Endurance",
+   "classes": [
+    "rogue",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Your Resolve has a 8–23% chance to not be lost when you are hit for each stack of Ferocity you have. Gain 10% Damage Reduction."
+  },
+  {
+   "id": "legendary_sorc_136_x2",
+   "name": "Aspect of Warmth",
+   "name_en": "Aspect of Warmth",
+   "classes": [
+    "sorcerer",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Nearby Burning enemy Heals you for 2.0–3.0% of your Maximum Life every second."
+  },
+  {
+   "id": "legendary_burninguser_001_x2",
+   "name": "Overheating Aspect",
+   "name_en": "Overheating Aspect",
+   "classes": [
+    "sorcerer",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Fire Damage is increased by 15–22.5%[x].\r\n\r\nLucky Hit: Fire Damage has up to a 15% chance to generate Overpower."
+  },
+  {
+   "id": "legendary_fireuser_001_x2",
+   "name": "Cremator's Aspect",
+   "name_en": "Cremator's Aspect",
+   "classes": [
+    "sorcerer",
+    "barbarian",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While you have 4 or more Overpower, your Fire Skill Casts deal 45–65%[x] increased damage."
+  },
+  {
+   "id": "legendary_generic_135_x2",
+   "name": "Aspect of Channeling",
+   "name_en": "Aspect of Channeling",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While channeling a Skill, all damage is increased by 50–70%[x]."
+  },
+  {
+   "id": "legendary_barb_005_x2",
+   "name": "Duelist's Aspect",
+   "name_en": "Duelist's Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "While using a One-Handed weapon, attacks increase your Weapon Damage by 4.5–6.5%, up to 10 times. This bonus is lost when swapping weapons."
+  },
+  {
+   "id": "s05_bsk_generic_007",
+   "name": "Sticker-thought Aspect",
+   "name_en": "Sticker-thought Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain # Thorns while Channeling and for 3 seconds afterwards."
+  },
+  {
+   "id": "legendary_necro_109",
+   "name": "Tidal Aspect",
+   "name_en": "Tidal Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Maximum Overpower is increased by 1–16."
+  },
+  {
+   "id": "legendary_spiritborn_013_x2",
+   "name": "Ferocious Aspect",
+   "name_en": "Ferocious Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Maximum Ferocity stacks are increased by 4–6."
+  },
+  {
+   "id": "legendary_sorc_108_x2",
+   "name": "Snowveiled Aspect",
+   "name_en": "Snowveiled Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "While you have a Barrier, gain 20–35% Damage Reduction."
+  },
+  {
+   "id": "legendary_necro_002",
+   "name": "Aspect of Frenzied Onslaught",
+   "name_en": "Aspect of Frenzied Onslaught",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Your Summons gain +35–+50% Attack Speed."
+  },
+  {
+   "id": "legendary_necro_127",
+   "name": "Aspect of the Unholy Confederate",
+   "name_en": "Aspect of the Unholy Confederate",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +1.0–+2.5% increased Movement Speed per active Summon. Casting a Summon Skill doubles this bonus for 3 seconds."
+  },
+  {
+   "id": "legendary_necro_136",
+   "name": "Hellbent Commander Aspect",
+   "name_en": "Hellbent Commander Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "You deal 40–60%[x] increased Summon damage."
+  },
+  {
+   "id": "legendary_generic_132_x2",
+   "name": "Sapping Aspect",
+   "name_en": "Sapping Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "amulet",
+    "ring"
+   ],
+   "description": "Gain 1.0–2.5 Primary Resource per second for each Nearby enemy affected by your Damage Over Time effects."
+  },
+  {
+   "id": "legendary_generic_133_x2",
+   "name": "Sickfoot's Aspect",
+   "name_en": "Sickfoot's Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain up to +1.0–+2.5% increased Movement and Damage over Time Speed for each Nearby enemy affected by your Damage over Time effects, stacks up to 25 times."
+  },
+  {
+   "id": "legendary_generic_134_x2",
+   "name": "Writhing Aspect",
+   "name_en": "Writhing Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies take 6.0–10.5% increased Damage Over Time for every second they've been affected by a Damage Over Time, up to 10 seconds."
+  },
+  {
+   "id": "legendary_lightninguser_001_x2",
+   "name": "Galvanic Aspect",
+   "name_en": "Galvanic Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Lucky Hit: Lightning damage has up to a 15% chance to echo 50–75% of its damage to up to 2 Close enemies. These echoes repeat on Isolated targets."
+  },
+  {
+   "id": "legendary_druid_059_x2",
+   "name": "Great Storm Aspect",
+   "name_en": "Great Storm Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Lightning damage has up to a 15% chance to grant a stack of Ferocity.\r\n\r\nYou gain 10.0–17.5% Damage Reduction while you have Ferocity."
+  },
+  {
+   "id": "legendary_lightninguser_003_x2",
+   "name": "Wyward's Aspect",
+   "name_en": "Wyward's Aspect",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +50% Lightning Resistance. Lucky Hit: Lightning Damage has up to a 25–40% chance to Stun enemies for 1.5 seconds."
+  },
+  {
+   "id": "legendary_colduser_003_x2",
+   "name": "Aspect of Biting Cold",
+   "name_en": "Aspect of Biting Cold",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Cold damage is increased by 15.0–22.5% and makes enemies Vulnerable for 4 seconds."
+  },
+  {
+   "id": "legendary_colduser_001_x2",
+   "name": "Aspect of Frozen Memories",
+   "name_en": "Aspect of Frozen Memories",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Cold damage deals 30–45%[x] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies."
+  },
+  {
+   "id": "legendary_sorc_110_x2",
+   "name": "Aspect of Piercing Cold",
+   "name_en": "Aspect of Piercing Cold",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You apply 30.0–50.0%[x] more Chill and deal 20%[x] increased damage to Chilled enemies."
+  },
+  {
+   "id": "legendary_colduser_002_x2",
+   "name": "Encased Aspect",
+   "name_en": "Encased Aspect",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Freezing enemies grants you 6.0–13.5% Damage Reduction for 8 seconds, up to 5 times."
+  },
+  {
+   "id": "legendary_sorc_147",
+   "name": "Shivering Aspect",
+   "name_en": "Shivering Aspect",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "Enemies take up to 90–120%[x] increased damage based on how Chilled or Staggered they have built up."
+  },
+  {
+   "id": "legendary_rogue_125",
+   "name": "Snap Frozen Aspect",
+   "name_en": "Snap Frozen Aspect",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Dealing Cold damage has up to a 20% chance to grant you a Barrier for 6.5–10.0% of your Maximum Life for 5 seconds, stacking up to 19.5–30.0%."
+  }
+ ]
+}
