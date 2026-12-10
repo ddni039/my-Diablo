@@ -1,0 +1,4842 @@
+{
+ "season": "S16",
+ "source": "DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）",
+ "items": [
+  {
+   "id": "x2_skillrankbonus_barb_special_ancients",
+   "name": "+# to Ancients Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Ancients Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_bash",
+   "name": "+# to Bash",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Bash"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_category_bludgeoning",
+   "name": "+# to Bludgeoning Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Bludgeoning Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_category_brawling",
+   "name": "+# to Brawling Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Brawling Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_challengingshout",
+   "name": "+# to Challenging Shout",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Challenging Shout"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_charge",
+   "name": "+# to Charge",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Charge"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_deathblow",
+   "name": "+# to Death Blow",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Death Blow"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_doubleswing",
+   "name": "+# to Double Swing",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Double Swing"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_category_dualwield",
+   "name": "+# to Dual Wield Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Dual Wield Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_dustdevils",
+   "name": "+# to Dust Devils Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Dust Devils Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_earthquake",
+   "name": "+# to Earthquake Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Earthquake Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_flay",
+   "name": "+# to Flay",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Flay"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_frenzy",
+   "name": "+# to Frenzy",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Frenzy"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_groundstomp",
+   "name": "+# to Ground Stomp",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Ground Stomp"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_hammeroftheancients",
+   "name": "+# to Hammer of the Ancients",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Hammer of the Ancients"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_ironshrapnel",
+   "name": "+# to Iron Shrapnel Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Iron Shrapnel Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_ironskin",
+   "name": "+# to Iron Skin",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Iron Skin"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_kick",
+   "name": "+# to Kick",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Kick"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_leap",
+   "name": "+# to Leap",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Leap"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_lungingstrike",
+   "name": "+# to Lunging Strike",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Lunging Strike"
+  },
+  {
+   "id": "x1_skillrankbonus_barb_special_weaponthrow",
+   "name": "+# to Mighty Throw",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Mighty Throw"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_rallyingcry",
+   "name": "+# to Rallying Cry",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Rallying Cry"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_rend",
+   "name": "+# to Rend",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Rend"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_rupture",
+   "name": "+# to Rupture",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Rupture"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_steelgrasp",
+   "name": "+# to Steel Grasp",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Steel Grasp"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_upheaval",
+   "name": "+# to Upheaval",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Upheaval"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_warcry",
+   "name": "+# to War Cry",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to War Cry"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_category_weaponmastery",
+   "name": "+# to Weapon Mastery Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Weapon Mastery Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_whirlwind",
+   "name": "+# to Whirlwind",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Whirlwind"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_bloodhowl",
+   "name": "+# to Blood Howl",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Blood Howl"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_boulder",
+   "name": "+# to Boulder",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Boulder"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_claw",
+   "name": "+# to Claw",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Claw"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_category_companion",
+   "name": "+# to Companion Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Companion Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_cyclonearmor",
+   "name": "+# to Cyclone Armor",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Cyclone Armor"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_debilitatingroar",
+   "name": "+# to Debilitating Roar",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Debilitating Roar"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_earth",
+   "name": "+# to Earth Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Earth Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_earthspike",
+   "name": "+# to Earth Spike",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Earth Spike"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_earthenbulwark",
+   "name": "+# to Earthen Bulwark",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Earthen Bulwark"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_special_human",
+   "name": "+# to Human Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Human Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_hurricane",
+   "name": "+# to Hurricane",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Hurricane"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_landslide",
+   "name": "+# to Landslide",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Landslide"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_lightningstorm",
+   "name": "+# to Lightning Storm",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Lightning Storm"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_maul",
+   "name": "+# to Maul",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Maul"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_naturemagic",
+   "name": "+# to Nature Magic Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Nature Magic Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_vinecreeper",
+   "name": "+# to Poison Creeper",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Poison Creeper"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_pulverize",
+   "name": "+# to Pulverize",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Pulverize"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_rabies",
+   "name": "+# to Rabies",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Rabies"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_ravens",
+   "name": "+# to Ravens",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Ravens"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_shapeshifting",
+   "name": "+# to Shapeshifting Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Shapeshifting Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_shred",
+   "name": "+# to Shred",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Shred"
+  },
+  {
+   "id": "x1_skillrankbonus_druid_core_stoneburst",
+   "name": "+# to Stone Burst",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Stone Burst"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_storm",
+   "name": "+# to Storm Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Storm Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_stormstrike",
+   "name": "+# to Storm Strike",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Storm Strike"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_tornado",
+   "name": "+# to Tornado",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Tornado"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_trample",
+   "name": "+# to Trample",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Trample"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_special_versatile",
+   "name": "+# to Versatile Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Versatile Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_werebear",
+   "name": "+# to Werebear Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Werebear Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_druid_category_werewolf",
+   "name": "+# to Werewolf Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Werewolf Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_windshear",
+   "name": "+# to Wind Shear",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Wind Shear"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_wolves",
+   "name": "+# to Wolves",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Wolves"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_category_wrath",
+   "name": "+# to Wrath Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Wrath Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_blight",
+   "name": "+# to Blight",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blight"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bloodlance",
+   "name": "+# to Blood Lance",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blood Lance"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_bloodmist",
+   "name": "+# to Blood Mist",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Blood Mist"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_blood",
+   "name": "+# to Blood Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Blood Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bloodsurge",
+   "name": "+# to Blood Surge",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blood Surge"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_boneprison",
+   "name": "+# to Bone Prison",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Bone Prison"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_bone",
+   "name": "+# to Bone Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Bone Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bonespear",
+   "name": "+# to Bone Spear",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Bone Spear"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_bonespirit",
+   "name": "+# to Bone Spirit",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Bone Spirit"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_bonesplinters",
+   "name": "+# to Bone Splinters",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Bone Splinters"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_corpseexplosion",
+   "name": "+# to Corpse Explosion",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Corpse Explosion"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_category_corpse",
+   "name": "+# to Corpse Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Corpse Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_corpsetendrils",
+   "name": "+# to Corpse Tendrils",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Corpse Tendrils"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_category_curse",
+   "name": "+# to Curse Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Curse Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_darkness",
+   "name": "+# to Darkness Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Darkness Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_decompose",
+   "name": "+# to Decompose",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Decompose"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_decrepify",
+   "name": "+# to Decrepify",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Decrepify"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_hemorrhage",
+   "name": "+# to Hemorrhage",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Hemorrhage"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_ironmaiden",
+   "name": "+# to Iron Maiden",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Iron Maiden"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_category_macabre",
+   "name": "+# to Macabre Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest",
+    "amulet"
+   ],
+   "description": "+# to Macabre Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_minion",
+   "name": "+# to Minion Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Minion Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_reap",
+   "name": "+# to Reap",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Reap"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_sever",
+   "name": "+# to Sever",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Sever"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_talent_golem",
+   "name": "Golemlord's Aspect",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Golem"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_talent_skeletonwarrior",
+   "name": "Graverobber's Aspect",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm",
+    "boots"
+   ],
+   "description": "+# to Skeleton Warrior"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_talent_skeletonmage",
+   "name": "Mojo Aspect",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves",
+    "pants"
+   ],
+   "description": "+# to Skeleton Mage"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_advance",
+   "name": "+# to Advance",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Advance"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_aegis",
+   "name": "+# to Aegis",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Aegis"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_aura",
+   "name": "+# to Aura Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest",
+    "amulet"
+   ],
+   "description": "+# to Aura Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_blessedhammer",
+   "name": "+# to Blessed Hammer",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blessed Hammer"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_blessedshield",
+   "name": "+# to Blessed Shield",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blessed Shield"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_brandish",
+   "name": "+# to Brandish",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Brandish"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_clash",
+   "name": "+# to Clash",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Clash"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_condemn",
+   "name": "+# to Condemn",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Condemn"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_consecration",
+   "name": "+# to Consecration",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Consecration"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_defianceaura",
+   "name": "+# to Defiance Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Defiance Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_disciple",
+   "name": "+# to Disciple Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Disciple Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_divinelance",
+   "name": "+# to Divine Lance",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Divine Lance"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_fallingstar",
+   "name": "+# to Falling Star",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Falling Star"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_fanaticismaura",
+   "name": "+# to Fanaticism Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Fanaticism Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_holybolt",
+   "name": "+# to Holy Bolt",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Holy Bolt"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_holylightaura",
+   "name": "+# to Holy Light Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Holy Light Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_judicator",
+   "name": "+# to Judicator Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Judicator Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_juggernaut",
+   "name": "+# to Juggernaut Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Juggernaut Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_justice",
+   "name": "+# to Justice Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Justice Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_purify",
+   "name": "+# to Purify",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Purify"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_rally",
+   "name": "+# to Rally",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Rally"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_shieldbash",
+   "name": "+# to Shield Bash",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Shield Bash"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_shieldcharge",
+   "name": "+# to Shield Charge",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Shield Charge"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_spearoftheheavens",
+   "name": "+# to Spear of the Heavens",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Spear of the Heavens"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_valor",
+   "name": "+# to Valor Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Valor Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_zeal",
+   "name": "+# to Zeal",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Zeal"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_category_zealot",
+   "name": "+# to Zealot Skills",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Zealot Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_category_agility",
+   "name": "+# to Agility Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Agility Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_special_arrowstorm",
+   "name": "+# to Arrow Storm Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Arrow Storm Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_barrage",
+   "name": "+# to Barrage",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Barrage"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_bladeshift",
+   "name": "+# to Blade Shift",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Blade Shift"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_caltrops",
+   "name": "+# to Caltrops",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Caltrops"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_coldimbue",
+   "name": "+# to Cold Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Cold Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_concealment",
+   "name": "+# to Concealment",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Concealment"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_category_cutthroat",
+   "name": "+# to Cutthroat Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Cutthroat Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_rogue_special_danceofknives",
+   "name": "+# to Dance of Knives",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Dance of Knives"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_darkshroud",
+   "name": "+# to Dark Shroud",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Dark Shroud"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_dash",
+   "name": "+# to Dash",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Dash"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_flurry",
+   "name": "+# to Flurry",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Flurry"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_forcefularrow",
+   "name": "+# to Forceful Arrow",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Forceful Arrow"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_category_grenade",
+   "name": "+# to Grenade Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Grenade Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_heartseeker",
+   "name": "+# to Heartseeker",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Heartseeker"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_category_imbuements",
+   "name": "+# to Imbuements Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Imbuements Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_invigoratingstrike",
+   "name": "+# to Invigorating Strike",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Invigorating Strike"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_category_marksman",
+   "name": "+# to Marksman Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Marksman Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_penetratingshot",
+   "name": "+# to Penetrating Shot",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Penetrating Shot"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_poisonimbue",
+   "name": "+# to Poison Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Poison Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_poisontrap",
+   "name": "+# to Poison Trap",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Poison Trap"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_puncture",
+   "name": "+# to Puncture",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Puncture"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_rapidfire",
+   "name": "+# to Rapid Fire",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Rapid Fire"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_special_shade",
+   "name": "+# to Shade Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Shade Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_shadowimbue",
+   "name": "+# to Shadow Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Shadow Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_shadowstep",
+   "name": "+# to Shadow Step",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Shadow Step"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_smokebomb",
+   "name": "+# to Smoke Grenade",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Smoke Grenade"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_category_subterfuge",
+   "name": "+# to Subterfuge Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest",
+    "amulet"
+   ],
+   "description": "+# to Subterfuge Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_category_trap",
+   "name": "+# to Trap Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Trap Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_twistingblades",
+   "name": "+# to Twisting Blades",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Twisting Blades"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_4",
+   "name": "+# to Arc Lash",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Arc Lash"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_balllightning",
+   "name": "+# to Ball Lightning",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Ball Lightning"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_blizzard",
+   "name": "+# to Blizzard",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Blizzard"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_3_chainlightning",
+   "name": "+# to Chain Lightning",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Chain Lightning"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_4_chargedbolts",
+   "name": "+# to Charged Bolts",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Charged Bolts"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_category_conjuration",
+   "name": "+# to Conjuration Skills",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Conjuration Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_sorc_special_familiar",
+   "name": "+# to Familiar",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Familiar"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_2",
+   "name": "+# to Fire Bolt",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Fire Bolt"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_1_fireball",
+   "name": "+# to Fireball",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Fireball"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_firewall",
+   "name": "+# to Firewall",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Firewall"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_flameshield",
+   "name": "+# to Flame Shield",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Flame Shield"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_3",
+   "name": "+# to Frost Bolt",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Frost Bolt"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_frostnova",
+   "name": "+# to Frost Nova",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Frost Nova"
+  },
+  {
+   "id": "x2_skillrankbonus_sorc_category_frost",
+   "name": "+# to Frost Skills",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Frost Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_6_frozenorb",
+   "name": "+# to Frozen Orb",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Frozen Orb"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_hydra",
+   "name": "+# to Hydra",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Hydra"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_icearmor",
+   "name": "+# to Ice Armor",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Ice Armor"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_iceblades",
+   "name": "+# to Ice Blades",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Ice Blades"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_2_iceshards",
+   "name": "+# to Ice Shards",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Ice Shards"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_5_incinerate",
+   "name": "+# to Incinerate",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Incinerate"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_lightningspear",
+   "name": "+# to Lightning Spear",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Lightning Spear"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_category_mastery",
+   "name": "+# to Mastery Skills",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Mastery Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_meteor",
+   "name": "+# to Meteor",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Meteor"
+  },
+  {
+   "id": "x2_skillrankbonus_sorc_category_pyromancy",
+   "name": "+# to Pyromancy Skills",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Pyromancy Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_sorc_category_shock",
+   "name": "+# to Shock Skills",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Shock Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_1",
+   "name": "+# to Spark",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Spark"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_teleport",
+   "name": "+# to Teleport",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Teleport"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_armoredhide",
+   "name": "+# to Armored Hide",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Armored Hide"
+  },
+  {
+   "id": "x2_skillrankbonus_spiritborn_category_centipede",
+   "name": "+# to Centipede Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Centipede Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_concussivestormp",
+   "name": "+# to Concussive Stomp",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Concussive Stomp"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_counterattack",
+   "name": "+# to Counterattack",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Counterattack"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_core_crushinghand",
+   "name": "+# to Crushing Hand",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Crushing Hand"
+  },
+  {
+   "id": "x2_skillrankbonus_spiritborn_category_eagle",
+   "name": "+# to Eagle Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Eagle Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_category_focus",
+   "name": "+# to Focus Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Focus Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_spiritborn_category_gorilla",
+   "name": "+# to Gorilla Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Gorilla Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_spiritborn_category_jaguar",
+   "name": "+# to Jaguar Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to Jaguar Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_payback",
+   "name": "+# to Payback",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Payback"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_category_potency",
+   "name": "+# to Potency Skills",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Potency Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_core_quillvolley",
+   "name": "+# to Quill Volley",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Quill Volley"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_core_rake",
+   "name": "+# to Rake",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Rake"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_ravager",
+   "name": "+# to Ravager",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Ravager"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_razorwings",
+   "name": "+# to Razor Wings",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Razor Wings"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_basic_rocksplitter",
+   "name": "+# to Rock Splitter",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Rock Splitter"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_rushingclaw",
+   "name": "+# to Rushing Claw",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Rushing Claw"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_scourge",
+   "name": "+# to Scourge",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Scourge"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_soar",
+   "name": "+# to Soar",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Soar"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_core_stinger",
+   "name": "+# to Stinger",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Stinger"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_basic_thrash",
+   "name": "+# to Thrash",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Thrash"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_basic_thunderspike",
+   "name": "+# to Thunderspike",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Thunderspike"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_touchofdeath",
+   "name": "+# to Touch of Death",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Touch of Death"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_toxicskin",
+   "name": "+# to Toxic Skin",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Toxic Skin"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_vortex",
+   "name": "+# to Vortex",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Vortex"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_basic_witheringfist",
+   "name": "+# to Withering Fist",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Withering Fist"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_category_abyss",
+   "name": "+# to Abyss Skills",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Abyss Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_blazingscream",
+   "name": "+# to Blazing Scream",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Blazing Scream"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_bombardment",
+   "name": "+# to Bombardment",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Bombardment"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_commandfallen",
+   "name": "+# to Command Fallen",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Command Fallen"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_darkprison",
+   "name": "+# to Dark Prison",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Dark Prison"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_category_demonology",
+   "name": "+# to Demonology Skills",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm",
+    "amulet"
+   ],
+   "description": "+# to Demonology Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_doom",
+   "name": "+# to Doom",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Doom"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_dreadclaws",
+   "name": "+# to Dread Claws",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Dread Claws"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_hellfracture",
+   "name": "+# to Hell Fracture",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Hell Fracture"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_category_hellfire",
+   "name": "+# to Hellfire Skills",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Hellfire Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_hellionsting",
+   "name": "+# to Hellion Sting",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Hellion Sting"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_infernalbreath",
+   "name": "+# to Infernal Breath",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Infernal Breath"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_moltenbomb",
+   "name": "+# to Molten Bomb",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# to Molten Bomb"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_netherstep",
+   "name": "+# to Nether Step",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Nether Step"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_category_occult",
+   "name": "+# to Occult Skills",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+# to Occult Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_profanesentinel",
+   "name": "+# to Profane Sentinel",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Profane Sentinel"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_rampage",
+   "name": "+# to Rampage",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Rampage"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofchaos",
+   "name": "+# to Sigil of Chaos",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Sigil of Chaos"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofsubversion",
+   "name": "+# to Sigil of Subversion",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Sigil of Subversion"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofsummons",
+   "name": "+# to Sigil of Summons",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+# to Sigil of Summons"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_torturedwretch",
+   "name": "+# to Tortured Wretch",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Tortured Wretch"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_tyrantsgrasp",
+   "name": "+# to Tyrant's Grasp",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# to Tyrant's Grasp"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_umbralchains",
+   "name": "+# to Umbral Chains",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+# to Umbral Chains"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_wallofagony",
+   "name": "+# to Wall of Agony",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+# to Wall of Agony"
+  },
+  {
+   "id": "x2_skillrankbonus_allskills",
+   "name": "+# to All Skills",
+   "category": "core",
+   "classes": [],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+# to All Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_generic_category_basic",
+   "name": "+# to Basic Skills",
+   "category": "core",
+   "classes": [],
+   "slots": [
+    "pants",
+    "amulet"
+   ],
+   "description": "+# to Basic Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_generic_category_core",
+   "name": "+# to Core Skills",
+   "category": "core",
+   "classes": [],
+   "slots": [
+    "gloves",
+    "amulet"
+   ],
+   "description": "+# to Core Skills"
+  },
+  {
+   "id": "s04_corestat_strength",
+   "name": "# Strength",
+   "category": "core",
+   "classes": [
+    "barbarian",
+    "paladin"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet",
+    "ring"
+   ],
+   "description": "# Strength"
+  },
+  {
+   "id": "s04_corestat_willpower",
+   "name": "# Willpower",
+   "category": "core",
+   "classes": [
+    "druid",
+    "warlock"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet",
+    "ring"
+   ],
+   "description": "# Willpower"
+  },
+  {
+   "id": "s04_corestat_intelligence",
+   "name": "# Intelligence",
+   "category": "core",
+   "classes": [
+    "necromancer",
+    "sorcerer"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet",
+    "ring"
+   ],
+   "description": "# Intelligence"
+  },
+  {
+   "id": "s04_corestat_dexterity",
+   "name": "# Dexterity",
+   "category": "core",
+   "classes": [
+    "rogue",
+    "spiritborn"
+   ],
+   "slots": [
+    "weapon",
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet",
+    "ring"
+   ],
+   "description": "# Dexterity"
+  },
+  {
+   "id": "s04_skillrankbonus_generic_category_defensive",
+   "name": "Glorius Aspect",
+   "category": "core",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "chest",
+    "amulet"
+   ],
+   "description": "+# to Defensive Skills"
+  },
+  {
+   "id": "s04_cooldownreductioncdr",
+   "name": "#% Cooldown Reduction",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "#% Cooldown Reduction"
+  },
+  {
+   "id": "s04_cc_duration_reduction",
+   "name": "#% Impairment Reduction",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "boots"
+   ],
+   "description": "#% Impairment Reduction"
+  },
+  {
+   "id": "s04_liferegen",
+   "name": "+# Life Regeneration",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet",
+    "ring"
+   ],
+   "description": "+# Life Regeneration"
+  },
+  {
+   "id": "x2_evade_charges",
+   "name": "+# Maximum Evade |4Charge:Charges;",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "boots"
+   ],
+   "description": "+# Maximum Evade |4Charge:Charges;"
+  },
+  {
+   "id": "s04_potioncharges",
+   "name": "+# Potion Capacity",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "pants"
+   ],
+   "description": "+# Potion Capacity"
+  },
+  {
+   "id": "s04_thorns",
+   "name": "+# Thorns",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants"
+   ],
+   "description": "+# Thorns"
+  },
+  {
+   "id": "s04_healingpercent",
+   "name": "+#% Healing Received",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "boots"
+   ],
+   "description": "+#% Healing Received"
+  },
+  {
+   "id": "s04_luck",
+   "name": "+#% Lucky Hit Chance",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "+#% Lucky Hit Chance"
+  },
+  {
+   "id": "s04_movement_speed",
+   "name": "+#% Movement Speed",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+#% Movement Speed"
+  },
+  {
+   "id": "x2_evade_attack_reset",
+   "name": "Attacks Reduce Evade's Cooldown by # |4Second:Seconds;",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "boots"
+   ],
+   "description": "Attacks Reduce Evade's Cooldown by # |4Second:Seconds;"
+  },
+  {
+   "id": "s11_fortifygeneration",
+   "name": "Fortifying  Aspect",
+   "category": "utility",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots"
+   ],
+   "description": "+#% Fortify Generation"
+  },
+  {
+   "id": "s11_barriergeneration",
+   "name": "Shielding Aspect",
+   "category": "utility",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn"
+   ],
+   "slots": [
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots"
+   ],
+   "description": "+#% Barrier Generation"
+  },
+  {
+   "id": "legendary_barb_102",
+   "name": "Aspect of Anemia",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Damaging enemies affected by Damage over Time or Vulnerable enemies has up to a 20–30% chance to Stun them for 2 seconds."
+  },
+  {
+   "id": "legendary_barb_010_x2",
+   "name": "Aspect of Booming Voice",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Shout Skill effect durations are increased by +20–+35% and Weaken enemies for 5 seconds."
+  },
+  {
+   "id": "legendary_barb_011_x2",
+   "name": "Battle Fervor's Aspect",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Brawling Skills grant Berserking for 5 seconds on their first hit. Gain 10.0–17.5% Damage Reduction while Berserking."
+  },
+  {
+   "id": "legendary_barb_058_x2",
+   "name": "Battle-Mad Aspect",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "After swapping weapons 5 times gain Berserking for 4 seconds. Additionally, you deal 10.0–15.0%[x] increased damage while Berserking."
+  },
+  {
+   "id": "legendary_barb_007_x2",
+   "name": "Raid Leader's Aspect",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Shouts grant you 7–10%[x] Damage Reduction and also Heal allies for 4.0–6.0%[x] of their Maximum Life per second."
+  },
+  {
+   "id": "legendary_barb_004",
+   "name": "Weapon Master's Aspect",
+   "category": "legendary",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Weapon Mastery Skills Stun enemies for 1.0–2.5 seconds. Enemies can be Stunned this way once every 5 seconds. Your Weapon Mastery Skills have an additional Charge and deal 10–25%[x] increased damage."
+  },
+  {
+   "id": "legendary_druid_026_x2",
+   "name": "Aspect of Mending Stone",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Earth Skills Fortify you for 4.00–6.00% of your Maximum Life when first dealing damage."
+  },
+  {
+   "id": "legendary_druid_062_x2",
+   "name": "Aspect of Natural Instincts",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Druid form gains a bonus every 5.0–7.0 seconds:\r\n\r\n•  Wolf 1 stack of Ferocity.\r\n•  Bear 1 stack of  Overpower.\r\n•  Human 1 stack of  Resolve."
+  },
+  {
+   "id": "legendary_druid_002_x2",
+   "name": "Aspect of the Shapeshifter",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your form bonuses are maintained and you deal 12.0–19.5% increased damage for 4 seconds when shapeshifting into a different form."
+  },
+  {
+   "id": "legendary_druid_066_x2",
+   "name": "Aspect of the Ursine Horror",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While in Werebear form, you receive 15% additional Healing from all sources. In addition, every 2.0–4.0 seconds, gain 1 stack of Overpower."
+  },
+  {
+   "id": "legendary_druid_028_x2",
+   "name": "Overcharged Aspect",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Storm Skill damage makes enemies Vulnerable for 4 seconds. You deal 15.0–22.5%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_druid_122_x2",
+   "name": "Raw Might Aspect",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Werebear Skill damage Stuns enemies for 2.0–3.5 seconds. Enemies can be Stunned this way every 5 seconds."
+  },
+  {
+   "id": "legendary_druid_109_x2",
+   "name": "Shifter's Aspect",
+   "category": "legendary",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your form bonuses are increased by 60–80%[x].\r\n\r\nShifting into any form grants you 7.0–10.0%[x] Damage Reduction for 5 seconds."
+  },
+  {
+   "id": "legendary_necro_132",
+   "name": "Aspect of Creeping Cadaver",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 20 meters traveled triggers a random equipped Corpse Skill. Consuming a Corpse increases your Movement Speed by 10–25% for 4 seconds."
+  },
+  {
+   "id": "legendary_necro_022_x2",
+   "name": "Aspect of Debilitating Darkness",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Desecrated Ground deals 30–45%[x] increased damage and makes enemies Vulnerable."
+  },
+  {
+   "id": "legendary_necro_003_x2",
+   "name": "Aspect of Hewed Flesh",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a 25% chance to form a Corpse at the target's location. Your Corpse Skills deal 15.0–22.5%[x] increased damage."
+  },
+  {
+   "id": "legendary_necro_054_x2",
+   "name": "Aspect of Shielding Bones",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Bone Skill grants 2 stacks of Resolve. Gain +30–+40% increased All Resistances while you have Resolve."
+  },
+  {
+   "id": "legendary_necro_122",
+   "name": "Aspect of Transfusion",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Blood Skills have up to a 30–50% chance to create a Blood Orb at the target's location."
+  },
+  {
+   "id": "legendary_necro_120_x2",
+   "name": "Aspect of the Embalmer",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Consuming a Corpse has a 25% chance to spawn a Blood Orb. Blood Orb Healing is increased by 60–75%."
+  },
+  {
+   "id": "legendary_necro_017",
+   "name": "Aspect of the Void",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Darkness Skills Weaken enemies for 4 seconds. Darkness Skills deal 10–25%[x] increased damage to Weakened enemies."
+  },
+  {
+   "id": "legendary_necro_031",
+   "name": "Necrotic Carapace Aspect",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 10–25% Damage Reduction. When a Corpse is formed from your Skills or your Minions, Fortify for 7% of your Maximum Life."
+  },
+  {
+   "id": "legendary_necro_032",
+   "name": "Shadow-Soaked Aspect",
+   "category": "legendary",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "While standing in Desecrated Ground and for 6 seconds after leaving it you gain +20–+40% Movement Speed and are Unhindered."
+  },
+  {
+   "id": "legendary_paladin_065",
+   "name": "Aspect of Dazzling Light",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "The first time you apply Judgement to an enemy, you Daze them for  1.0–3.0 seconds."
+  },
+  {
+   "id": "legendary_paladin_076_x2",
+   "name": "Aspect of Excellence",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Losing 8 Resolve grants 30–50% increased Retribution chance for 10 seconds.\r\n\r\nRetribution gains +50% increased Size."
+  },
+  {
+   "id": "legendary_paladin_080",
+   "name": "Aspect of Holy Cadence",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "When Judgement detonates you gain 25.0–35.0%[x] increased Movement Speed for 8 seconds."
+  },
+  {
+   "id": "legendary_paladin_052",
+   "name": "Aspect of Valiance",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Valor Skills generate 1–6 Resolve when cast."
+  },
+  {
+   "id": "legendary_paladin_071",
+   "name": "Aspect of the Arbiter's Zephyr",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Arbiter's evade cooldown is reduced by 1.0–3.0 Seconds."
+  },
+  {
+   "id": "legendary_paladin_059_x2",
+   "name": "Aspect of the Disciple",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Disciple skills now Weaken enemies for 8 seconds. You take 10–25% reduced damage from Weakened enemies."
+  },
+  {
+   "id": "legendary_paladin_063_x2",
+   "name": "Aspect of the Light's Mending",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Consuming Judgement Heals 2.5–5.5% of your Maximum Life to you and Nearby Allies."
+  },
+  {
+   "id": "legendary_paladin_009_x2",
+   "name": "Lord of Blood's Aspect",
+   "category": "legendary",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Zealot Skills have up to a 20% chance to heal you for 4.0–6.0% of your missing Life."
+  },
+  {
+   "id": "legendary_rogue_118",
+   "name": "Agile Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting an Agility Skill increases your Movement Speed by 20–30%[x] and your Dodge Chance by 10% for 10 seconds."
+  },
+  {
+   "id": "legendary_rogue_148_x2",
+   "name": "Aspect of Concussive Blend",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Stun Grenades gain # increased Size and +60–+90% increased Crowd Control Duration."
+  },
+  {
+   "id": "legendary_rogue_102_x2",
+   "name": "Aspect of Explosive Verve",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Whenever you arm a Trap or drop Grenades, you gain +25–+35% increased Movement Speed for 6 seconds."
+  },
+  {
+   "id": "legendary_rogue_149_x2",
+   "name": "Aspect of Iron Rain",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Arrow Storms deal 15.0–25.0%[x] increased damage and continuously apply Vulnerable."
+  },
+  {
+   "id": "legendary_rogue_152_x2",
+   "name": "Aspect of Mending Obscurity",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When entering Stealth and every second while Stealthed, you Heal for 10.5–21.8% of your Maximum Life. Breaking Stealth Fortifies you for 7.0–14.5% of your Maximum Life."
+  },
+  {
+   "id": "legendary_rogue_129_x2",
+   "name": "Aspect of Poisonous Clouds",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When entering Stealth, create a cloud that deals # Poison damage and Immobilizes enemies over 6 seconds. Poisoned enemies deal 7–10%[x] less damage to you."
+  },
+  {
+   "id": "legendary_rogue_135",
+   "name": "Aspect of Siphoning Strikes",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Cutthroat Skills have up to a 45–65% chance to Heal you for 3% of your Maximum Life."
+  },
+  {
+   "id": "legendary_rogue_101_x2",
+   "name": "Blast-Trapper's Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Dealing damage to enemies affected by your Trap Skills has a 15–35% chance to cause an explosion that deals # Shadow damage and applies Vulnerable for 4 seconds."
+  },
+  {
+   "id": "legendary_rogue_024_x2",
+   "name": "Icy Alchemist's Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Shadow damage has up to a 75% chance to release an explosion that deals # Cold damage to the target and surrounding enemies, Chilling for 25% and Weakening them for 3.0–10.5 seconds."
+  },
+  {
+   "id": "legendary_rogue_139_x2",
+   "name": "Impairing Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Marksman Skills have up to a 40% chance to deal 19.5–29.5%[x] increased damage and Immobilize an enemy for 2 seconds."
+  },
+  {
+   "id": "legendary_rogue_141_x2",
+   "name": "Prepared Assailant's Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Breaking Stealth grants 4 Resolve. Gain an additional +19.5–+29.5% Armor while you have Resolve."
+  },
+  {
+   "id": "legendary_sorc_146",
+   "name": "Aspect of Mind's Awakening",
+   "category": "legendary",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Cast Skills grant a bonus based on their element:\r\n• Pyromancy Immobilizes enemies for 1.0–2.5 seconds\r\n• Shock grants 10–25% bonus Movement Speed for 4 seconds\r\n• Frost grants a Barrier for # of your Maximum Life for 4 seconds\r\n\r\nIf you've dealt damage with each element in the last 4 seconds, Skills grant all bonuses regardless of their element."
+  },
+  {
+   "id": "legendary_sorc_138_x2",
+   "name": "Aspect of Shredding Blades",
+   "category": "legendary",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Conjuration damage makes enemies Vulnerable for 4 seconds. You deal 15.0–22.5%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_sorc_141",
+   "name": "Aspect of Tenuous Agility",
+   "category": "legendary",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +20.0–+80.0% Movement Speed. This bonus is removed for 10 seconds after you Cast any Defensive Skill."
+  },
+  {
+   "id": "legendary_sorc_142_x2",
+   "name": "Aspect of the Enchanter",
+   "category": "legendary",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain 15.0–22.5% Enchantment potency."
+  },
+  {
+   "id": "legendary_sorc_027",
+   "name": "Charged Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Collecting Crackling Energy increases your Movement Speed by +15–+30% for 8 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_040_x1",
+   "name": "Aspect of Apprehension",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Once an enemy is Slowed by at least 80%, they also become Feared for 3 seconds. You deal 30–40%[x] increased damage to Feared enemies."
+  },
+  {
+   "id": "legendary_spiritborn_010_x2",
+   "name": "Aspect of Falling Feathers",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Moving with a Mobility Skill or Evade spawns Storm Feathers behind you.\r\n\r\nStorm Feathers now drop from the sky as they are spawned, each dealing # Lightning damage on impact."
+  },
+  {
+   "id": "legendary_spiritborn_044_x1",
+   "name": "Aspect of Haste",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Every second while moving gain +20–+30% Bonus Movement Speed for 1.5 seconds, up to +60–+90%."
+  },
+  {
+   "id": "legendary_spiritborn_037_x1",
+   "name": "Aspect of Kinetic Suppression",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Non-Basic Mobility Skill grants 3 Resolve.\r\n\r\nCasting a Defensive Skill with 8 stacks of Resolve increases its damage by 100–175%[x]."
+  },
+  {
+   "id": "legendary_spiritborn_043_x1",
+   "name": "Aspect of Momentum",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "After you Evade, your next Core Skill dashes to your target and increases your Movement Speed by 25–35%[x] for 5 seconds."
+  },
+  {
+   "id": "legendary_spiritborn_047_x1",
+   "name": "Aspect of Potent Exchange",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 1 Resolve when you Dodge an attack. Your Potency Skills consume 2 Resolve to deal 20–30%[x] increased damage."
+  },
+  {
+   "id": "legendary_spiritborn_025_x2",
+   "name": "Aspect of Recalling Feathers",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Focus Skill recalls all Nearby Storm Feathers, dealing # Lightning damage and makes enemies Vulnerable for 4 seconds. \r\n\r\nIf you recall no Storm Feathers, spawn 10 around you."
+  },
+  {
+   "id": "legendary_spiritborn_045_x1",
+   "name": "Aspect of Sky Power",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Eagle Skill in Mystic Circles empowers them to move with you and explode for # Lightning damage when you Evade."
+  },
+  {
+   "id": "legendary_spiritborn_042_x1",
+   "name": "Aspect of Soil Power",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a +25% chance to create a Mystic Circle for # seconds. \r\n\r\nCasting a Centipede Skill in Mystic Circles empowers them to periodically apply # Poisoning damage over 6 seconds to enemies within while extending any Crowd Controls affecting them."
+  },
+  {
+   "id": "legendary_spiritborn_032_x1",
+   "name": "Aspect of Tenacity",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain Resolve for each 15–25 Vigor you gain while at Maximum Vigor. This can overfill your Resolve by 5 stacks."
+  },
+  {
+   "id": "legendary_spiritborn_036_x1",
+   "name": "Fell Soothsayer's Aspect",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When you cast an Incarnate Skill enemies around you become Vulnerable for 5 seconds. Killing a Vulnerable enemy echoes 70–100% of the killing blow's damage to another Nearby enemy."
+  },
+  {
+   "id": "legendary_spiritborn_011_x1",
+   "name": "Raider's Aspect",
+   "category": "legendary",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +50% Poison Resistance. Heal for 10–15% Maximum Life when you Poison a Healthy enemy."
+  },
+  {
+   "id": "legendary_warlock_022_x2",
+   "name": "Aspect of Cauterization",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While you have Volatility, all incoming Direct Damage is converted into Fire Damage and has a 40% chance to Fortify you for 3–6% of your Maximum Life."
+  },
+  {
+   "id": "legendary_warlock_019_x2",
+   "name": "Aspect of Deeper Shadows",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Maximum Shadowform stacks increased by 2–6. Your Shadow Resistance is increased by +50%."
+  },
+  {
+   "id": "legendary_warlock_026_x2",
+   "name": "Aspect of Fiendish Oppression",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Summoning a Greater Demon Knocks Down enemies around it for 5 seconds. Your Lesser Demon Skills deal 10–20%[x] increased damage to Crowd Controlled enemies."
+  },
+  {
+   "id": "legendary_warlock_027_x2",
+   "name": "Aspect of Immolation",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "The duration of any Volatility or Demonform you gain is increased by +160–+200% if you have the other. Your Fire Resistance is increased by +50%."
+  },
+  {
+   "id": "legendary_warlock_034_x2",
+   "name": "Aspect of Impetus",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +30–+50% increased Movement Speed while Close to your Demons."
+  },
+  {
+   "id": "legendary_warlock_025_x2",
+   "name": "Aspect of Malevolence",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain Overpower for each 10–30 Wrath you gain while at Maximum Wrath."
+  },
+  {
+   "id": "legendary_warlock_032_x2",
+   "name": "Aspect of Misfortune",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Hexed enemies deal 15% less damage to you and have a 15.0–30.0% chance to be Knocked Down for 3 seconds when they try to attack."
+  },
+  {
+   "id": "legendary_warlock_028_x2",
+   "name": "Bane-Link Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Hexed enemies are Slowed by 50–70% for 3 seconds when you make them Vulnerable or become Vulnerable for 3 seconds when you attempt to Slow them. You deal 15%[x] increased damage to Vulnerable enemies."
+  },
+  {
+   "id": "legendary_warlock_023_x2",
+   "name": "Enfeebling Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Making an enemy Vulnerable also Weakens them for 3 seconds. Weakened enemies deal 10.0–20.0% reduced damage to you."
+  },
+  {
+   "id": "legendary_warlock_021_x2",
+   "name": "Gorefeast Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "If you have Eviscerated an enemy in the last 10 seconds, you gain +30–+50% increased Fortify and it refills your Life +200% faster. While Fortified you deal 50%[x] increased Bleeding damage."
+  },
+  {
+   "id": "legendary_warlock_033_x2",
+   "name": "Methodical Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Standing still reduces the Cooldown of Mobility Skills by 10.0–14.0% per second. After 5 seconds, they become free to Cast."
+  },
+  {
+   "id": "legendary_warlock_031_x2",
+   "name": "Nefarious Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While you have Shadowform, all incoming Direct Damage is converted into Shadow Damage and has a 20–40% chance to steal Unstoppable from your attacker. While you have Stealth, Small Missiles pass through you harmlessly."
+  },
+  {
+   "id": "legendary_warlock_030_x2",
+   "name": "Pyroclastic Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Brimstone explosions are 50% larger and deal 10–15%[x] increased damage. Brimstones instantly detonate when you run over them in Demonform."
+  },
+  {
+   "id": "legendary_warlock_029_x2",
+   "name": "Sadistic Aspect",
+   "category": "legendary",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When killing your Demons, you have a 30–50% chance for each to count as two kills. Your Life on Kill is increased by +1% of your Maximum Life."
+  },
+  {
+   "id": "legendary_generic_122",
+   "name": "Aspect of Accursed Touch",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Up to a 30.0–45.0% chance for your Skills to inflict Vampiric Curse on enemies. Enemies afflicted with Vampiric Curse are also Vulnerable.\r\n\r\nVampiric Curse's stored souls deal 40.0–70.0% increased damage."
+  },
+  {
+   "id": "legendary_generic_113",
+   "name": "Aspect of Audacity",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 10–15% Damage Reduction against Close enemies. When there are at least 5 Close enemies, Stun them for # seconds. Can only occur once every 20 seconds."
+  },
+  {
+   "id": "legendary_paladin_053_x2",
+   "name": "Aspect of Dominance",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Crowd Controlling an enemy grants 1–16 Resolve."
+  },
+  {
+   "id": "legendary_rogue_121_x2",
+   "name": "Aspect of Elusive Menace",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Dodge Chance increases by +20–+35% whenever you take damage. Successfully Dodging resets this bonus."
+  },
+  {
+   "id": "legendary_sorc_112",
+   "name": "Aspect of Fortune",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain 15.0–22.5%[x] Lucky Hit Chance against Elite enemies."
+  },
+  {
+   "id": "legendary_barb_116",
+   "name": "Aspect of Forward Momentum",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Knock Back and Pull effects grant you 25–35%[x] Movement Speed for 4 seconds."
+  },
+  {
+   "id": "legendary_generic_121",
+   "name": "Aspect of Metamorphosis",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Evade transforms you into a cloud of bats, dealing # Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by 2.5–10.0 seconds."
+  },
+  {
+   "id": "legendary_rogue_130",
+   "name": "Aspect of Nebulous Brews",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Healing Potions grant 20–30%[x] Movement Speed for 8 seconds. Every 80 meters you travel refills a Healing Potion."
+  },
+  {
+   "id": "legendary_spiritborn_002_x1",
+   "name": "Aspect of Rallying Reversal",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "When you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and 10–15% Damage Reduction for 4 seconds."
+  },
+  {
+   "id": "legendary_generic_038_x2",
+   "name": "Aspect of Retribution",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Distant enemies have a 20% chance to be Stunned for 2 seconds when they hit you. You deal 15–30%[x] increased damage to Distant enemies."
+  },
+  {
+   "id": "legendary_generic_115",
+   "name": "Aspect of Slaughter",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +30.0–+45.0% increased Movement Speed. Taking damage from Close enemies Slows you by 30% for 2 seconds."
+  },
+  {
+   "id": "legendary_generic_123_x2",
+   "name": "Blood Boiling Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 6 seconds, gain 1 stack of Overpower. Spending Overpower spawns 1 Volatile Blood Drop, and collecting it causes it to explode, dealing # Physical damage around you."
+  },
+  {
+   "id": "legendary_generic_112",
+   "name": "Craven Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Nearby Hindered enemy grants you +1.0–+2.5% increased Movement Speed."
+  },
+  {
+   "id": "legendary_generic_103",
+   "name": "Eluding Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Becoming Crowd Controlled grants you Unstoppable and 10–25% Damage Reduction for 4 seconds. This effect has a 6 second Cooldown."
+  },
+  {
+   "id": "legendary_generic_111",
+   "name": "Exploiter's Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You have +50% increased Crowd Control Duration. While enemies are Unstoppable, you deal 30–50%[x] increased damage to them."
+  },
+  {
+   "id": "legendary_generic_100",
+   "name": "Ghostwalker Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "While Unstoppable and for 4 seconds after, you gain 10.0–20.0%[x] increased Movement Speed and are Unhindered."
+  },
+  {
+   "id": "legendary_generic_119",
+   "name": "Undying Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Casting a Skill Heals you for 2–3.5% of your Maximum Life. Double this bonus while Injured."
+  },
+  {
+   "id": "s05_bsk_generic_005",
+   "name": "Wildbolt Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Every 1.5–3.5 seconds, Distant enemies are Pulled In to you and take 15%[x] increased damage from you for 3 seconds. This effect cannot occur while you are in Stealth."
+  },
+  {
+   "id": "legendary_generic_016",
+   "name": "Wind Striker Aspect",
+   "category": "legendary",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Critical Strikes grant +30.0–+50.0% Movement Speed for 1 second, up to 6 seconds."
+  },
+  {
+   "id": "legendary_barb_014_x2",
+   "name": "Earthstriker's Aspect",
+   "category": "legendary",
+   "classes": [
+    "barbarian",
+    "rogue"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 1 Overpower stack each time you swap weapons. You deal 15.5–23.0%[x] increased damage while you have Overpower."
+  },
+  {
+   "id": "s05_bsk_barbarian_001_x2",
+   "name": "Aspect of Anger Management",
+   "category": "legendary",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "While above 50 Primary Resource, deal 15.0–25.0%[x] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration."
+  },
+  {
+   "id": "legendary_barb_055_x2",
+   "name": "Steadfast Berserker's Aspect",
+   "category": "legendary",
+   "classes": [
+    "druid",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain 4.0–6.0% of your Maximum Life as Fortify whenever you deal direct damage while Berserking."
+  },
+  {
+   "id": "legendary_druid_114_x2",
+   "name": "Embattled Aspect",
+   "category": "legendary",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Fortify's Drain Rate is increased by +150–+200%."
+  },
+  {
+   "id": "legendary_paladin_054",
+   "name": "Aspect of Swift Spirit",
+   "category": "legendary",
+   "classes": [
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Losing Resolve grants 3.0–5.0%[x] Movement Speed for 10 seconds, stacking up to 5 times."
+  },
+  {
+   "id": "legendary_spiritborn_034_x2",
+   "name": "Aspect of Interdiction",
+   "category": "legendary",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +2.0–+3.0% Block Chance per Resolve stack."
+  },
+  {
+   "id": "legendary_paladin_022",
+   "name": "Aspect of the Northern Guard",
+   "category": "legendary",
+   "classes": [
+    "necromancer",
+    "spiritborn",
+    "paladin"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Blocks have a 25–45% chance to Freeze the attacker for 3 seconds."
+  },
+  {
+   "id": "legendary_necro_126",
+   "name": "Aphotic Aspect",
+   "category": "legendary",
+   "classes": [
+    "rogue",
+    "necromancer",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Shadow damage gains 20–35%[x] increased Lucky Hit Chance."
+  },
+  {
+   "id": "legendary_necro_105",
+   "name": "Aspect of Crippling Darkness",
+   "category": "legendary",
+   "classes": [
+    "rogue",
+    "necromancer",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Shadow damage has up to a 15% chance to deal 20–35%[x] increased damage, Fear and Immobilize for 1 second."
+  },
+  {
+   "id": "legendary_sorc_136_x2",
+   "name": "Aspect of Warmth",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Each Nearby Burning enemy Heals you for 2.0–3.0% of your Maximum Life every second."
+  },
+  {
+   "id": "legendary_burninguser_001_x2",
+   "name": "Overheating Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "barbarian"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Your Fire Damage is increased by 15–22.5%[x].\r\n\r\nLucky Hit: Fire Damage has up to a 15% chance to generate Overpower."
+  },
+  {
+   "id": "s05_bsk_generic_007",
+   "name": "Sticker-thought Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "paladin",
+    "warlock"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain # Thorns while Channeling and for 3 seconds afterwards."
+  },
+  {
+   "id": "legendary_necro_127",
+   "name": "Aspect of the Unholy Confederate",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "You gain +1.0–+2.5% increased Movement Speed per active Summon. Casting a Summon Skill doubles this bonus for 3 seconds."
+  },
+  {
+   "id": "legendary_generic_133_x2",
+   "name": "Sickfoot's Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "barbarian",
+    "rogue",
+    "necromancer",
+    "spiritborn",
+    "warlock"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain up to +1.0–+2.5% increased Movement and Damage over Time Speed for each Nearby enemy affected by your Damage over Time effects, stacks up to 25 times."
+  },
+  {
+   "id": "legendary_druid_059_x2",
+   "name": "Great Storm Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Lucky Hit: Lightning damage has up to a 15% chance to grant a stack of Ferocity.\r\n\r\nYou gain 10.0–17.5% Damage Reduction while you have Ferocity."
+  },
+  {
+   "id": "legendary_lightninguser_003_x2",
+   "name": "Wyward's Aspect",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "druid",
+    "spiritborn"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Gain +50% Lightning Resistance. Lucky Hit: Lightning Damage has up to a 25–40% chance to Stun enemies for 1.5 seconds."
+  },
+  {
+   "id": "legendary_colduser_003_x2",
+   "name": "Aspect of Biting Cold",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "Cold damage is increased by 15.0–22.5% and makes enemies Vulnerable for 4 seconds."
+  },
+  {
+   "id": "legendary_sorc_110_x2",
+   "name": "Aspect of Piercing Cold",
+   "category": "legendary",
+   "classes": [
+    "sorcerer",
+    "rogue",
+    "necromancer"
+   ],
+   "slots": [
+    "offhand",
+    "helm",
+    "chest",
+    "gloves",
+    "pants",
+    "boots",
+    "amulet"
+   ],
+   "description": "You apply 30.0–50.0%[x] more Chill and deal 20%[x] increased damage to Chilled enemies."
+  }
+ ]
+}

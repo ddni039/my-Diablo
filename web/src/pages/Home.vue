@@ -20,7 +20,7 @@ const timers = computed(() => {
 const databases = [
   { title: "暗金裝備", desc: "依職業、部位篩選，看完整特殊效果", to: "/uniques" },
   { title: "威能", desc: "傳奇威能效果與取得方式", to: "/legendaries" },
-  { title: "赫拉迪姆詞綴", desc: "S16 新增詞綴一覽" },
+  { title: "赫拉迪姆詞綴", desc: "依赫拉迪姆方塊分類、部位查詢裝備詞綴", to: "/affixes" },
   { title: "Boss 掉落", desc: "各 Boss 的專屬掉落物" }
 ];
 
