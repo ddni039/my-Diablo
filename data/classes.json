@@ -1,0 +1,262 @@
+{
+ "source": "DiabloTools/d4data（遊戲檔案解包，英文）；資源依技能說明統計",
+ "classes": {
+  "barbarian": {
+   "label": "野蠻人",
+   "en": "Barbarian",
+   "intro": "可同時裝備多把武器，施放技能時自動選用最合適的那一把；擊殺怪物會提升武器專精等級，解鎖更強的加成。",
+   "resource_zh": "怒氣",
+   "resource": "Fury",
+   "mechanics": [
+    {
+     "name": "Weapon Swapping",
+     "text": "You can equip multiple weapons at the same time, and skills will automatically select the most appropriate weapon to use."
+    },
+    {
+     "name": "Weapon Expertise",
+     "text": "Kill monsters to increase the rank of your weapons and to unlock better bonuses."
+    }
+   ],
+   "skill_categories": [
+    "Bludgeoning",
+    "Brawling",
+    "Dual Wield",
+    "Weapon Mastery"
+   ],
+   "uniques": 42
+  },
+  "druid": {
+   "label": "德魯伊",
+   "en": "Druid",
+   "intro": "向各個靈獸獻上供品來解鎖德魯伊恩賜；與靈獸締結羈絆後，可再啟用該靈獸的第二項恩賜。",
+   "resource_zh": "靈力",
+   "resource": "Spirit",
+   "mechanics": [
+    {
+     "name": "Spirits",
+     "text": "Talk to each spirit and give them offerings to unlock powerful druid boons."
+    },
+    {
+     "name": "Spirit Bonding",
+     "text": "Bonding with a spirit allows you to activate a second boon with that spirit."
+    }
+   ],
+   "skill_categories": [
+    "Companion",
+    "Earth",
+    "Human",
+    "Nature Magic",
+    "Shapeshifting",
+    "Storm",
+    "Versatile",
+    "Werebear",
+    "Werewolf",
+    "Wrath"
+   ],
+   "uniques": 59
+  },
+  "necromancer": {
+   "label": "死靈法師",
+   "en": "Necromancer",
+   "intro": "以召喚僕從作戰為特色，隨等級提升解鎖更多僕從種類與能力。",
+   "resource_zh": "精華",
+   "resource": "Essence",
+   "mechanics": [
+    {
+     "name": "Summoning",
+     "text": "Level up to unlock more minion types and abilities."
+    }
+   ],
+   "skill_categories": [
+    "Blood",
+    "Bone",
+    "Corpse",
+    "Curse",
+    "Darkness",
+    "Macabre",
+    "Minion"
+   ],
+   "uniques": 53
+  },
+  "rogue": {
+   "label": "盜賊",
+   "en": "Rogue",
+   "intro": "升級後可接職業主線任務，完成後解鎖專精：Inner Sight、Preparation 或 Combo Points。",
+   "resource_zh": "能量",
+   "resource": "Energy",
+   "mechanics": [
+    {
+     "name": "Rogue Specialization",
+     "text": "Level up to access class priority quests. Completing them will unlock powerful specializations.",
+     "options": [
+      {
+       "name": "Inner Sight",
+       "text": "Attack enemies to fill your Inner Sight gauge. Marked enemies fill it faster. When full, restore # Energy, and gain # Energy Cost Reduction, # Critical Strike Chance, and # Critical Strike Damage for # seconds."
+      },
+      {
+       "name": "Preparation",
+       "text": "Spend # Energy to reduce your Ultimate Skill's Cooldown by # seconds. Ultimate Skills grant # Damage Reduction for # seconds."
+      },
+      {
+       "name": "Combo Points",
+       "text": "Your Basic Skills now generate Combo Points. Core Skills Consume Combo Points for additional effects."
+      }
+     ]
+    }
+   ],
+   "skill_categories": [
+    "Agility",
+    "Cutthroat",
+    "Grenade",
+    "Imbuements",
+    "Marksman",
+    "Subterfuge",
+    "Trap"
+   ],
+   "uniques": 40
+  },
+  "sorcerer": {
+   "label": "魔法師",
+   "en": "Sorcerer",
+   "intro": "可把技能放進附魔欄位，獲得該技能的被動版本效果。",
+   "resource_zh": "法力",
+   "resource": "Mana",
+   "mechanics": [
+    {
+     "name": "Enchantments",
+     "text": "Assign skills to Enchantment Slots to gain passive versions of the skills."
+    }
+   ],
+   "skill_categories": [
+    "Conjuration",
+    "Frost",
+    "Mastery",
+    "Pyromancy",
+    "Shock"
+   ],
+   "uniques": 53
+  },
+  "spiritborn": {
+   "label": "靈巫",
+   "en": "Spiritborn",
+   "intro": "在 Spirit Hall 選擇靈獸守護者作為被動：15 級選主要、30 級選次要，可以同一位或不同守護者。",
+   "resource_zh": "活力",
+   "resource": "Vigor",
+   "mechanics": [
+    {
+     "name": "Spirit Hall",
+     "text": "You can choose a primary Spirit Hall selection at Level 15 and a secondary selection at Level 30. They can both be from the same Spirit Guardian or different Spirit Guardians.",
+     "options": [
+      {
+       "name": "Jaguar"
+      },
+      {
+       "name": "Eagle"
+      },
+      {
+       "name": "Gorilla"
+      },
+      {
+       "name": "Centipede"
+      }
+     ]
+    }
+   ],
+   "skill_categories": [
+    "Centipede",
+    "Eagle",
+    "Focus",
+    "Gorilla",
+    "Jaguar",
+    "Potency"
+   ],
+   "uniques": 29
+  },
+  "paladin": {
+   "label": "聖騎士",
+   "en": "Paladin",
+   "intro": "選擇一項誓約（Oath），強化對應類型技能的打法。",
+   "resource_zh": "信仰",
+   "resource": "Faith",
+   "mechanics": [
+    {
+     "name": "Oaths",
+     "options": [
+      {
+       "name": "Zealot",
+       "flavor": "Let No One Doubt",
+       "text": "Attacking with your Devotion Core and Ultimate skills grants Zealot stacks that make those skills hit an additional time per stack. Basic skills refresh these stacks."
+      },
+      {
+       "name": "Juggernaut",
+       "flavor": "I Will Never Bend",
+       "text": "Casting a Juggernaut Skill consumes a stack of Resolve to deal 20% more damage. Gain a Resolve stack every 3 seconds."
+      },
+      {
+       "name": "Judicator",
+       "flavor": "May Justice Fall Upon All",
+       "text": "Your Judgement marks now also explode for additional damage around the judged character and can be set off early with your Divine Core skills. Your Divine Basic skills now apply Judgement."
+      },
+      {
+       "name": "Disciple",
+       "flavor": "I Will Balance the Scales",
+       "text": "Casting an Angelic skill will grant Arbiter for 6 seconds."
+      }
+     ]
+    }
+   ],
+   "skill_categories": [
+    "Aura",
+    "Disciple",
+    "Judicator",
+    "Juggernaut",
+    "Justice",
+    "Valor",
+    "Zealot"
+   ],
+   "uniques": 34
+  },
+  "warlock": {
+   "label": "術士",
+   "en": "Warlock",
+   "intro": "選擇靈魂碎片作為被動：15 級選主要、30 級選次要，每種碎片都會給予一個召喚惡魔的技能，可隨時更換。",
+   "resource_zh": "憤怒",
+   "resource": "Wrath",
+   "mechanics": [
+    {
+     "name": "Soul Shards",
+     "text": "You can choose a primary Soul Shards selection at Level 15 and a secondary selection at Level 30. The Soul Fragment chosen must belong to its Soul Shard. You can change your Soul Shard and Fragment selection at any time.",
+     "options": [
+      {
+       "name": "Legion Shard",
+       "text": "Casting a Greater Demon Skill increases Lesser Demon Skill Cast Speed by # and Cooldown Rate by # for # seconds. When # of your Lesser Demons die, your next Greater Demon Skill Cast has no Dominance Cost.",
+       "summon": "Grants the Summon Ae'grom skill."
+      },
+      {
+       "name": "Vanguard Shard",
+       "text": "While in Demonform, Casting Archfiend Skills additionally Summons the Archfiend Demon: Rampage summons a brute for # seconds that follows you and swipes at enemies, dealing damage. Infernal Breath summons a demonic head that orbits you and spews flames, dealing damage per hit. Tyrant's Grasp summons # additional demon hands that each deal damage. Profane Sentinel summons an additional eye for # seconds that follows you and blasts enemies, dealing damage.",
+       "summon": "Grants the Summon Abodian skill."
+      },
+      {
+       "name": "Ritualist Shard",
+       "text": "Occult Skills deal # increased damage per # stack of Overpower and gain # increased Size per # stacks of Overpower. With at least # stacks of Overpower, Occult Abyss Skills apply # additional Hex to enemies on hit, and Occult Hellfire Skills have a # chance to grant Volatility for # seconds when Cast.",
+       "summon": "Grants the Summon Valloch skill."
+      },
+      {
+       "name": "Mastermind Shard",
+       "text": "Recast Skills no longer break Shadowform Stealth. While you have Shadowform, Abyss Skills deal # increased damage, and you gain # increased Movement Speed per stack.",
+       "summon": "Grants the Summon Laalish skill."
+      }
+     ]
+    }
+   ],
+   "skill_categories": [
+    "Abyss",
+    "Demonology",
+    "Hellfire",
+    "Occult"
+   ],
+   "uniques": 51
+  }
+ }
+}

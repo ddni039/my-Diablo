@@ -1,4 +1,5 @@
 <script setup>
+import classData from "../../../data/classes.json";
 import { ref, computed, onMounted, onUnmounted } from "vue";
 import { nextWorldBoss, nextLegion, helltide, formatCountdown } from "../timers.js";
 
@@ -17,17 +18,8 @@ const timers = computed(() => {
   ];
 });
 
-// 職業卡：點擊進暗金裝備頁並預選該職業；徽記為原創線條圖示（public/img/classes.svg）
-const classes = [
-  { id: "barbarian", label: "野蠻人", en: "Barbarian" },
-  { id: "druid", label: "德魯伊", en: "Druid" },
-  { id: "necromancer", label: "死靈法師", en: "Necromancer" },
-  { id: "rogue", label: "盜賊", en: "Rogue" },
-  { id: "sorcerer", label: "魔法師", en: "Sorcerer" },
-  { id: "spiritborn", label: "靈巫", en: "Spiritborn" },
-  { id: "paladin", label: "聖騎士", en: "Paladin" },
-  { id: "warlock", label: "術士", en: "Warlock" }
-];
+// 職業卡：點擊進職業介紹頁；徽記為原創線條圖示（public/img/classes.svg）
+const classes = Object.entries(classData.classes).map(([id, c]) => ({ id, label: c.label, en: c.en }));
 
 const databases = [
   { title: "暗金裝備", desc: "依職業、部位篩選，看完整特殊效果", to: "/uniques" },
@@ -79,7 +71,7 @@ onUnmounted(() => clearInterval(timer));
     <section id="classes" class="section">
       <h2>職業</h2>
       <div class="grid classes">
-        <RouterLink v-for="c in classes" :key="c.id" :to="{ path: '/uniques', query: { cls: c.id } }" class="card class-card">
+        <RouterLink v-for="c in classes" :key="c.id" :to="`/classes/${c.id}`" class="card class-card">
           <svg class="emblem" aria-hidden="true"><use :href="`/img/classes.svg#${c.id}`" /></svg>
           <h3>{{ c.label }}</h3>
           <p class="en">{{ c.en }}</p>

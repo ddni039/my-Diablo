@@ -8,6 +8,7 @@ const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: "/", component: Home, meta: { title: "My-Diablo｜庇護之地資料站" } },
+    { path: "/classes/:id", component: () => import("./pages/Class.vue"), meta: { title: "職業介紹｜My-Diablo" } },
     { path: "/uniques", component: () => import("./pages/Uniques.vue"), meta: { title: "暗金裝備｜My-Diablo" } },
     { path: "/legendaries", component: () => import("./pages/Legendaries.vue"), meta: { title: "傳奇威能｜My-Diablo" } },
     { path: "/affixes", component: () => import("./pages/Affixes.vue"), meta: { title: "赫拉迪姆詞綴｜My-Diablo" } },
