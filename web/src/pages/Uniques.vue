@@ -1,5 +1,6 @@
 <script setup>
 import { ref, computed } from "vue";
+import { norm, matches } from "../search.js";
 import data from "../../../data/uniques.json";
 
 const classes = [
@@ -46,12 +47,12 @@ const matchClass = it => !cls.value || (cls.value === "generic" ? !it.classes.le
 
 // 關鍵字同時比對中英文名稱與效果，不分大小寫
 const results = computed(() => {
-  const k = q.value.trim().toLowerCase();
+  const k = norm(q.value);
   return data.items.filter(it =>
     matchClass(it) &&
     (!rarity.value || it.rarity === rarity.value) &&
     (!slot.value || it.slot === slot.value) &&
-    (!k || [it.name, it.name_en, it.description].some(s => s?.toLowerCase().includes(k)))
+    matches(k, it.name, it.name_en, it.description)
   );
 });
 </script>
