@@ -7,7 +7,7 @@
     "dev:api": "wrangler dev --port 8787",
     "build": "vite build",
     "preview": "vite build && wrangler dev --port 8788",
-    "test": "node test/timers.test.mjs"
+    "test": "node test/timers.test.mjs && node test/bosses.test.mjs && node test/search.test.mjs"
   },
   "dependencies": {
     "vue": "^3.5.47",

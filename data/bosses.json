@@ -1,0 +1,543 @@
+{
+ "season": "S16",
+ "updated": "2026-12-10",
+ "source": "掉落與地點：op.gg、bubaigei、timesaver.gg、d4guides.gg（2026-12 查詢）；鑰匙名稱：遊戲檔案（d4data 3.3.0.74415）；Duriel、Andariel、Lord Zir、Bartuc、Harbinger、Butcher、Urivar、Beast in the Ice、Grigoire、Varshan 已由使用者以 infinitybuilds 頁面人工核對（2026-12-10）",
+ "shared": {
+  "mythic": [
+   "Doombringer",
+   "El'Druin, Sword of Justice",
+   "Shattered Vow",
+   "Ahavarion, Spear of Lycander",
+   "The Grandfather",
+   "Nesekem, the Herald",
+   "Shroud of False Death",
+   "Tyrael's Might",
+   "Andariel's Visage",
+   "Harlequin Crest",
+   "Heir of Perdition",
+   "Melted Heart of Selig",
+   "Ring of Starless Skies"
+  ],
+  "unique": [
+   "The Butcher's Cleaver",
+   "Thousand-Eye Reaver",
+   "Rustbitten Dirk",
+   "Azurewrath",
+   "Shard of Verathiel",
+   "Penitent Greaves",
+   "Flickerstep",
+   "Yen's Blessing",
+   "Razorplate",
+   "Soulbrand",
+   "Fists of Fate",
+   "Frostburn",
+   "Paingorger's Gauntlets",
+   "Wyrdskin",
+   "Godslayer Crown",
+   "Temerity",
+   "Tassets of the Dawning Sky",
+   "Tibault's Will",
+   "Rakanoth's Wake",
+   "Endurant Faith",
+   "Crown of Lucion",
+   "Banished Lord's Talisman",
+   "Blood-Mad Idol",
+   "Mother's Embrace",
+   "X'Fal's Corroded Signet",
+   "Wendigo Brand",
+   "Thundergod's Blessing",
+   "Signet of Pelghain",
+   "Locran's Talisman"
+  ],
+  "sources": [
+   "https://op.gg/diablo4/boss-loot-tables",
+   "https://d4guides.gg/en/guides/endgame/reaper-bosses-in-season-16-how-to-unlock-fight-and-farm-them"
+  ]
+ },
+ "bosses": [
+  {
+   "id": "lord-zir",
+   "name": "Lord Zir",
+   "tier": "initiate",
+   "locations": [
+    "The Darkened Way・Fractured Peaks"
+   ],
+   "key": "Lair Key ×1",
+   "drops": [
+    "X'Fal's Corroded Signet",
+    "Fields of Crimson",
+    "Twin Strikes",
+    "Waxing Gibbous",
+    "Unsung Ascetic's Wraps",
+    "Gathlen's Birthright",
+    "Sanguivor, Blade of Zir",
+    "Cruor's Embrace",
+    "Judgment of Auriel",
+    "Judicant's Glaivehelm",
+    "Skyhunter",
+    "Shroud of Khanduras",
+    "The Umbracrux",
+    "Fang of the Vipermagi",
+    "Staff of Lam Esen",
+    "Rimeblood",
+    "Ring of Writhing Moon",
+    "Ring of the Midday Hunt",
+    "Elegy",
+    "Dirge of Odium",
+    "Fleshwrit Carapace"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "beast-in-the-ice",
+   "name": "The Beast in the Ice",
+   "tier": "initiate",
+   "locations": [
+    "Glacial Fissure・Fractured Peaks"
+   ],
+   "key": "Lair Key ×1",
+   "drops": [
+    "Signet of Pelghain",
+    "The Relentless Heart",
+    "Ring of the Ravenous",
+    "Malefic Crescent",
+    "Accord of the Wilds",
+    "Airidah's Inexorable Will",
+    "Howl from Below",
+    "Deathless Visage",
+    "Light's Rebuke",
+    "Sanctis of Kethamar",
+    "Orphan Maker",
+    "Saboteur's Signet",
+    "Gift of Frost",
+    "Starfall Coronet",
+    "Vox Omnium",
+    "Scorn of the Earth",
+    "Protection of the Prime",
+    "Hellhound's Sabatons",
+    "Kabraxis' Will",
+    "The Eightfold Idol"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "grigoire",
+   "name": "Grigoire, the Galvanic Saint",
+   "tier": "initiate",
+   "locations": [
+    "Hall of the Penitent・Dry Steppes"
+   ],
+   "key": "Lair Key ×1",
+   "drops": [
+    "Paingorger's Gauntlets",
+    "Gohr's Devastating Grips",
+    "Might of Qual-Kehk",
+    "Will of Stone",
+    "Hunter's Zenith",
+    "The Basilisk",
+    "Deathgrip",
+    "The Mortacrux",
+    "Sunbrand",
+    "Bastion of Sir Matthias",
+    "The Maestro",
+    "Desperate March",
+    "Strike of Stormhorn",
+    "The Oculus",
+    "Vision of the Firestorm",
+    "Sunstained War-Crozier",
+    "Peacemonger's Signet",
+    "Seed of Horazon",
+    "Hands of the Worldbreaker",
+    "Cage of Madness",
+    "Sire of Sin"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "varshan",
+   "name": "Echo of Varshan",
+   "tier": "initiate",
+   "locations": [
+    "Malignant Burrow・Tree of Whispers, Hawezar"
+   ],
+   "key": "Lair Key ×1",
+   "drops": [
+    "Shard of Verathiel",
+    "Overkill",
+    "100,000 Steps",
+    "Greatstaff of the Crone",
+    "Autumnal Crown",
+    "Stone of Vehemen",
+    "The Hand of Naz",
+    "Hangman's Hand",
+    "Seal of the Second Trumpet",
+    "Wreath of Auric Laurel",
+    "Eaglehorn",
+    "Death's Pavane",
+    "Pitfighter's Gull",
+    "Onyx Soul",
+    "Raiment of the Sea",
+    "Levin Grasp",
+    "Balazan's Maxtlatl",
+    "Wound Drinker",
+    "Ae'grom's Schism",
+    "Thrice-Woven Nightmare",
+    "Seal of the Ophanim"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "urivar",
+   "name": "Urivar",
+   "tier": "initiate",
+   "locations": [
+    "Urivar's Sanctum・Nahantu（bubaigei）",
+    "Fields of Judgement・Nahantu（op.gg）"
+   ],
+   "key": "Lair Key ×1",
+   "drops": [
+    "Yen's Blessing",
+    "Unbroken Chain",
+    "Mantle of Mountain's Fury",
+    "Dolmen Stone",
+    "Dark Howl",
+    "Kilt of Blackwing",
+    "Gospel of the Devotee",
+    "Will of Rathma",
+    "Herald's Morningstar",
+    "Cathedral's Song",
+    "Cassia's Grace",
+    "Windforce",
+    "Writhing Band of Trickery",
+    "Flamescar",
+    "Iceheart Brais",
+    "Molten Band",
+    "Sunbird's Gorget",
+    "Band of First Breath",
+    "Infernal Homunculus",
+    "The Blade of Sight Aflame",
+    "Cowl of Malefic Torment"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/urivar/",
+    "https://timesaver.gg/blog/diablo-4-uber-boss-loot-table",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ],
+   "note": "infinitybuilds 標示入口在 Kichuk 傳送點附近（Nahantu）；地城名稱兩來源不一致，待遊戲內確認。"
+  },
+  {
+   "id": "duriel",
+   "name": "Echo of Duriel",
+   "tier": "greater",
+   "locations": [
+    "Gaping Crevasse・Kehjistan"
+   ],
+   "key": "Greater Lair Key ×1",
+   "drops": [
+    "Razorplate",
+    "Sabre of Tsasgal",
+    "Dark Stalker's Medallion",
+    "Rage of Harrogath",
+    "Greenwalker's Oath",
+    "Fractured Runestone",
+    "Mark of the Old Wolf",
+    "Path of Trag'Oul",
+    "Mutilator Plate",
+    "The Undercrown",
+    "Ward of the White Dove",
+    "Supplication",
+    "Condemnation",
+    "Sea Lord's Fine Gloves",
+    "Bands of Ichorous Rose",
+    "Staff of Endless Rage",
+    "Blue Rose",
+    "Galvanic Azurite",
+    "Widow's Web",
+    "Wushe Nak Pa",
+    "Scourge of Duriel",
+    "Gauntlets of Sheol",
+    "Rictus of Terror",
+    "Morlu Fleshward"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "andariel",
+   "name": "Echo of Andariel",
+   "tier": "greater",
+   "locations": [
+    "Hanged Man's Hall・Kehjistan"
+   ],
+   "key": "Greater Lair Key ×1",
+   "drops": [
+    "Godslayer Crown",
+    "Ancients' Oath",
+    "Hellhammer",
+    "Emblem of Staalbreak",
+    "Insatiable Fury",
+    "Storm's Companion",
+    "Greenwalker's Signet",
+    "Lidless Wall",
+    "Ebonpiercer",
+    "Kessime's Legacy",
+    "Dawnfire",
+    "Argent Veil",
+    "Beastfall Boots",
+    "Assassin's Stride",
+    "Deathmask of Nirmitruq",
+    "Orsivane",
+    "Esadora's Overflowing Cameo",
+    "Drognan's Anguish",
+    "Jacinth Shell",
+    "Craze of the Dead God",
+    "Scepter of the Three",
+    "Anathema of the Primes",
+    "Night Terror"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ],
+   "note": "infinitybuilds 另列 Dirge of Odium（術士）為 Andariel 掉落，op.gg 只列在 Lord Zir；未確認，暫不列入。"
+  },
+  {
+   "id": "harbinger",
+   "name": "Harbinger of Hatred",
+   "tier": "greater",
+   "locations": [
+    "Harbinger's Den・Nahantu"
+   ],
+   "key": "Greater Lair Key ×1",
+   "drops": [
+    "Temerity",
+    "Nomad's Longing Heart",
+    "Bane of Ahjad-Den",
+    "Ugly Bastard Helm",
+    "Fleshrender",
+    "Ifeh's Dire Totem",
+    "Might of the Ursine",
+    "The Gloom Ward",
+    "Blood Wake",
+    "Pact of Bone",
+    "Gate of the Red Dawn",
+    "Mantle of the Grey",
+    "Etna's Lost Dagger",
+    "Scoundrel's Leathers",
+    "Shrouded Gift",
+    "Flameweaver",
+    "Sidhe Bindings",
+    "Tal Rasha's Iridescent Loop",
+    "Protean Heart",
+    "Sepazontec",
+    "Spine of Tathamet",
+    "Bridle of Tor'Baalos",
+    "The Fecund Seal"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "butcher",
+   "name": "The Butcher",
+   "tier": "greater",
+   "locations": [
+    "The Broiler・Gea Kul, Kehjistan"
+   ],
+   "key": "Greater Lair Key ×1",
+   "drops": [
+    "The Butcher's Cleaver",
+    "Ramaladni's Magnum Opus",
+    "Chainscourged Mail",
+    "Ring of Red Furor",
+    "Purified Lightbringer",
+    "Heart of Azgar",
+    "Fury of the Wilds",
+    "Mace of King Leoric",
+    "Red Blessing",
+    "Vengeful Sinew",
+    "Red Sermon",
+    "March of the Stalwart Soul",
+    "Fist of the Iron Rose",
+    "Cowl of the Nameless",
+    "Scoundrel's Kiss",
+    "Shanar's Resonance",
+    "Staff of Zerae",
+    "Emberfury",
+    "Path of the Emissary",
+    "Hesha e Kesungi",
+    "Moloch's Beating Flame",
+    "Nails of the Gore-Crowned",
+    "Lurid Pact",
+    "Hellbrand Signet"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "belial",
+   "name": "Belial, Lord of Lies",
+   "tier": "superior",
+   "locations": [
+    "Belial's Ambush・Kehjistan（bubaigei）",
+    "Palace of the Deceiver・Kehjistan（op.gg）"
+   ],
+   "key": "Superior Lair Key ×1（開寶箱）",
+   "drops": [],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/belial/",
+    "https://timesaver.gg/blog/diablo-4-uber-boss-loot-table"
+   ],
+   "note": "擊敗後可選擇套用任一 Boss 的掉落表。"
+  },
+  {
+   "id": "reapers",
+   "name": "Corrupted Reaper・Fractured Reaper",
+   "tier": "superior",
+   "locations": [
+    "Pandemonium Threshold・Zarbinzet, Hawezar（op.gg、bubaigei、timesaver）",
+    "入口在 Cerrigar 附近（Scosglen）與 Serac Rapture（Fractured Peaks）（d4guides：上線後實際位置）"
+   ],
+   "key": "Superior Lair Key ×1（挑戰免費，開寶箱才需要）",
+   "drops": [],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/corrupted-reaper/",
+    "https://timesaver.gg/blog/diablo-4-uber-boss-loot-table",
+    "https://d4guides.gg/en/guides/endgame/reaper-bosses-in-season-16-how-to-unlock-fight-and-farm-them"
+   ],
+   "note": "專屬掉落尚未確認：各來源說法不一。"
+  },
+  {
+   "id": "astaroth",
+   "name": "Astaroth",
+   "tier": "event",
+   "locations": [
+    "Escalating Nightmare Dungeon"
+   ],
+   "key": "Escalation Sigil ×1",
+   "drops": [
+    "Crown of Lucion",
+    "Battle Trance",
+    "Hooves of the Mountain God",
+    "The Third Blade",
+    "Wildheart Hunger",
+    "Mad Wolf's Glee",
+    "Dirge of Airidah",
+    "Bloodless Scream",
+    "Blood Moon Breeches",
+    "Ring of the Sacrilegious Soul",
+    "Herald of Zakarum",
+    "Griswold's Opus",
+    "Asheara's Khanjar",
+    "Gladiator's Triumph",
+    "Eyes in the Dark",
+    "Fractured Winterglass",
+    "Esu's Heirloom",
+    "Hail of Verglas",
+    "Echo of Kwatli",
+    "Rod of Kepeleke",
+    "Ring of the Midnight Sun",
+    "Litany of Sable",
+    "Footfalls of the Waning World",
+    "Bindings of Attrition",
+    "Hecaton Chasm"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/"
+   ]
+  },
+  {
+   "id": "bartuc",
+   "name": "Bartuc",
+   "tier": "event",
+   "locations": [
+    "Infernal Hordes"
+   ],
+   "key": "Infernal Hordes Compass ×1（煉獄大軍收集 666 Burning Aether）",
+   "drops": [
+    "Azurewrath",
+    "The Open Eye of Gorgorra",
+    "Tuskhelm of Joritz the Mighty",
+    "Arreat's Bearing",
+    "Khamsin Steppewalkers",
+    "Earthbreaker",
+    "Mjölnic Ryng",
+    "Gravewalker's Hand",
+    "The Unmaker",
+    "Omen of Pain",
+    "Sundered Night",
+    "Arcadia",
+    "Misericorde",
+    "Word of Hakan",
+    "Grasp of Shadow",
+    "Ophidian Iris",
+    "Raiment of the Infinite",
+    "Axial Conduit",
+    "Harmony of Ebewaka",
+    "Loyalty's Mantle",
+    "Eye of Baal",
+    "The Hemat Stone",
+    "Hand of Apotheosis",
+    "Sashes of the Wretched"
+   ],
+   "sources": [
+    "https://op.gg/diablo4/boss-loot-tables",
+    "https://bubaigei.com/d4/en/boss-loot/",
+    "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
+   ]
+  },
+  {
+   "id": "council",
+   "name": "Prime Evil Council（Diablo・Mephisto・Baal）",
+   "tier": "council",
+   "locations": [
+    "Uber Tristram・Tristram Cathedral Depths"
+   ],
+   "key": "挑戰免費；開寶箱需 Wirt's Lucky Coin ×1（三種碎片於赫拉迪姆方塊合成）",
+   "drops": [
+    "The Furnace",
+    "Stone of Jordan",
+    "Leoric's Crown",
+    "Squirt's Blouse",
+    "In-Geom",
+    "Arioc's Needle",
+    "Nemesis Bracers",
+    "Henri's Perquisition",
+    "Messerschmidt's Reaver"
+   ],
+   "sources": [
+    "https://bubaigei.com/d4/en/boss-loot/"
+   ]
+  }
+ ]
+}

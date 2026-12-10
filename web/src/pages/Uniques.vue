@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from "vue";
 import { norm, matches } from "../search.js";
+import { useRoute } from "vue-router";
 import data from "../../../data/uniques.json";
 
 const classes = [
@@ -39,7 +40,7 @@ const rarities = [
 const rarity = ref("");
 const cls = ref("");
 const slot = ref("");
-const q = ref("");
+const q = ref(useRoute().query.q ?? "");  // Boss 掉落頁連過來：/uniques?q=裝備名
 
 // classes 空陣列 = 全職業通用
 const tag = it => (it.rarity === "mythic" ? "神話・" : "") + (it.classes.length ? it.classes.map(c => classLabel[c]).join("、") : "通用");
