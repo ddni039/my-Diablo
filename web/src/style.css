@@ -60,8 +60,12 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .card { position: relative; display: block; padding: 20px; color: var(--fg); text-decoration: none; background: linear-gradient(180deg, var(--card-hi), var(--card)); border: 1px solid var(--border); transition: border-color .2s, box-shadow .2s; }
 .card::before { content: ""; position: absolute; inset: 4px; border: 1px solid var(--border-gold); pointer-events: none; }
 a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / .18); color: var(--fg); }
-.card p { margin: 0; color: var(--muted); font-size: 15px; }
-.card .tag { position: absolute; top: 12px; right: 12px; font-size: 13px; color: var(--muted); }
+/* 卡片文字層級：標題（依稀有度上色）> 說明 fg > 標籤、英文名、部位 muted */
+.card p { margin: 0; color: var(--fg); font-size: 15px; }
+.card.r-unique h3 { color: var(--rare-unique); }
+.card.r-legendary h3 { color: var(--rare-legendary); }
+.card.r-mythic h3 { color: var(--rare-mythic); }
+.card .tag { display: block; margin-bottom: 6px; font-size: 13px; color: var(--muted); }
 
 /* 倒數卡 */
 .timer .label { font-family: var(--font-title); color: var(--gold); }
@@ -94,12 +98,12 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .chip:hover { color: var(--fg); background: var(--card-hi); box-shadow: none; }
 .chip[aria-pressed="true"] { color: var(--fg); background: rgb(179 38 30 / .35); border-color: var(--gold); }
 .count { font-size: 14px; margin-bottom: 12px; }
-.card h3 { padding-right: 64px; overflow-wrap: anywhere; }
-.card .en { font-size: 13px; margin-bottom: 6px; }
+.card h3 { overflow-wrap: anywhere; }
+.card .en { font-size: 13px; margin-bottom: 6px; color: var(--muted); }
 .source { font-size: 13px; margin-top: 24px; }
 .filter-label { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--gold); }
 .filter-label + .chips { margin-top: 8px; }
 .card p.desc { white-space: pre-line; }
-.card p.slots { margin-top: 10px; font-size: 13px; color: var(--gold); opacity: .8; }
+.card p.slots { margin-top: 10px; font-size: 13px; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

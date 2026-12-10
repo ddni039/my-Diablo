@@ -68,7 +68,7 @@ const results = computed(() => {
 
     <p class="muted count" aria-live="polite">共 {{ results.length }} 筆</p>
     <div class="grid">
-      <article v-for="it in results" :key="it.id" class="card">
+      <article v-for="it in results" :key="it.id" class="card r-legendary">
         <span class="tag">{{ tag(it) }}</span>
         <h3>{{ it.name }}</h3>
         <p v-if="it.name_en && it.name_en !== it.name" class="en">{{ it.name_en }}</p>
