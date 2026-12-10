@@ -49,7 +49,10 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .ornament::after { transform: scaleX(-1); }
 
 /* 首頁主視覺 */
-.hero { text-align: center; padding: 48px 0 40px; }
+.hero { text-align: center; padding: 48px 0 40px; position: relative; isolation: isolate; }
+/* 原創法陣背景，四邊淡出融入頁面底色 */
+.hero::before { content: ""; position: absolute; inset: -32px 0 0; z-index: -1; background: url(/img/hero-bg.svg) center 75% / cover no-repeat;
+  mask-image: radial-gradient(ellipse at center, #000 45%, transparent 75%); }
 .hero h1 { margin-bottom: 8px; }
 .season { display: inline-block; padding: 4px 16px; color: var(--fg); border: 1px solid var(--border-gold); background: rgb(179 38 30 / .25); font-family: var(--font-title); letter-spacing: .08em; }
 
@@ -72,7 +75,10 @@ a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / 
 .timer .count { font-size: 36px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .04em; margin: 4px 0; }
 .timer .when { font-size: 14px; }
 
-.site-footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; }
+.site-footer { margin-top: 64px; padding: 24px 0 200px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; position: relative; isolation: isolate; }
+/* 原創廢墟剪影，貼齊頁面底部、往上淡出 */
+.site-footer::before { content: ""; position: absolute; inset: auto 0 -64px; height: 300px; z-index: -1; background: url(/img/footer-bg.svg) center bottom / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 45%, #000 80%, transparent), linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); mask-composite: intersect; }
 .visitors strong { color: var(--gold); font-variant-numeric: tabular-nums; }
 
 /* 留言板表單 */

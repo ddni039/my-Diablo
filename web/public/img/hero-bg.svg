@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
+  <!-- 首頁 hero 背景（原創）：三角法陣＋三個符文暗示三大魔王、底部地獄裂縫、飄升火星 -->
+  <defs>
+    <radialGradient id="pit" cx="50%" cy="100%" r="60%">
+      <stop offset="0" stop-color="#d0352b" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#7a1610" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#0d0b0a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rune" r="50%">
+      <stop offset="0" stop-color="#ffb35c"/>
+      <stop offset=".4" stop-color="#d0352b" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#d0352b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <style>
+      .ring { fill: none; stroke: #c9a25a; }
+      .ember { fill: #ff9a4a; animation: rise 9s linear infinite; }
+      @keyframes rise { from { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } to { transform: translateY(-420px); opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .ember { animation: none; opacity: .5 } }
+    </style>
+  </defs>
+
+  <rect width="1600" height="600" fill="url(#pit)"/>
+
+  <!-- 法陣：雙圓、正三角與倒三角 -->
+  <g transform="translate(800 300)" opacity=".22">
+    <circle class="ring" r="250" stroke-width="2"/>
+    <circle class="ring" r="232" stroke-width="1" stroke-dasharray="2 10"/>
+    <circle class="ring" r="120" stroke-width="1"/>
+    <polygon class="ring" points="0,-232 201,116 -201,116" stroke-width="2"/>
+    <polygon class="ring" points="0,116 -100,-58 100,-58" stroke-width="1"/>
+  </g>
+
+  <!-- 三個頂點的符文光點 -->
+  <g filter="url(#blur)" opacity=".55">
+    <circle cx="800" cy="68" r="34" fill="url(#rune)"/>
+    <circle cx="1001" cy="416" r="34" fill="url(#rune)"/>
+    <circle cx="599" cy="416" r="34" fill="url(#rune)"/>
+  </g>
+
+  <!-- 地獄裂縫 -->
+  <polyline points="560,600 640,560 700,575 760,530 800,548 850,515 900,545 960,522 1040,600" fill="none" stroke="#d0352b" stroke-width="10" opacity=".5" filter="url(#blur)"/>
+  <polyline points="560,600 640,560 700,575 760,530 800,548 850,515 900,545 960,522 1040,600" fill="none" stroke="#ffb35c" stroke-width="1.5" opacity=".7"/>
+
+  <!-- 火星 -->
+  <g>
+    <circle class="ember" cx="640" cy="590" r="2" style="animation-delay:0s"/>
+    <circle class="ember" cx="720" cy="580" r="1.5" style="animation-delay:-2s"/>
+    <circle class="ember" cx="790" cy="560" r="2.5" style="animation-delay:-4.5s"/>
+    <circle class="ember" cx="860" cy="575" r="1.5" style="animation-delay:-1s"/>
+    <circle class="ember" cx="930" cy="590" r="2" style="animation-delay:-6s"/>
+    <circle class="ember" cx="1000" cy="595" r="1.5" style="animation-delay:-3.5s"/>
+    <circle class="ember" cx="560" cy="600" r="1.5" style="animation-delay:-7.5s"/>
+    <circle class="ember" cx="1080" cy="600" r="2" style="animation-delay:-5s"/>
+  </g>
+</svg>
