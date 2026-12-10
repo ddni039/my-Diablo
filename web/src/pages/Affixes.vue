@@ -52,7 +52,7 @@ const slotCount = computed(() => Object.fromEntries(slots.map(s => [s.id, s.id ?
   <main>
     <h1>赫拉迪姆詞綴</h1>
     <p class="muted">{{ data.season }} 遊戲檔案中帶有赫拉迪姆方塊分類的裝備詞綴，可依分類、裝備部位篩選或輸入關鍵字搜尋。</p>
-    <p class="notice">目前為英文原文，官方繁中譯名整理中。<strong>數值整理中，暫以 # 表示</strong>（實際數值隨裝備等級變化）。分類名稱依遊戲資料標籤翻譯；已排除未啟用的詞綴，這是依資料欄位推論。</p>
+    <p class="notice">目前為英文原文，官方繁中譯名整理中。<strong>數值以先祖裝備（物品強度 800）的一般詞綴計算</strong>，巨型詞綴與較低物品強度的數值不同；依角色屬性計算的數值仍以 # 表示。分類名稱依遊戲資料標籤翻譯；已排除未啟用的詞綴，這是依資料欄位推論。</p>
 
     <input v-model="q" type="search" placeholder="搜尋，例如：Teleport" aria-label="搜尋詞綴">
 

@@ -3,32 +3,8 @@
  "source": "DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）",
  "items": [
   {
-   "id": "x2_skillrankbonus_barb_special_ancients",
-   "name": "+# to Ancients Skills",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Ancients Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_basic_bash",
-   "name": "+# to Bash",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Bash"
-  },
-  {
    "id": "x2_skillrankbonus_barb_category_bludgeoning",
-   "name": "+# to Bludgeoning Skills",
+   "name": "+1–2 to Bludgeoning Skills",
    "category": "core",
    "classes": [
     "barbarian"
@@ -36,11 +12,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Bludgeoning Skills"
+   "description": "+1–2 to Bludgeoning Skills"
   },
   {
    "id": "s04_skillrankbonus_barb_category_brawling",
-   "name": "+# to Brawling Skills",
+   "name": "+1–2 to Brawling Skills",
    "category": "core",
    "classes": [
     "barbarian"
@@ -49,59 +25,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Brawling Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_challengingshout",
-   "name": "+# to Challenging Shout",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Challenging Shout"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_charge",
-   "name": "+# to Charge",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Charge"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_deathblow",
-   "name": "+# to Death Blow",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Death Blow"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_core_doubleswing",
-   "name": "+# to Double Swing",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Double Swing"
+   "description": "+1–2 to Brawling Skills"
   },
   {
    "id": "x2_skillrankbonus_barb_category_dualwield",
-   "name": "+# to Dual Wield Skills",
+   "name": "+1–2 to Dual Wield Skills",
    "category": "core",
    "classes": [
     "barbarian"
@@ -109,227 +37,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Dual Wield Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_barb_special_dustdevils",
-   "name": "+# to Dust Devils Skills",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Dust Devils Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_barb_special_earthquake",
-   "name": "+# to Earthquake Skills",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Earthquake Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_basic_flay",
-   "name": "+# to Flay",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Flay"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_basic_frenzy",
-   "name": "+# to Frenzy",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Frenzy"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_groundstomp",
-   "name": "+# to Ground Stomp",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Ground Stomp"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_core_hammeroftheancients",
-   "name": "+# to Hammer of the Ancients",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Hammer of the Ancients"
-  },
-  {
-   "id": "x2_skillrankbonus_barb_special_ironshrapnel",
-   "name": "+# to Iron Shrapnel Skills",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Iron Shrapnel Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_ironskin",
-   "name": "+# to Iron Skin",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Iron Skin"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_kick",
-   "name": "+# to Kick",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Kick"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_leap",
-   "name": "+# to Leap",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Leap"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_basic_lungingstrike",
-   "name": "+# to Lunging Strike",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Lunging Strike"
-  },
-  {
-   "id": "x1_skillrankbonus_barb_special_weaponthrow",
-   "name": "+# to Mighty Throw",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Mighty Throw"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_rallyingcry",
-   "name": "+# to Rallying Cry",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Rallying Cry"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_core_rend",
-   "name": "+# to Rend",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Rend"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_rupture",
-   "name": "+# to Rupture",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Rupture"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_steelgrasp",
-   "name": "+# to Steel Grasp",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Steel Grasp"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_core_upheaval",
-   "name": "+# to Upheaval",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Upheaval"
-  },
-  {
-   "id": "s04_skillrankbonus_barb_special_warcry",
-   "name": "+# to War Cry",
-   "category": "core",
-   "classes": [
-    "barbarian"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to War Cry"
+   "description": "+1–2 to Dual Wield Skills"
   },
   {
    "id": "s04_skillrankbonus_barb_category_weaponmastery",
-   "name": "+# to Weapon Mastery Skills",
+   "name": "+1–2 to Weapon Mastery Skills",
    "category": "core",
    "classes": [
     "barbarian"
@@ -338,11 +50,299 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Weapon Mastery Skills"
+   "description": "+1–2 to Weapon Mastery Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_ancients",
+   "name": "+2–3 to Ancients Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Ancients Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_bash",
+   "name": "+2–3 to Bash",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Bash"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_challengingshout",
+   "name": "+2–3 to Challenging Shout",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Challenging Shout"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_charge",
+   "name": "+2–3 to Charge",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Charge"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_deathblow",
+   "name": "+2–3 to Death Blow",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Death Blow"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_doubleswing",
+   "name": "+2–3 to Double Swing",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Double Swing"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_dustdevils",
+   "name": "+2–3 to Dust Devils Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Dust Devils Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_earthquake",
+   "name": "+2–3 to Earthquake Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Earthquake Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_flay",
+   "name": "+2–3 to Flay",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Flay"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_frenzy",
+   "name": "+2–3 to Frenzy",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Frenzy"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_groundstomp",
+   "name": "+2–3 to Ground Stomp",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Ground Stomp"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_hammeroftheancients",
+   "name": "+2–3 to Hammer of the Ancients",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Hammer of the Ancients"
+  },
+  {
+   "id": "x2_skillrankbonus_barb_special_ironshrapnel",
+   "name": "+2–3 to Iron Shrapnel Skills",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Iron Shrapnel Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_ironskin",
+   "name": "+2–3 to Iron Skin",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Iron Skin"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_kick",
+   "name": "+2–3 to Kick",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Kick"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_leap",
+   "name": "+2–3 to Leap",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Leap"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_basic_lungingstrike",
+   "name": "+2–3 to Lunging Strike",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Lunging Strike"
+  },
+  {
+   "id": "x1_skillrankbonus_barb_special_weaponthrow",
+   "name": "+2–3 to Mighty Throw",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Mighty Throw"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_rallyingcry",
+   "name": "+2–3 to Rallying Cry",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Rallying Cry"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_rend",
+   "name": "+2–3 to Rend",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Rend"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_rupture",
+   "name": "+2–3 to Rupture",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Rupture"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_steelgrasp",
+   "name": "+2–3 to Steel Grasp",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Steel Grasp"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_core_upheaval",
+   "name": "+2–3 to Upheaval",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Upheaval"
+  },
+  {
+   "id": "s04_skillrankbonus_barb_special_warcry",
+   "name": "+2–3 to War Cry",
+   "category": "core",
+   "classes": [
+    "barbarian"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to War Cry"
   },
   {
    "id": "s04_skillrankbonus_barb_core_whirlwind",
-   "name": "+# to Whirlwind",
+   "name": "+2–3 to Whirlwind",
    "category": "core",
    "classes": [
     "barbarian"
@@ -350,47 +350,11 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Whirlwind"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_bloodhowl",
-   "name": "+# to Blood Howl",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Blood Howl"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_boulder",
-   "name": "+# to Boulder",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Boulder"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_basic_claw",
-   "name": "+# to Claw",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Claw"
+   "description": "+2–3 to Whirlwind"
   },
   {
    "id": "s04_skillrankbonus_druid_category_companion",
-   "name": "+# to Companion Skills",
+   "name": "+1–2 to Companion Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -399,35 +363,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Companion Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_cyclonearmor",
-   "name": "+# to Cyclone Armor",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Cyclone Armor"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_debilitatingroar",
-   "name": "+# to Debilitating Roar",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Debilitating Roar"
+   "description": "+1–2 to Companion Skills"
   },
   {
    "id": "x2_skillrankbonus_druid_category_earth",
-   "name": "+# to Earth Skills",
+   "name": "+1–2 to Earth Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -435,35 +375,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Earth Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_basic_earthspike",
-   "name": "+# to Earth Spike",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Earth Spike"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_earthenbulwark",
-   "name": "+# to Earthen Bulwark",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Earthen Bulwark"
+   "description": "+1–2 to Earth Skills"
   },
   {
    "id": "x2_skillrankbonus_druid_special_human",
-   "name": "+# to Human Skills",
+   "name": "+1–2 to Human Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -471,59 +387,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Human Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_hurricane",
-   "name": "+# to Hurricane",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Hurricane"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_core_landslide",
-   "name": "+# to Landslide",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Landslide"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_core_lightningstorm",
-   "name": "+# to Lightning Storm",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Lightning Storm"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_basic_maul",
-   "name": "+# to Maul",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Maul"
+   "description": "+1–2 to Human Skills"
   },
   {
    "id": "x2_skillrankbonus_druid_category_naturemagic",
-   "name": "+# to Nature Magic Skills",
+   "name": "+1–2 to Nature Magic Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -531,59 +399,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Nature Magic Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_vinecreeper",
-   "name": "+# to Poison Creeper",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Poison Creeper"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_core_pulverize",
-   "name": "+# to Pulverize",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Pulverize"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_rabies",
-   "name": "+# to Rabies",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Rabies"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_special_ravens",
-   "name": "+# to Ravens",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Ravens"
+   "description": "+1–2 to Nature Magic Skills"
   },
   {
    "id": "x2_skillrankbonus_druid_category_shapeshifting",
-   "name": "+# to Shapeshifting Skills",
+   "name": "+1–2 to Shapeshifting Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -591,35 +411,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Shapeshifting Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_core_shred",
-   "name": "+# to Shred",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Shred"
-  },
-  {
-   "id": "x1_skillrankbonus_druid_core_stoneburst",
-   "name": "+# to Stone Burst",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Stone Burst"
+   "description": "+1–2 to Shapeshifting Skills"
   },
   {
    "id": "x2_skillrankbonus_druid_category_storm",
-   "name": "+# to Storm Skills",
+   "name": "+1–2 to Storm Skills",
    "category": "core",
    "classes": [
     "druid"
@@ -627,35 +423,72 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Storm Skills"
+   "description": "+1–2 to Storm Skills"
   },
   {
-   "id": "s04_skillrankbonus_druid_basic_stormstrike",
-   "name": "+# to Storm Strike",
+   "id": "x2_skillrankbonus_druid_special_versatile",
+   "name": "+1–2 to Versatile Skills",
    "category": "core",
    "classes": [
     "druid"
    ],
    "slots": [
-    "pants"
+    "amulet"
    ],
-   "description": "+# to Storm Strike"
+   "description": "+1–2 to Versatile Skills"
   },
   {
-   "id": "s04_skillrankbonus_druid_core_tornado",
-   "name": "+# to Tornado",
+   "id": "x2_skillrankbonus_druid_category_werebear",
+   "name": "+1–2 to Werebear Skills",
    "category": "core",
    "classes": [
     "druid"
    ],
    "slots": [
-    "gloves"
+    "amulet"
    ],
-   "description": "+# to Tornado"
+   "description": "+1–2 to Werebear Skills"
   },
   {
-   "id": "s04_skillrankbonus_druid_special_trample",
-   "name": "+# to Trample",
+   "id": "x2_skillrankbonus_druid_category_werewolf",
+   "name": "+1–2 to Werewolf Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+1–2 to Werewolf Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_category_wrath",
+   "name": "+1–2 to Wrath Skills",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+1–2 to Wrath Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_bloodhowl",
+   "name": "+2–3 to Blood Howl",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Blood Howl"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_boulder",
+   "name": "+2–3 to Boulder",
    "category": "core",
    "classes": [
     "druid"
@@ -663,47 +496,11 @@
    "slots": [
     "boots"
    ],
-   "description": "+# to Trample"
+   "description": "+2–3 to Boulder"
   },
   {
-   "id": "x2_skillrankbonus_druid_special_versatile",
-   "name": "+# to Versatile Skills",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Versatile Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_druid_category_werebear",
-   "name": "+# to Werebear Skills",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Werebear Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_druid_category_werewolf",
-   "name": "+# to Werewolf Skills",
-   "category": "core",
-   "classes": [
-    "druid"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Werewolf Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_druid_basic_windshear",
-   "name": "+# to Wind Shear",
+   "id": "s04_skillrankbonus_druid_basic_claw",
+   "name": "+2–3 to Claw",
    "category": "core",
    "classes": [
     "druid"
@@ -711,11 +508,107 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Wind Shear"
+   "description": "+2–3 to Claw"
   },
   {
-   "id": "s04_skillrankbonus_druid_special_wolves",
-   "name": "+# to Wolves",
+   "id": "s04_skillrankbonus_druid_special_cyclonearmor",
+   "name": "+2–3 to Cyclone Armor",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Cyclone Armor"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_debilitatingroar",
+   "name": "+2–3 to Debilitating Roar",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Debilitating Roar"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_earthspike",
+   "name": "+2–3 to Earth Spike",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Earth Spike"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_earthenbulwark",
+   "name": "+2–3 to Earthen Bulwark",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Earthen Bulwark"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_hurricane",
+   "name": "+2–3 to Hurricane",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Hurricane"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_landslide",
+   "name": "+2–3 to Landslide",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Landslide"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_lightningstorm",
+   "name": "+2–3 to Lightning Storm",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Lightning Storm"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_maul",
+   "name": "+2–3 to Maul",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Maul"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_vinecreeper",
+   "name": "+2–3 to Poison Creeper",
    "category": "core",
    "classes": [
     "druid"
@@ -723,156 +616,155 @@
    "slots": [
     "helm"
    ],
-   "description": "+# to Wolves"
+   "description": "+2–3 to Poison Creeper"
   },
   {
-   "id": "s04_skillrankbonus_druid_category_wrath",
-   "name": "+# to Wrath Skills",
+   "id": "s04_skillrankbonus_druid_core_pulverize",
+   "name": "+2–3 to Pulverize",
    "category": "core",
    "classes": [
     "druid"
    ],
    "slots": [
-    "boots",
-    "amulet"
-   ],
-   "description": "+# to Wrath Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_core_blight",
-   "name": "+# to Blight",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
     "gloves"
    ],
-   "description": "+# to Blight"
+   "description": "+2–3 to Pulverize"
   },
   {
-   "id": "s04_skillrankbonus_necro_core_bloodlance",
-   "name": "+# to Blood Lance",
+   "id": "s04_skillrankbonus_druid_special_rabies",
+   "name": "+2–3 to Rabies",
    "category": "core",
    "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Blood Lance"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_bloodmist",
-   "name": "+# to Blood Mist",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Blood Mist"
-  },
-  {
-   "id": "x2_skillrankbonus_necro_category_blood",
-   "name": "+# to Blood Skills",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Blood Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_core_bloodsurge",
-   "name": "+# to Blood Surge",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Blood Surge"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_boneprison",
-   "name": "+# to Bone Prison",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Bone Prison"
-  },
-  {
-   "id": "x2_skillrankbonus_necro_category_bone",
-   "name": "+# to Bone Skills",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Bone Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_core_bonespear",
-   "name": "+# to Bone Spear",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Bone Spear"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_bonespirit",
-   "name": "+# to Bone Spirit",
-   "category": "core",
-   "classes": [
-    "necromancer"
+    "druid"
    ],
    "slots": [
     "boots"
    ],
-   "description": "+# to Bone Spirit"
+   "description": "+2–3 to Rabies"
   },
   {
-   "id": "s04_skillrankbonus_necro_basic_bonesplinters",
-   "name": "+# to Bone Splinters",
+   "id": "s04_skillrankbonus_druid_special_ravens",
+   "name": "+2–3 to Ravens",
    "category": "core",
    "classes": [
-    "necromancer"
+    "druid"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Ravens"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_core_shred",
+   "name": "+2–3 to Shred",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Shred"
+  },
+  {
+   "id": "x1_skillrankbonus_druid_core_stoneburst",
+   "name": "+2–3 to Stone Burst",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Stone Burst"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_stormstrike",
+   "name": "+2–3 to Storm Strike",
+   "category": "core",
+   "classes": [
+    "druid"
    ],
    "slots": [
     "pants"
    ],
-   "description": "+# to Bone Splinters"
+   "description": "+2–3 to Storm Strike"
   },
   {
-   "id": "s04_skillrankbonus_necro_special_corpseexplosion",
-   "name": "+# to Corpse Explosion",
+   "id": "s04_skillrankbonus_druid_core_tornado",
+   "name": "+2–3 to Tornado",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Tornado"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_trample",
+   "name": "+2–3 to Trample",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Trample"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_basic_windshear",
+   "name": "+2–3 to Wind Shear",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Wind Shear"
+  },
+  {
+   "id": "s04_skillrankbonus_druid_special_wolves",
+   "name": "+2–3 to Wolves",
+   "category": "core",
+   "classes": [
+    "druid"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Wolves"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_blood",
+   "name": "+1–2 to Blood Skills",
    "category": "core",
    "classes": [
     "necromancer"
    ],
    "slots": [
-    "chest"
+    "amulet"
    ],
-   "description": "+# to Corpse Explosion"
+   "description": "+1–2 to Blood Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_necro_category_bone",
+   "name": "+1–2 to Bone Skills",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+1–2 to Bone Skills"
   },
   {
    "id": "s04_skillrankbonus_necro_category_corpse",
-   "name": "+# to Corpse Skills",
+   "name": "+1–2 to Corpse Skills",
    "category": "core",
    "classes": [
     "necromancer"
@@ -881,23 +773,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Corpse Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_corpsetendrils",
-   "name": "+# to Corpse Tendrils",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Corpse Tendrils"
+   "description": "+1–2 to Corpse Skills"
   },
   {
    "id": "s04_skillrankbonus_necro_category_curse",
-   "name": "+# to Curse Skills",
+   "name": "+1–2 to Curse Skills",
    "category": "core",
    "classes": [
     "necromancer"
@@ -906,11 +786,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Curse Skills"
+   "description": "+1–2 to Curse Skills"
   },
   {
    "id": "x2_skillrankbonus_necro_category_darkness",
-   "name": "+# to Darkness Skills",
+   "name": "+1–2 to Darkness Skills",
    "category": "core",
    "classes": [
     "necromancer"
@@ -918,59 +798,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Darkness Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_basic_decompose",
-   "name": "+# to Decompose",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Decompose"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_decrepify",
-   "name": "+# to Decrepify",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Decrepify"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_basic_hemorrhage",
-   "name": "+# to Hemorrhage",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Hemorrhage"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_special_ironmaiden",
-   "name": "+# to Iron Maiden",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Iron Maiden"
+   "description": "+1–2 to Darkness Skills"
   },
   {
    "id": "s04_skillrankbonus_necro_category_macabre",
-   "name": "+# to Macabre Skills",
+   "name": "+1–2 to Macabre Skills",
    "category": "core",
    "classes": [
     "necromancer"
@@ -979,11 +811,11 @@
     "chest",
     "amulet"
    ],
-   "description": "+# to Macabre Skills"
+   "description": "+1–2 to Macabre Skills"
   },
   {
    "id": "x2_skillrankbonus_necro_category_minion",
-   "name": "+# to Minion Skills",
+   "name": "+1–2 to Minion Skills",
    "category": "core",
    "classes": [
     "necromancer"
@@ -991,23 +823,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Minion Skills"
+   "description": "+1–2 to Minion Skills"
   },
   {
-   "id": "s04_skillrankbonus_necro_basic_reap",
-   "name": "+# to Reap",
-   "category": "core",
-   "classes": [
-    "necromancer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Reap"
-  },
-  {
-   "id": "s04_skillrankbonus_necro_core_sever",
-   "name": "+# to Sever",
+   "id": "s04_skillrankbonus_necro_core_blight",
+   "name": "+2–3 to Blight",
    "category": "core",
    "classes": [
     "necromancer"
@@ -1015,7 +835,187 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Sever"
+   "description": "+2–3 to Blight"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bloodlance",
+   "name": "+2–3 to Blood Lance",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Blood Lance"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_bloodmist",
+   "name": "+2–3 to Blood Mist",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Blood Mist"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bloodsurge",
+   "name": "+2–3 to Blood Surge",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Blood Surge"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_boneprison",
+   "name": "+2–3 to Bone Prison",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Bone Prison"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_bonespear",
+   "name": "+2–3 to Bone Spear",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Bone Spear"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_bonespirit",
+   "name": "+2–3 to Bone Spirit",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Bone Spirit"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_bonesplinters",
+   "name": "+2–3 to Bone Splinters",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Bone Splinters"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_corpseexplosion",
+   "name": "+2–3 to Corpse Explosion",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Corpse Explosion"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_corpsetendrils",
+   "name": "+2–3 to Corpse Tendrils",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Corpse Tendrils"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_decompose",
+   "name": "+2–3 to Decompose",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Decompose"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_decrepify",
+   "name": "+2–3 to Decrepify",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Decrepify"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_hemorrhage",
+   "name": "+2–3 to Hemorrhage",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Hemorrhage"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_special_ironmaiden",
+   "name": "+2–3 to Iron Maiden",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Iron Maiden"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_basic_reap",
+   "name": "+2–3 to Reap",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Reap"
+  },
+  {
+   "id": "s04_skillrankbonus_necro_core_sever",
+   "name": "+2–3 to Sever",
+   "category": "core",
+   "classes": [
+    "necromancer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Sever"
   },
   {
    "id": "s04_skillrankbonus_necro_talent_golem",
@@ -1027,7 +1027,7 @@
    "slots": [
     "chest"
    ],
-   "description": "+# to Golem"
+   "description": "+1–2 to Golem"
   },
   {
    "id": "s04_skillrankbonus_necro_talent_skeletonwarrior",
@@ -1040,7 +1040,7 @@
     "helm",
     "boots"
    ],
-   "description": "+# to Skeleton Warrior"
+   "description": "+1–2 to Skeleton Warrior"
   },
   {
    "id": "s04_skillrankbonus_necro_talent_skeletonmage",
@@ -1053,35 +1053,11 @@
     "gloves",
     "pants"
    ],
-   "description": "+# to Skeleton Mage"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_basic_advance",
-   "name": "+# to Advance",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Advance"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_valor_aegis",
-   "name": "+# to Aegis",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Aegis"
+   "description": "+1–2 to Skeleton Mage"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_aura",
-   "name": "+# to Aura Skills",
+   "name": "+1–2 to Aura Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1090,95 +1066,11 @@
     "chest",
     "amulet"
    ],
-   "description": "+# to Aura Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_core_blessedhammer",
-   "name": "+# to Blessed Hammer",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Blessed Hammer"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_core_blessedshield",
-   "name": "+# to Blessed Shield",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Blessed Shield"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_basic_brandish",
-   "name": "+# to Brandish",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Brandish"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_basic_clash",
-   "name": "+# to Clash",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Clash"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_justice_condemn",
-   "name": "+# to Condemn",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Condemn"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_justice_consecration",
-   "name": "+# to Consecration",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Consecration"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_aura_defianceaura",
-   "name": "+# to Defiance Aura",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Defiance Aura"
+   "description": "+1–2 to Aura Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_disciple",
-   "name": "+# to Disciple Skills",
+   "name": "+1–2 to Disciple Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1186,71 +1078,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Disciple Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_core_divinelance",
-   "name": "+# to Divine Lance",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Divine Lance"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_valor_fallingstar",
-   "name": "+# to Falling Star",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Falling Star"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_aura_fanaticismaura",
-   "name": "+# to Fanaticism Aura",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Fanaticism Aura"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_basic_holybolt",
-   "name": "+# to Holy Bolt",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Holy Bolt"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_aura_holylightaura",
-   "name": "+# to Holy Light Aura",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Holy Light Aura"
+   "description": "+1–2 to Disciple Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_judicator",
-   "name": "+# to Judicator Skills",
+   "name": "+1–2 to Judicator Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1258,11 +1090,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Judicator Skills"
+   "description": "+1–2 to Judicator Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_juggernaut",
-   "name": "+# to Juggernaut Skills",
+   "name": "+1–2 to Juggernaut Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1270,11 +1102,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Juggernaut Skills"
+   "description": "+1–2 to Juggernaut Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_justice",
-   "name": "+# to Justice Skills",
+   "name": "+1–2 to Justice Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1283,71 +1115,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Justice Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_justice_purify",
-   "name": "+# to Purify",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Purify"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_valor_rally",
-   "name": "+# to Rally",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Rally"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_core_shieldbash",
-   "name": "+# to Shield Bash",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Shield Bash"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_valor_shieldcharge",
-   "name": "+# to Shield Charge",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Shield Charge"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_justice_spearoftheheavens",
-   "name": "+# to Spear of the Heavens",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Spear of the Heavens"
+   "description": "+1–2 to Justice Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_valor",
-   "name": "+# to Valor Skills",
+   "name": "+1–2 to Valor Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1356,23 +1128,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Valor Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_paladin_core_zeal",
-   "name": "+# to Zeal",
-   "category": "core",
-   "classes": [
-    "paladin"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Zeal"
+   "description": "+1–2 to Valor Skills"
   },
   {
    "id": "x2_skillrankbonus_paladin_category_zealot",
-   "name": "+# to Zealot Skills",
+   "name": "+1–2 to Zealot Skills",
    "category": "core",
    "classes": [
     "paladin"
@@ -1380,11 +1140,251 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Zealot Skills"
+   "description": "+1–2 to Zealot Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_advance",
+   "name": "+2–3 to Advance",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Advance"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_aegis",
+   "name": "+2–3 to Aegis",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Aegis"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_blessedhammer",
+   "name": "+2–3 to Blessed Hammer",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Blessed Hammer"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_blessedshield",
+   "name": "+2–3 to Blessed Shield",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Blessed Shield"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_brandish",
+   "name": "+2–3 to Brandish",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Brandish"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_clash",
+   "name": "+2–3 to Clash",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Clash"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_condemn",
+   "name": "+2–3 to Condemn",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Condemn"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_consecration",
+   "name": "+2–3 to Consecration",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Consecration"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_defianceaura",
+   "name": "+2–3 to Defiance Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Defiance Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_divinelance",
+   "name": "+2–3 to Divine Lance",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Divine Lance"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_fallingstar",
+   "name": "+2–3 to Falling Star",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Falling Star"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_fanaticismaura",
+   "name": "+2–3 to Fanaticism Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Fanaticism Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_basic_holybolt",
+   "name": "+2–3 to Holy Bolt",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Holy Bolt"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_aura_holylightaura",
+   "name": "+2–3 to Holy Light Aura",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Holy Light Aura"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_purify",
+   "name": "+2–3 to Purify",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Purify"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_rally",
+   "name": "+2–3 to Rally",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Rally"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_shieldbash",
+   "name": "+2–3 to Shield Bash",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Shield Bash"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_valor_shieldcharge",
+   "name": "+2–3 to Shield Charge",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Shield Charge"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_justice_spearoftheheavens",
+   "name": "+2–3 to Spear of the Heavens",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Spear of the Heavens"
+  },
+  {
+   "id": "x2_skillrankbonus_paladin_core_zeal",
+   "name": "+2–3 to Zeal",
+   "category": "core",
+   "classes": [
+    "paladin"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Zeal"
   },
   {
    "id": "s04_skillrankbonus_rogue_category_agility",
-   "name": "+# to Agility Skills",
+   "name": "+1–2 to Agility Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1393,83 +1393,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Agility Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_rogue_special_arrowstorm",
-   "name": "+# to Arrow Storm Skills",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Arrow Storm Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_core_barrage",
-   "name": "+# to Barrage",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Barrage"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_basic_bladeshift",
-   "name": "+# to Blade Shift",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Blade Shift"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_caltrops",
-   "name": "+# to Caltrops",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Caltrops"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_coldimbue",
-   "name": "+# to Cold Imbuement",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Cold Imbuement"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_concealment",
-   "name": "+# to Concealment",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Concealment"
+   "description": "+1–2 to Agility Skills"
   },
   {
    "id": "x2_skillrankbonus_rogue_category_cutthroat",
-   "name": "+# to Cutthroat Skills",
+   "name": "+1–2 to Cutthroat Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1477,71 +1405,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Cutthroat Skills"
-  },
-  {
-   "id": "x1_skillrankbonus_rogue_special_danceofknives",
-   "name": "+# to Dance of Knives",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Dance of Knives"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_darkshroud",
-   "name": "+# to Dark Shroud",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Dark Shroud"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_dash",
-   "name": "+# to Dash",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Dash"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_core_flurry",
-   "name": "+# to Flurry",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Flurry"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_basic_forcefularrow",
-   "name": "+# to Forceful Arrow",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Forceful Arrow"
+   "description": "+1–2 to Cutthroat Skills"
   },
   {
    "id": "x2_skillrankbonus_rogue_category_grenade",
-   "name": "+# to Grenade Skills",
+   "name": "+1–2 to Grenade Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1549,23 +1417,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Grenade Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_basic_heartseeker",
-   "name": "+# to Heartseeker",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Heartseeker"
+   "description": "+1–2 to Grenade Skills"
   },
   {
    "id": "s04_skillrankbonus_rogue_category_imbuements",
-   "name": "+# to Imbuements Skills",
+   "name": "+1–2 to Imbuements Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1574,23 +1430,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Imbuements Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_basic_invigoratingstrike",
-   "name": "+# to Invigorating Strike",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Invigorating Strike"
+   "description": "+1–2 to Imbuements Skills"
   },
   {
    "id": "x2_skillrankbonus_rogue_category_marksman",
-   "name": "+# to Marksman Skills",
+   "name": "+1–2 to Marksman Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1598,119 +1442,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Marksman Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_core_penetratingshot",
-   "name": "+# to Penetrating Shot",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Penetrating Shot"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_poisonimbue",
-   "name": "+# to Poison Imbuement",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Poison Imbuement"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_poisontrap",
-   "name": "+# to Poison Trap",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Poison Trap"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_basic_puncture",
-   "name": "+# to Puncture",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Puncture"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_core_rapidfire",
-   "name": "+# to Rapid Fire",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Rapid Fire"
-  },
-  {
-   "id": "x2_skillrankbonus_rogue_special_shade",
-   "name": "+# to Shade Skills",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "amulet"
-   ],
-   "description": "+# to Shade Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_shadowimbue",
-   "name": "+# to Shadow Imbuement",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Shadow Imbuement"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_shadowstep",
-   "name": "+# to Shadow Step",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Shadow Step"
-  },
-  {
-   "id": "s04_skillrankbonus_rogue_special_smokebomb",
-   "name": "+# to Smoke Grenade",
-   "category": "core",
-   "classes": [
-    "rogue"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Smoke Grenade"
+   "description": "+1–2 to Marksman Skills"
   },
   {
    "id": "s04_skillrankbonus_rogue_category_subterfuge",
-   "name": "+# to Subterfuge Skills",
+   "name": "+1–2 to Subterfuge Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1719,11 +1455,11 @@
     "chest",
     "amulet"
    ],
-   "description": "+# to Subterfuge Skills"
+   "description": "+1–2 to Subterfuge Skills"
   },
   {
    "id": "x2_skillrankbonus_rogue_category_trap",
-   "name": "+# to Trap Skills",
+   "name": "+1–2 to Trap Skills",
    "category": "core",
    "classes": [
     "rogue"
@@ -1731,11 +1467,275 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Trap Skills"
+   "description": "+1–2 to Trap Skills"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_special_arrowstorm",
+   "name": "+2–3 to Arrow Storm Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Arrow Storm Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_barrage",
+   "name": "+2–3 to Barrage",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Barrage"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_bladeshift",
+   "name": "+2–3 to Blade Shift",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Blade Shift"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_caltrops",
+   "name": "+2–3 to Caltrops",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Caltrops"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_coldimbue",
+   "name": "+2–3 to Cold Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Cold Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_concealment",
+   "name": "+2–3 to Concealment",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Concealment"
+  },
+  {
+   "id": "x1_skillrankbonus_rogue_special_danceofknives",
+   "name": "+2–3 to Dance of Knives",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Dance of Knives"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_darkshroud",
+   "name": "+2–3 to Dark Shroud",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Dark Shroud"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_dash",
+   "name": "+2–3 to Dash",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Dash"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_flurry",
+   "name": "+2–3 to Flurry",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Flurry"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_forcefularrow",
+   "name": "+2–3 to Forceful Arrow",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Forceful Arrow"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_heartseeker",
+   "name": "+2–3 to Heartseeker",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Heartseeker"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_invigoratingstrike",
+   "name": "+2–3 to Invigorating Strike",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Invigorating Strike"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_penetratingshot",
+   "name": "+2–3 to Penetrating Shot",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Penetrating Shot"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_poisonimbue",
+   "name": "+2–3 to Poison Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Poison Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_poisontrap",
+   "name": "+2–3 to Poison Trap",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Poison Trap"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_basic_puncture",
+   "name": "+2–3 to Puncture",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Puncture"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_core_rapidfire",
+   "name": "+2–3 to Rapid Fire",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Rapid Fire"
+  },
+  {
+   "id": "x2_skillrankbonus_rogue_special_shade",
+   "name": "+2–3 to Shade Skills",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "amulet"
+   ],
+   "description": "+2–3 to Shade Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_shadowimbue",
+   "name": "+2–3 to Shadow Imbuement",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Shadow Imbuement"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_shadowstep",
+   "name": "+2–3 to Shadow Step",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Shadow Step"
+  },
+  {
+   "id": "s04_skillrankbonus_rogue_special_smokebomb",
+   "name": "+2–3 to Smoke Grenade",
+   "category": "core",
+   "classes": [
+    "rogue"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Smoke Grenade"
   },
   {
    "id": "s04_skillrankbonus_rogue_core_twistingblades",
-   "name": "+# to Twisting Blades",
+   "name": "+2–3 to Twisting Blades",
    "category": "core",
    "classes": [
     "rogue"
@@ -1743,71 +1743,11 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Twisting Blades"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_basic_4",
-   "name": "+# to Arc Lash",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Arc Lash"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_balllightning",
-   "name": "+# to Ball Lightning",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Ball Lightning"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_blizzard",
-   "name": "+# to Blizzard",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Blizzard"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_3_chainlightning",
-   "name": "+# to Chain Lightning",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Chain Lightning"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_4_chargedbolts",
-   "name": "+# to Charged Bolts",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Charged Bolts"
+   "description": "+2–3 to Twisting Blades"
   },
   {
    "id": "s04_skillrankbonus_sorc_category_conjuration",
-   "name": "+# to Conjuration Skills",
+   "name": "+1–2 to Conjuration Skills",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -1816,95 +1756,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Conjuration Skills"
-  },
-  {
-   "id": "x1_skillrankbonus_sorc_special_familiar",
-   "name": "+# to Familiar",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Familiar"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_basic_2",
-   "name": "+# to Fire Bolt",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Fire Bolt"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_1_fireball",
-   "name": "+# to Fireball",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Fireball"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_firewall",
-   "name": "+# to Firewall",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Firewall"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_flameshield",
-   "name": "+# to Flame Shield",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Flame Shield"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_basic_3",
-   "name": "+# to Frost Bolt",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Frost Bolt"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_frostnova",
-   "name": "+# to Frost Nova",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Frost Nova"
+   "description": "+1–2 to Conjuration Skills"
   },
   {
    "id": "x2_skillrankbonus_sorc_category_frost",
-   "name": "+# to Frost Skills",
+   "name": "+1–2 to Frost Skills",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -1912,95 +1768,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Frost Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_6_frozenorb",
-   "name": "+# to Frozen Orb",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Frozen Orb"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_hydra",
-   "name": "+# to Hydra",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Hydra"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_icearmor",
-   "name": "+# to Ice Armor",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Ice Armor"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_iceblades",
-   "name": "+# to Ice Blades",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Ice Blades"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_2_iceshards",
-   "name": "+# to Ice Shards",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Ice Shards"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_core_5_incinerate",
-   "name": "+# to Incinerate",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Incinerate"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_lightningspear",
-   "name": "+# to Lightning Spear",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Lightning Spear"
+   "description": "+1–2 to Frost Skills"
   },
   {
    "id": "s04_skillrankbonus_sorc_category_mastery",
-   "name": "+# to Mastery Skills",
+   "name": "+1–2 to Mastery Skills",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -2009,23 +1781,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Mastery Skills"
-  },
-  {
-   "id": "s04_skillrankbonus_sorc_special_meteor",
-   "name": "+# to Meteor",
-   "category": "core",
-   "classes": [
-    "sorcerer"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Meteor"
+   "description": "+1–2 to Mastery Skills"
   },
   {
    "id": "x2_skillrankbonus_sorc_category_pyromancy",
-   "name": "+# to Pyromancy Skills",
+   "name": "+1–2 to Pyromancy Skills",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -2033,11 +1793,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Pyromancy Skills"
+   "description": "+1–2 to Pyromancy Skills"
   },
   {
    "id": "x2_skillrankbonus_sorc_category_shock",
-   "name": "+# to Shock Skills",
+   "name": "+1–2 to Shock Skills",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -2045,11 +1805,251 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Shock Skills"
+   "description": "+1–2 to Shock Skills"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_4",
+   "name": "+2–3 to Arc Lash",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Arc Lash"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_balllightning",
+   "name": "+2–3 to Ball Lightning",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Ball Lightning"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_blizzard",
+   "name": "+2–3 to Blizzard",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Blizzard"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_3_chainlightning",
+   "name": "+2–3 to Chain Lightning",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Chain Lightning"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_4_chargedbolts",
+   "name": "+2–3 to Charged Bolts",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Charged Bolts"
+  },
+  {
+   "id": "x1_skillrankbonus_sorc_special_familiar",
+   "name": "+2–3 to Familiar",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Familiar"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_2",
+   "name": "+2–3 to Fire Bolt",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Fire Bolt"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_1_fireball",
+   "name": "+2–3 to Fireball",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Fireball"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_firewall",
+   "name": "+2–3 to Firewall",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Firewall"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_flameshield",
+   "name": "+2–3 to Flame Shield",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Flame Shield"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_basic_3",
+   "name": "+2–3 to Frost Bolt",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Frost Bolt"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_frostnova",
+   "name": "+2–3 to Frost Nova",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Frost Nova"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_6_frozenorb",
+   "name": "+2–3 to Frozen Orb",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Frozen Orb"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_hydra",
+   "name": "+2–3 to Hydra",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Hydra"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_icearmor",
+   "name": "+2–3 to Ice Armor",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Ice Armor"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_iceblades",
+   "name": "+2–3 to Ice Blades",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Ice Blades"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_2_iceshards",
+   "name": "+2–3 to Ice Shards",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Ice Shards"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_core_5_incinerate",
+   "name": "+2–3 to Incinerate",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Incinerate"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_lightningspear",
+   "name": "+2–3 to Lightning Spear",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Lightning Spear"
+  },
+  {
+   "id": "s04_skillrankbonus_sorc_special_meteor",
+   "name": "+2–3 to Meteor",
+   "category": "core",
+   "classes": [
+    "sorcerer"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Meteor"
   },
   {
    "id": "s04_skillrankbonus_sorc_basic_1",
-   "name": "+# to Spark",
+   "name": "+2–3 to Spark",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -2057,11 +2057,11 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Spark"
+   "description": "+2–3 to Spark"
   },
   {
    "id": "s04_skillrankbonus_sorc_special_teleport",
-   "name": "+# to Teleport",
+   "name": "+2–3 to Teleport",
    "category": "core",
    "classes": [
     "sorcerer"
@@ -2069,23 +2069,11 @@
    "slots": [
     "chest"
    ],
-   "description": "+# to Teleport"
-  },
-  {
-   "id": "x1_skillrankbonus_spiritborn_special_armoredhide",
-   "name": "+# to Armored Hide",
-   "category": "core",
-   "classes": [
-    "spiritborn"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Armored Hide"
+   "description": "+2–3 to Teleport"
   },
   {
    "id": "x2_skillrankbonus_spiritborn_category_centipede",
-   "name": "+# to Centipede Skills",
+   "name": "+1–2 to Centipede Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2093,47 +2081,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Centipede Skills"
-  },
-  {
-   "id": "x1_skillrankbonus_spiritborn_special_concussivestormp",
-   "name": "+# to Concussive Stomp",
-   "category": "core",
-   "classes": [
-    "spiritborn"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Concussive Stomp"
-  },
-  {
-   "id": "x1_skillrankbonus_spiritborn_special_counterattack",
-   "name": "+# to Counterattack",
-   "category": "core",
-   "classes": [
-    "spiritborn"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Counterattack"
-  },
-  {
-   "id": "x1_skillrankbonus_spiritborn_core_crushinghand",
-   "name": "+# to Crushing Hand",
-   "category": "core",
-   "classes": [
-    "spiritborn"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Crushing Hand"
+   "description": "+1–2 to Centipede Skills"
   },
   {
    "id": "x2_skillrankbonus_spiritborn_category_eagle",
-   "name": "+# to Eagle Skills",
+   "name": "+1–2 to Eagle Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2141,11 +2093,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Eagle Skills"
+   "description": "+1–2 to Eagle Skills"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_category_focus",
-   "name": "+# to Focus Skills",
+   "name": "+1–2 to Focus Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2154,11 +2106,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Focus Skills"
+   "description": "+1–2 to Focus Skills"
   },
   {
    "id": "x2_skillrankbonus_spiritborn_category_gorilla",
-   "name": "+# to Gorilla Skills",
+   "name": "+1–2 to Gorilla Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2166,11 +2118,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Gorilla Skills"
+   "description": "+1–2 to Gorilla Skills"
   },
   {
    "id": "x2_skillrankbonus_spiritborn_category_jaguar",
-   "name": "+# to Jaguar Skills",
+   "name": "+1–2 to Jaguar Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2178,23 +2130,11 @@
    "slots": [
     "amulet"
    ],
-   "description": "+# to Jaguar Skills"
-  },
-  {
-   "id": "x1_skillrankbonus_spiritborn_special_payback",
-   "name": "+# to Payback",
-   "category": "core",
-   "classes": [
-    "spiritborn"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Payback"
+   "description": "+1–2 to Jaguar Skills"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_category_potency",
-   "name": "+# to Potency Skills",
+   "name": "+1–2 to Potency Skills",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2203,11 +2143,71 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Potency Skills"
+   "description": "+1–2 to Potency Skills"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_armoredhide",
+   "name": "+2–3 to Armored Hide",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Armored Hide"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_concussivestormp",
+   "name": "+2–3 to Concussive Stomp",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Concussive Stomp"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_counterattack",
+   "name": "+2–3 to Counterattack",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Counterattack"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_core_crushinghand",
+   "name": "+2–3 to Crushing Hand",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Crushing Hand"
+  },
+  {
+   "id": "x1_skillrankbonus_spiritborn_special_payback",
+   "name": "+2–3 to Payback",
+   "category": "core",
+   "classes": [
+    "spiritborn"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Payback"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_core_quillvolley",
-   "name": "+# to Quill Volley",
+   "name": "+2–3 to Quill Volley",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2215,11 +2215,11 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Quill Volley"
+   "description": "+2–3 to Quill Volley"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_core_rake",
-   "name": "+# to Rake",
+   "name": "+2–3 to Rake",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2227,11 +2227,11 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Rake"
+   "description": "+2–3 to Rake"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_ravager",
-   "name": "+# to Ravager",
+   "name": "+2–3 to Ravager",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2239,11 +2239,11 @@
    "slots": [
     "boots"
    ],
-   "description": "+# to Ravager"
+   "description": "+2–3 to Ravager"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_razorwings",
-   "name": "+# to Razor Wings",
+   "name": "+2–3 to Razor Wings",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2251,11 +2251,11 @@
    "slots": [
     "helm"
    ],
-   "description": "+# to Razor Wings"
+   "description": "+2–3 to Razor Wings"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_basic_rocksplitter",
-   "name": "+# to Rock Splitter",
+   "name": "+2–3 to Rock Splitter",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2263,11 +2263,11 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Rock Splitter"
+   "description": "+2–3 to Rock Splitter"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_rushingclaw",
-   "name": "+# to Rushing Claw",
+   "name": "+2–3 to Rushing Claw",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2275,11 +2275,11 @@
    "slots": [
     "helm"
    ],
-   "description": "+# to Rushing Claw"
+   "description": "+2–3 to Rushing Claw"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_scourge",
-   "name": "+# to Scourge",
+   "name": "+2–3 to Scourge",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2287,11 +2287,11 @@
    "slots": [
     "chest"
    ],
-   "description": "+# to Scourge"
+   "description": "+2–3 to Scourge"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_soar",
-   "name": "+# to Soar",
+   "name": "+2–3 to Soar",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2299,11 +2299,11 @@
    "slots": [
     "boots"
    ],
-   "description": "+# to Soar"
+   "description": "+2–3 to Soar"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_core_stinger",
-   "name": "+# to Stinger",
+   "name": "+2–3 to Stinger",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2311,11 +2311,11 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Stinger"
+   "description": "+2–3 to Stinger"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_basic_thrash",
-   "name": "+# to Thrash",
+   "name": "+2–3 to Thrash",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2323,11 +2323,11 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Thrash"
+   "description": "+2–3 to Thrash"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_basic_thunderspike",
-   "name": "+# to Thunderspike",
+   "name": "+2–3 to Thunderspike",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2335,11 +2335,11 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Thunderspike"
+   "description": "+2–3 to Thunderspike"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_touchofdeath",
-   "name": "+# to Touch of Death",
+   "name": "+2–3 to Touch of Death",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2347,11 +2347,11 @@
    "slots": [
     "helm"
    ],
-   "description": "+# to Touch of Death"
+   "description": "+2–3 to Touch of Death"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_toxicskin",
-   "name": "+# to Toxic Skin",
+   "name": "+2–3 to Toxic Skin",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2359,11 +2359,11 @@
    "slots": [
     "boots"
    ],
-   "description": "+# to Toxic Skin"
+   "description": "+2–3 to Toxic Skin"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_special_vortex",
-   "name": "+# to Vortex",
+   "name": "+2–3 to Vortex",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2371,11 +2371,11 @@
    "slots": [
     "boots"
    ],
-   "description": "+# to Vortex"
+   "description": "+2–3 to Vortex"
   },
   {
    "id": "x1_skillrankbonus_spiritborn_basic_witheringfist",
-   "name": "+# to Withering Fist",
+   "name": "+2–3 to Withering Fist",
    "category": "core",
    "classes": [
     "spiritborn"
@@ -2383,11 +2383,11 @@
    "slots": [
     "pants"
    ],
-   "description": "+# to Withering Fist"
+   "description": "+2–3 to Withering Fist"
   },
   {
    "id": "x2_skillrankbonus_warlock_category_abyss",
-   "name": "+# to Abyss Skills",
+   "name": "+1–2 to Abyss Skills",
    "category": "core",
    "classes": [
     "warlock"
@@ -2396,59 +2396,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Abyss Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_core_blazingscream",
-   "name": "+# to Blazing Scream",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Blazing Scream"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_core_bombardment",
-   "name": "+# to Bombardment",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Bombardment"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_basic_commandfallen",
-   "name": "+# to Command Fallen",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Command Fallen"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_darkprison",
-   "name": "+# to Dark Prison",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Dark Prison"
+   "description": "+1–2 to Abyss Skills"
   },
   {
    "id": "x2_skillrankbonus_warlock_category_demonology",
-   "name": "+# to Demonology Skills",
+   "name": "+1–2 to Demonology Skills",
    "category": "core",
    "classes": [
     "warlock"
@@ -2457,47 +2409,11 @@
     "helm",
     "amulet"
    ],
-   "description": "+# to Demonology Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_basic_doom",
-   "name": "+# to Doom",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Doom"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_core_dreadclaws",
-   "name": "+# to Dread Claws",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Dread Claws"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_core_hellfracture",
-   "name": "+# to Hell Fracture",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "gloves"
-   ],
-   "description": "+# to Hell Fracture"
+   "description": "+1–2 to Demonology Skills"
   },
   {
    "id": "x2_skillrankbonus_warlock_category_hellfire",
-   "name": "+# to Hellfire Skills",
+   "name": "+1–2 to Hellfire Skills",
    "category": "core",
    "classes": [
     "warlock"
@@ -2506,59 +2422,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Hellfire Skills"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_basic_hellionsting",
-   "name": "+# to Hellion Sting",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Hellion Sting"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_infernalbreath",
-   "name": "+# to Infernal Breath",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Infernal Breath"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_basic_moltenbomb",
-   "name": "+# to Molten Bomb",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# to Molten Bomb"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_netherstep",
-   "name": "+# to Nether Step",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Nether Step"
+   "description": "+1–2 to Hellfire Skills"
   },
   {
    "id": "x2_skillrankbonus_warlock_category_occult",
-   "name": "+# to Occult Skills",
+   "name": "+1–2 to Occult Skills",
    "category": "core",
    "classes": [
     "warlock"
@@ -2567,95 +2435,11 @@
     "boots",
     "amulet"
    ],
-   "description": "+# to Occult Skills"
+   "description": "+1–2 to Occult Skills"
   },
   {
-   "id": "x2_skillrankbonus_warlock_special_profanesentinel",
-   "name": "+# to Profane Sentinel",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Profane Sentinel"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_rampage",
-   "name": "+# to Rampage",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Rampage"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_sigilofchaos",
-   "name": "+# to Sigil of Chaos",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Sigil of Chaos"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_sigilofsubversion",
-   "name": "+# to Sigil of Subversion",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Sigil of Subversion"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_sigilofsummons",
-   "name": "+# to Sigil of Summons",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "helm"
-   ],
-   "description": "+# to Sigil of Summons"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_torturedwretch",
-   "name": "+# to Tortured Wretch",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "chest"
-   ],
-   "description": "+# to Tortured Wretch"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_special_tyrantsgrasp",
-   "name": "+# to Tyrant's Grasp",
-   "category": "core",
-   "classes": [
-    "warlock"
-   ],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# to Tyrant's Grasp"
-  },
-  {
-   "id": "x2_skillrankbonus_warlock_core_umbralchains",
-   "name": "+# to Umbral Chains",
+   "id": "x2_skillrankbonus_warlock_core_blazingscream",
+   "name": "+2–3 to Blazing Scream",
    "category": "core",
    "classes": [
     "warlock"
@@ -2663,11 +2447,35 @@
    "slots": [
     "gloves"
    ],
-   "description": "+# to Umbral Chains"
+   "description": "+2–3 to Blazing Scream"
   },
   {
-   "id": "x2_skillrankbonus_warlock_special_wallofagony",
-   "name": "+# to Wall of Agony",
+   "id": "x2_skillrankbonus_warlock_core_bombardment",
+   "name": "+2–3 to Bombardment",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Bombardment"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_commandfallen",
+   "name": "+2–3 to Command Fallen",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Command Fallen"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_darkprison",
+   "name": "+2–3 to Dark Prison",
    "category": "core",
    "classes": [
     "warlock"
@@ -2675,43 +2483,235 @@
    "slots": [
     "chest"
    ],
-   "description": "+# to Wall of Agony"
+   "description": "+2–3 to Dark Prison"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_doom",
+   "name": "+2–3 to Doom",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Doom"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_dreadclaws",
+   "name": "+2–3 to Dread Claws",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Dread Claws"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_hellfracture",
+   "name": "+2–3 to Hell Fracture",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Hell Fracture"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_hellionsting",
+   "name": "+2–3 to Hellion Sting",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Hellion Sting"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_infernalbreath",
+   "name": "+2–3 to Infernal Breath",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Infernal Breath"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_basic_moltenbomb",
+   "name": "+2–3 to Molten Bomb",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "pants"
+   ],
+   "description": "+2–3 to Molten Bomb"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_netherstep",
+   "name": "+2–3 to Nether Step",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Nether Step"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_profanesentinel",
+   "name": "+2–3 to Profane Sentinel",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Profane Sentinel"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_rampage",
+   "name": "+2–3 to Rampage",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Rampage"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofchaos",
+   "name": "+2–3 to Sigil of Chaos",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Sigil of Chaos"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofsubversion",
+   "name": "+2–3 to Sigil of Subversion",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Sigil of Subversion"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_sigilofsummons",
+   "name": "+2–3 to Sigil of Summons",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "helm"
+   ],
+   "description": "+2–3 to Sigil of Summons"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_torturedwretch",
+   "name": "+2–3 to Tortured Wretch",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Tortured Wretch"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_tyrantsgrasp",
+   "name": "+2–3 to Tyrant's Grasp",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "boots"
+   ],
+   "description": "+2–3 to Tyrant's Grasp"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_core_umbralchains",
+   "name": "+2–3 to Umbral Chains",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "gloves"
+   ],
+   "description": "+2–3 to Umbral Chains"
+  },
+  {
+   "id": "x2_skillrankbonus_warlock_special_wallofagony",
+   "name": "+2–3 to Wall of Agony",
+   "category": "core",
+   "classes": [
+    "warlock"
+   ],
+   "slots": [
+    "chest"
+   ],
+   "description": "+2–3 to Wall of Agony"
   },
   {
    "id": "x2_skillrankbonus_allskills",
-   "name": "+# to All Skills",
+   "name": "+1–2 to All Skills",
    "category": "core",
    "classes": [],
    "slots": [
     "amulet"
    ],
-   "description": "+# to All Skills"
+   "description": "+1–2 to All Skills"
   },
   {
    "id": "s04_skillrankbonus_generic_category_basic",
-   "name": "+# to Basic Skills",
+   "name": "+1–2 to Basic Skills",
    "category": "core",
    "classes": [],
    "slots": [
     "pants",
     "amulet"
    ],
-   "description": "+# to Basic Skills"
+   "description": "+1–2 to Basic Skills"
   },
   {
    "id": "s04_skillrankbonus_generic_category_core",
-   "name": "+# to Core Skills",
+   "name": "+1–2 to Core Skills",
    "category": "core",
    "classes": [],
    "slots": [
     "gloves",
     "amulet"
    ],
-   "description": "+# to Core Skills"
+   "description": "+1–2 to Core Skills"
   },
   {
-   "id": "s04_corestat_strength",
-   "name": "# Strength",
+   "id": "x2_corestat_strength_greater",
+   "name": "103–124 Strength",
    "category": "core",
    "classes": [
     "barbarian",
@@ -2720,19 +2720,31 @@
    "slots": [
     "weapon",
     "offhand",
-    "helm",
-    "chest",
     "gloves",
-    "pants",
-    "boots",
-    "amulet",
-    "ring"
+    "amulet"
    ],
-   "description": "# Strength"
+   "description": "103–124 Strength"
   },
   {
-   "id": "s04_corestat_willpower",
-   "name": "# Willpower",
+   "id": "s04_corestat_strength",
+   "name": "69–83 Strength",
+   "category": "core",
+   "classes": [
+    "barbarian",
+    "paladin"
+   ],
+   "slots": [
+    "helm",
+    "chest",
+    "pants",
+    "boots",
+    "ring"
+   ],
+   "description": "69–83 Strength"
+  },
+  {
+   "id": "x2_corestat_willpower_greater",
+   "name": "103–124 Willpower",
    "category": "core",
    "classes": [
     "druid",
@@ -2741,40 +2753,31 @@
    "slots": [
     "weapon",
     "offhand",
-    "helm",
-    "chest",
     "gloves",
-    "pants",
-    "boots",
-    "amulet",
-    "ring"
+    "amulet"
    ],
-   "description": "# Willpower"
+   "description": "103–124 Willpower"
   },
   {
-   "id": "s04_corestat_intelligence",
-   "name": "# Intelligence",
+   "id": "s04_corestat_willpower",
+   "name": "69–83 Willpower",
    "category": "core",
    "classes": [
-    "necromancer",
-    "sorcerer"
+    "druid",
+    "warlock"
    ],
    "slots": [
-    "weapon",
-    "offhand",
     "helm",
     "chest",
-    "gloves",
     "pants",
     "boots",
-    "amulet",
     "ring"
    ],
-   "description": "# Intelligence"
+   "description": "69–83 Willpower"
   },
   {
-   "id": "s04_corestat_dexterity",
-   "name": "# Dexterity",
+   "id": "x2_corestat_dexterity_greater",
+   "name": "103–124 Dexterity",
    "category": "core",
    "classes": [
     "rogue",
@@ -2783,15 +2786,27 @@
    "slots": [
     "weapon",
     "offhand",
+    "gloves",
+    "amulet"
+   ],
+   "description": "103–124 Dexterity"
+  },
+  {
+   "id": "s04_corestat_dexterity",
+   "name": "69–83 Dexterity",
+   "category": "core",
+   "classes": [
+    "rogue",
+    "spiritborn"
+   ],
+   "slots": [
     "helm",
     "chest",
-    "gloves",
     "pants",
     "boots",
-    "amulet",
     "ring"
    ],
-   "description": "# Dexterity"
+   "description": "69–83 Dexterity"
   },
   {
    "id": "s04_skillrankbonus_generic_category_defensive",
@@ -2808,72 +2823,40 @@
     "chest",
     "amulet"
    ],
-   "description": "+# to Defensive Skills"
+   "description": "+1–2 to Defensive Skills"
   },
   {
-   "id": "s04_cooldownreductioncdr",
-   "name": "#% Cooldown Reduction",
-   "category": "utility",
-   "classes": [],
-   "slots": [
-    "offhand",
-    "helm",
-    "gloves",
-    "amulet",
-    "ring"
+   "id": "x2_corestat_intelligence_greater",
+   "name": "103–124 Intelligence",
+   "category": "core",
+   "classes": [
+    "sorcerer",
+    "necromancer"
    ],
-   "description": "#% Cooldown Reduction"
+   "slots": [
+    "weapon",
+    "offhand",
+    "gloves",
+    "amulet"
+   ],
+   "description": "103–124 Intelligence"
   },
   {
-   "id": "s04_cc_duration_reduction",
-   "name": "#% Impairment Reduction",
-   "category": "utility",
-   "classes": [],
+   "id": "s04_corestat_intelligence",
+   "name": "69–83 Intelligence",
+   "category": "core",
+   "classes": [
+    "sorcerer",
+    "necromancer"
+   ],
    "slots": [
-    "offhand",
     "helm",
     "chest",
-    "pants",
-    "boots"
-   ],
-   "description": "#% Impairment Reduction"
-  },
-  {
-   "id": "s04_liferegen",
-   "name": "+# Life Regeneration",
-   "category": "utility",
-   "classes": [],
-   "slots": [
-    "offhand",
-    "helm",
-    "chest",
-    "gloves",
     "pants",
     "boots",
-    "amulet",
     "ring"
    ],
-   "description": "+# Life Regeneration"
-  },
-  {
-   "id": "x2_evade_charges",
-   "name": "+# Maximum Evade |4Charge:Charges;",
-   "category": "utility",
-   "classes": [],
-   "slots": [
-    "boots"
-   ],
-   "description": "+# Maximum Evade |4Charge:Charges;"
-  },
-  {
-   "id": "s04_potioncharges",
-   "name": "+# Potion Capacity",
-   "category": "utility",
-   "classes": [],
-   "slots": [
-    "pants"
-   ],
-   "description": "+# Potion Capacity"
+   "description": "69–83 Intelligence"
   },
   {
    "id": "s04_thorns",
@@ -2889,8 +2872,75 @@
    "description": "+# Thorns"
   },
   {
+   "id": "x2_evade_charges",
+   "name": "+1–2 Maximum Evade Charges",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "boots"
+   ],
+   "description": "+1–2 Maximum Evade Charges"
+  },
+  {
+   "id": "s04_potioncharges",
+   "name": "+1–3 Potion Capacity",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "pants"
+   ],
+   "description": "+1–3 Potion Capacity"
+  },
+  {
+   "id": "s04_movement_speed",
+   "name": "+20–24% Movement Speed",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "boots",
+    "amulet"
+   ],
+   "description": "+20–24% Movement Speed"
+  },
+  {
+   "id": "s04_luckjewelry",
+   "name": "+4.0–5.0% Lucky Hit Chance",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "ring"
+   ],
+   "description": "+4.0–5.0% Lucky Hit Chance"
+  },
+  {
+   "id": "s04_liferegen_lesser",
+   "name": "+57–77 Life Regeneration",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "helm",
+    "chest",
+    "pants",
+    "boots"
+   ],
+   "description": "+57–77 Life Regeneration"
+  },
+  {
+   "id": "s04_luck",
+   "name": "+6.0–8.0% Lucky Hit Chance",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "helm",
+    "gloves",
+    "amulet"
+   ],
+   "description": "+6.0–8.0% Lucky Hit Chance"
+  },
+  {
    "id": "s04_healingpercent",
-   "name": "+#% Healing Received",
+   "name": "+7.0–11.0% Healing Received",
    "category": "utility",
    "classes": [],
    "slots": [
@@ -2900,11 +2950,24 @@
     "pants",
     "boots"
    ],
-   "description": "+#% Healing Received"
+   "description": "+7.0–11.0% Healing Received"
   },
   {
-   "id": "s04_luck",
-   "name": "+#% Lucky Hit Chance",
+   "id": "s04_liferegen",
+   "name": "+82–111 Life Regeneration",
+   "category": "utility",
+   "classes": [],
+   "slots": [
+    "offhand",
+    "gloves",
+    "amulet",
+    "ring"
+   ],
+   "description": "+82–111 Life Regeneration"
+  },
+  {
+   "id": "s04_cooldownreductioncdr",
+   "name": "5.0–8.0% Cooldown Reduction",
    "category": "utility",
    "classes": [],
    "slots": [
@@ -2914,28 +2977,31 @@
     "amulet",
     "ring"
    ],
-   "description": "+#% Lucky Hit Chance"
+   "description": "5.0–8.0% Cooldown Reduction"
   },
   {
-   "id": "s04_movement_speed",
-   "name": "+#% Movement Speed",
+   "id": "s04_cc_duration_reduction",
+   "name": "5.0–8.0% Impairment Reduction",
    "category": "utility",
    "classes": [],
    "slots": [
-    "boots",
-    "amulet"
+    "offhand",
+    "helm",
+    "chest",
+    "pants",
+    "boots"
    ],
-   "description": "+#% Movement Speed"
+   "description": "5.0–8.0% Impairment Reduction"
   },
   {
    "id": "x2_evade_attack_reset",
-   "name": "Attacks Reduce Evade's Cooldown by # |4Second:Seconds;",
+   "name": "Attacks Reduce Evade's Cooldown by 1.0–1.2 Seconds",
    "category": "utility",
    "classes": [],
    "slots": [
     "boots"
    ],
-   "description": "Attacks Reduce Evade's Cooldown by # |4Second:Seconds;"
+   "description": "Attacks Reduce Evade's Cooldown by 1.0–1.2 Seconds"
   },
   {
    "id": "s11_fortifygeneration",
@@ -2957,7 +3023,7 @@
     "pants",
     "boots"
    ],
-   "description": "+#% Fortify Generation"
+   "description": "+10.0–15.0% Fortify Generation"
   },
   {
    "id": "s11_barriergeneration",
@@ -2978,7 +3044,7 @@
     "pants",
     "boots"
    ],
-   "description": "+#% Barrier Generation"
+   "description": "+10.0–15.0% Barrier Generation"
   },
   {
    "id": "legendary_barb_102",
