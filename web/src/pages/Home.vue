@@ -17,6 +17,18 @@ const timers = computed(() => {
   ];
 });
 
+// 職業卡：點擊進暗金裝備頁並預選該職業；徽記為原創線條圖示（public/img/classes.svg）
+const classes = [
+  { id: "barbarian", label: "野蠻人", en: "Barbarian" },
+  { id: "druid", label: "德魯伊", en: "Druid" },
+  { id: "necromancer", label: "死靈法師", en: "Necromancer" },
+  { id: "rogue", label: "盜賊", en: "Rogue" },
+  { id: "sorcerer", label: "魔法師", en: "Sorcerer" },
+  { id: "spiritborn", label: "靈巫", en: "Spiritborn" },
+  { id: "paladin", label: "聖騎士", en: "Paladin" },
+  { id: "warlock", label: "術士", en: "Warlock" }
+];
+
 const databases = [
   { title: "暗金裝備", desc: "依職業、部位篩選，看完整特殊效果", to: "/uniques" },
   { title: "威能", desc: "傳奇威能效果與取得方式", to: "/legendaries" },
@@ -39,7 +51,7 @@ onUnmounted(() => clearInterval(timer));
   <main>
     <section class="hero">
       <h1 class="ornament">庇護之地資料站</h1>
-      <p class="muted">暗黑破壞神 4 繁體中文資料與工具</p>
+      <p class="tagline">暗黑破壞神 4 繁體中文資料與工具</p>
       <span class="season">S16 泰瑞爾之謀</span>
     </section>
 
@@ -61,6 +73,17 @@ onUnmounted(() => clearInterval(timer));
           <RouterLink v-if="d.to" :to="d.to" class="card"><h3>{{ d.title }}</h3><p>{{ d.desc }}</p></RouterLink>
           <div v-else class="card"><span class="tag">籌備中</span><h3>{{ d.title }}</h3><p>{{ d.desc }}</p></div>
         </template>
+      </div>
+    </section>
+
+    <section id="classes" class="section">
+      <h2>職業</h2>
+      <div class="grid classes">
+        <RouterLink v-for="c in classes" :key="c.id" :to="{ path: '/uniques', query: { cls: c.id } }" class="card class-card">
+          <svg class="emblem" aria-hidden="true"><use :href="`/img/classes.svg#${c.id}`" /></svg>
+          <h3>{{ c.label }}</h3>
+          <p class="en">{{ c.en }}</p>
+        </RouterLink>
       </div>
     </section>
 

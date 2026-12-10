@@ -37,10 +37,11 @@ const rarities = [
   { id: "mythic", label: "神話" }
 ];
 
+const route = useRoute();
 const rarity = ref("");
-const cls = ref("");
+const cls = ref(Object.hasOwn(classLabel, route.query.cls ?? "") ? route.query.cls ?? "" : "");  // 首頁職業卡連過來：/uniques?cls=barbarian
 const slot = ref("");
-const q = ref(useRoute().query.q ?? "");  // Boss 掉落頁連過來：/uniques?q=裝備名
+const q = ref(route.query.q ?? "");  // Boss 掉落頁連過來：/uniques?q=裝備名
 
 // classes 空陣列 = 全職業通用
 const tag = it => (it.rarity === "mythic" ? "神話・" : "") + (it.classes.length ? it.classes.map(c => classLabel[c]).join("、") : "通用");

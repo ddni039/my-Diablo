@@ -58,6 +58,8 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .hero::before { content: ""; position: absolute; inset: -32px 0 0; z-index: -1; background: url(/img/hero-bg.svg) center 75% / cover no-repeat;
   mask-image: radial-gradient(ellipse at center, #000 45%, transparent 75%); }
 .hero h1 { margin-bottom: 8px; }
+/* 副標題：宋體加寬字距，帶一點餘燼紅光（padding-left 抵銷最後一字的字距，保持置中） */
+.tagline { font-family: var(--font-title); font-weight: 600; font-size: 17px; letter-spacing: .3em; padding-left: .3em; color: #d8c49a; text-shadow: 0 0 12px rgb(179 38 30 / .7), 0 1px 2px #000; }
 .season { display: inline-block; padding: 4px 16px; color: var(--fg); border: 1px solid var(--border-gold); background: rgb(179 38 30 / .25); font-family: var(--font-title); letter-spacing: .08em; }
 
 .section { margin-top: 48px; }
@@ -90,6 +92,14 @@ a.card:hover::after { opacity: 1; }
 .card.r-legendary h3 { color: var(--rare-legendary); }
 .card.r-mythic h3 { color: var(--rare-mythic); }
 .card .tag { display: block; margin-bottom: 6px; font-size: 13px; color: var(--muted); }
+
+/* 首頁職業卡：徽記置中，滑過時徽記亮起 */
+.grid.classes { grid-template-columns: repeat(auto-fill, minmax(max(140px, calc((100% - 48px) / 4)), 1fr)); }  /* 每排最多 4 張、最窄 140px */
+.class-card { text-align: center; padding: 24px 12px 18px; }
+.class-card .emblem { width: 48px; height: 48px; color: var(--gold); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: color .2s, filter .2s; }
+.class-card h3 { margin: 10px 0 2px; }
+.class-card .en { margin: 0; font-family: var(--font-title); font-size: 12px; letter-spacing: .1em; color: var(--muted); }
+a.class-card:hover .emblem { color: var(--gold-hi); filter: drop-shadow(0 0 6px rgb(208 53 43 / .8)); }
 
 /* 倒數卡 */
 .timer .label { font-family: var(--font-title); color: var(--gold); }
