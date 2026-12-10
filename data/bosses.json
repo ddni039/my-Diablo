@@ -207,8 +207,7 @@
    "name": "Urivar",
    "tier": "initiate",
    "locations": [
-    "Urivar's Sanctum・Nahantu（bubaigei）",
-    "Fields of Judgement・Nahantu（op.gg）"
+    "Fields of Judgement・Nahantu"
    ],
    "key": "Lair Key ×1",
    "drops": [
@@ -240,7 +239,7 @@
     "https://timesaver.gg/blog/diablo-4-uber-boss-loot-table",
     "https://tools.infinitybuilds.gg/zh/database/boss-loot-tables"
    ],
-   "note": "infinitybuilds 標示入口在 Kichuk 傳送點附近（Nahantu）；地城名稱兩來源不一致，待遊戲內確認。"
+   "note": "入口在 Kichuk 傳送點附近。"
   },
   {
    "id": "duriel",
