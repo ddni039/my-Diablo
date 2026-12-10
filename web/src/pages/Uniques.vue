@@ -83,6 +83,7 @@ const results = computed(() => {
     <div class="grid">
       <article v-for="it in results" :key="it.id" :class="['card', `r-${it.rarity}`]">
         <span class="tag">{{ tag(it) }}</span>
+        <img v-if="it.icon" :src="it.icon" alt="" class="icon" loading="lazy" width="64" height="64">
         <h3>{{ it.name }}</h3>
         <p v-if="it.name_en && it.name_en !== it.name" class="en">{{ it.name_en }}</p>
         <p class="desc">{{ it.description }}</p>

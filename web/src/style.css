@@ -103,7 +103,8 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .source { font-size: 13px; margin-top: 24px; }
 .filter-label { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--gold); }
 .filter-label + .chips { margin-top: 8px; }
-.card p.desc { white-space: pre-line; }
+.card p.desc { white-space: pre-line; clear: left; }
+.card .icon { float: left; width: 64px; height: 64px; object-fit: contain; margin: 0 12px 8px 0; }
 .card p.slots { margin-top: 10px; font-size: 13px; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

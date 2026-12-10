@@ -17,7 +17,10 @@ $Folders = @(
   "base/meta/Item", "base/meta/ItemType", "base/meta/Affix", "base/meta/Aspect",
   "base/meta/PlayerClass", "base/meta/Season", "base/meta/Power", "base/meta/SetItemBonus",
   "base/meta/Encounter", "base/meta/GameBalance", "base/meta/ParagonGlyph", "base/meta/ParagonGlyphAffix",
-  "zhTW_Text/meta/StringList", "enUS_Text/meta/StringList"
+  "zhTW_Text/meta/StringList", "enUS_Text/meta/StringList",
+  # 暗金裝備圖示：物品圖示合集貼圖（d4data 對照出的 23 張，含 payload 像素資料）
+  "**/Texture/2DInventory_Items_*.tex", "**/Texture/2DInventory_S10_ChaosArmor.tex", "**/Texture/2DInventory_WitchPowers.tex",
+  "**/Texture/2DInventory_Bundle_GrabBag_Uniques.tex", "**/Texture/2DInventory_Bundle_HArmor_sor_uniq96.tex"
 )
 
 function Step($msg) { Write-Host "`n== $msg" -ForegroundColor Yellow }
