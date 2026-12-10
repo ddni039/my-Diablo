@@ -4,7 +4,7 @@
 :root {
   --bg: #0d0b0a; --card: #17120f; --card-hi: #1f1813;
   --fg: #e8dcc4; --muted: #a89a85; --gold: #c9a25a; --gold-hi: #e2c07c;
-  --blood: #b3261e; --blood-hi: #d0352b;
+  --blood: #b3261e; --blood-hi: #d0352b; --blood-text: #e8665b; /* 紅色文字專用，卡片底對比 5.7:1 */
   --border: #3a2c1f; --border-gold: rgb(201 162 90 / .35);
   --rare-unique: #d4a04c; --rare-legendary: #e8892e; --rare-mythic: #b48ae6;
   --font-title: "Cinzel", "Noto Serif TC", "Songti TC", serif;
@@ -14,9 +14,11 @@
 body {
   margin: 0; min-height: 100dvh;
   font-family: var(--font-body); font-size: 16px; line-height: 1.7; color: var(--fg);
-  /* 淡淡的石紋：上方血色光暈、下方暗金光暈、細斜紋 */
+  /* 淡淡的石紋：四周暗角、石材顆粒、上方血色光暈、下方暗金光暈、細斜紋 */
   background-color: var(--bg);
   background-image:
+    radial-gradient(ellipse at 50% 40%, transparent 55%, rgb(0 0 0 / .45)),
+    url(/img/grain.svg),
     radial-gradient(ellipse at 50% -10%, rgb(179 38 30 / .18), transparent 60%),
     radial-gradient(ellipse at 50% 120%, rgb(201 162 90 / .06), transparent 60%),
     repeating-linear-gradient(45deg, rgb(255 255 255 / .012) 0 2px, transparent 2px 6px);
@@ -33,6 +35,8 @@ a { color: var(--gold); }
 a:hover { color: var(--gold-hi); }
 :focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; border-radius: 2px; }
 .muted { color: var(--muted); }
+::selection { background: rgb(179 38 30 / .6); color: var(--fg); }
+html { scrollbar-color: #5a4430 var(--bg); color-scheme: dark; }
 
 /* 頂部選單 */
 .topbar { border-bottom: 1px solid var(--border); background: rgb(13 11 10 / .85); }
@@ -57,12 +61,29 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .season { display: inline-block; padding: 4px 16px; color: var(--fg); border: 1px solid var(--border-gold); background: rgb(179 38 30 / .25); font-family: var(--font-title); letter-spacing: .08em; }
 
 .section { margin-top: 48px; }
+/* 區塊標題：菱形符文＋往右淡出的金線 */
+.section > h2 { display: flex; align-items: center; gap: 12px; }
+.section > h2::before { content: ""; width: 8px; height: 8px; flex: none; transform: rotate(45deg); background: var(--blood-hi); box-shadow: 0 0 8px rgb(208 53 43 / .7); }
+.section > h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--border-gold), transparent); }
 .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 
-/* 卡片：暗褐石＋內側暗金細框，滑過發出微光 */
-.card { position: relative; display: block; padding: 20px; color: var(--fg); text-decoration: none; background: linear-gradient(180deg, var(--card-hi), var(--card)); border: 1px solid var(--border); transition: border-color .2s, box-shadow .2s; }
+/* 卡片：暗褐石＋內側暗金細框＋四角護角（仿遊戲物品說明框），頂端依稀有度發光，可點的滑過浮起 */
+.card { --glow: transparent; position: relative; display: block; padding: 20px; color: var(--fg); text-decoration: none;
+  background: radial-gradient(ellipse 80% 60px at 50% 0, var(--glow), transparent), linear-gradient(180deg, var(--card-hi), var(--card));
+  border: 1px solid var(--border); box-shadow: inset 0 1px 0 rgb(255 255 255 / .03), 0 2px 8px rgb(0 0 0 / .4); transition: border-color .2s, box-shadow .2s, transform .2s; }
 .card::before { content: ""; position: absolute; inset: 4px; border: 1px solid var(--border-gold); pointer-events: none; }
-a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / .18); color: var(--fg); }
+.card::after { content: ""; position: absolute; inset: 2px; pointer-events: none; --c: var(--gold);
+  background:
+    linear-gradient(var(--c), var(--c)) top left / 12px 2px, linear-gradient(var(--c), var(--c)) top left / 2px 12px,
+    linear-gradient(var(--c), var(--c)) top right / 12px 2px, linear-gradient(var(--c), var(--c)) top right / 2px 12px,
+    linear-gradient(var(--c), var(--c)) bottom left / 12px 2px, linear-gradient(var(--c), var(--c)) bottom left / 2px 12px,
+    linear-gradient(var(--c), var(--c)) bottom right / 12px 2px, linear-gradient(var(--c), var(--c)) bottom right / 2px 12px;
+  background-repeat: no-repeat; opacity: .6; transition: opacity .2s; }
+a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / .18), 0 6px 16px rgb(0 0 0 / .5); color: var(--fg); transform: translateY(-2px); }
+a.card:hover::after { opacity: 1; }
+.card.r-unique { --glow: rgb(212 160 76 / .14); }
+.card.r-legendary { --glow: rgb(232 137 46 / .14); }
+.card.r-mythic { --glow: rgb(180 138 230 / .18); }
 /* 卡片文字層級：標題（依稀有度上色）> 說明 fg > 標籤、英文名、部位 muted */
 .card p { margin: 0; color: var(--fg); font-size: 15px; }
 .card.r-unique h3 { color: var(--rare-unique); }
@@ -88,8 +109,11 @@ label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; c
 input, textarea { width: 100%; padding: 10px 12px; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 2px; }
 input::placeholder, textarea::placeholder { color: #7a6e5f; }
 input:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgb(201 162 90 / .2); }
-button { min-height: 44px; padding: 10px 28px; font: inherit; font-weight: 600; color: var(--fg); background: var(--blood); border: 1px solid var(--gold); border-radius: 2px; cursor: pointer; transition: background-color .2s, box-shadow .2s; }
-button:hover { background: var(--blood-hi); box-shadow: 0 0 16px rgb(179 38 30 / .5); }
+/* 按鈕：石板浮雕（上緣受光、下緣陰影） */
+button { min-height: 44px; padding: 10px 28px; font: inherit; font-weight: 600; color: var(--fg); background: linear-gradient(180deg, var(--blood-hi), var(--blood)); border: 1px solid var(--gold); border-radius: 2px; cursor: pointer;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), inset 0 -2px 0 rgb(0 0 0 / .35); transition: background-color .2s, box-shadow .2s; }
+button:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), inset 0 -2px 0 rgb(0 0 0 / .35), 0 0 16px rgb(179 38 30 / .5); }
+button:active { box-shadow: inset 0 2px 4px rgb(0 0 0 / .5); }
 button:disabled { opacity: .5; cursor: not-allowed; }
 #status { margin-left: 12px; font-size: 14px; color: var(--muted); }
 
@@ -100,9 +124,11 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 /* 傳奇威能查詢 */
 .notice { padding: 10px 14px; border-left: 3px solid var(--blood); background: rgb(179 38 30 / .12); font-size: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
-.chip { min-height: 40px; padding: 6px 14px; font-weight: 400; color: var(--muted); background: var(--card); border-color: var(--border); }
-.chip:hover { color: var(--fg); background: var(--card-hi); box-shadow: none; }
-.chip[aria-pressed="true"] { color: var(--fg); background: rgb(179 38 30 / .35); border-color: var(--gold); }
+.chip { min-height: 40px; padding: 6px 14px; font-weight: 400; color: var(--muted); background: linear-gradient(180deg, var(--card-hi), var(--card)); border-color: var(--border);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .04), inset 0 -2px 0 rgb(0 0 0 / .3); }
+.chip:hover { color: var(--fg); border-color: var(--border-gold); box-shadow: inset 0 1px 0 rgb(255 255 255 / .04), inset 0 -2px 0 rgb(0 0 0 / .3); }
+.chip[aria-pressed="true"] { color: var(--fg); background: linear-gradient(180deg, rgb(208 53 43 / .45), rgb(179 38 30 / .3)); border-color: var(--gold); box-shadow: inset 0 2px 4px rgb(0 0 0 / .4), 0 0 10px rgb(179 38 30 / .35); }
+.chip:disabled:hover { color: var(--muted); border-color: var(--border); }
 .count { font-size: 14px; margin-bottom: 12px; }
 .card h3 { overflow-wrap: anywhere; }
 .card .en { font-size: 13px; margin-bottom: 6px; color: var(--muted); }

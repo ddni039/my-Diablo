@@ -94,7 +94,7 @@ const host = url => new URL(url).hostname.replace(/^www\./, "");
 .boss dt { color: var(--muted); }
 .boss dd { margin: 0; }
 .loc { display: block; }
-.warn { color: var(--blood-hi); font-size: 13px; }
+.warn { color: var(--blood-text); font-size: 13px; }
 .drops { list-style: none; padding: 0; margin: 8px 0 0; columns: 3 220px; column-gap: 24px; font-size: 14px; }
 .drops li { break-inside: avoid; padding: 2px 0; }
 .drops li.hit a { color: var(--gold-hi); font-weight: 600; }
