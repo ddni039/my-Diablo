@@ -1,4 +1,4 @@
-import { createApp } from "vue";
+import { createApp, nextTick } from "vue";
 import { createRouter, createWebHistory } from "vue-router";
 import App from "./App.vue";
 import Home from "./pages/Home.vue";
@@ -12,6 +12,7 @@ const router = createRouter({
     { path: "/uniques", component: () => import("./pages/Uniques.vue"), meta: { title: "暗金裝備｜My-Diablo" } },
     { path: "/legendaries", component: () => import("./pages/Legendaries.vue"), meta: { title: "傳奇威能｜My-Diablo" } },
     { path: "/affixes", component: () => import("./pages/Affixes.vue"), meta: { title: "赫拉迪姆詞綴｜My-Diablo" } },
+    { path: "/war-plans", component: () => import("./pages/WarPlans.vue"), meta: { title: "征戰計畫戰術模擬器｜My-Diablo" } },
     { path: "/bosses", component: () => import("./pages/Bosses.vue"), meta: { title: "Boss 掉落｜My-Diablo" } },
     { path: "/guestbook", component: () => import("./pages/Guestbook.vue"), meta: { title: "留言板｜My-Diablo" } },
     { path: "/about", component: () => import("./pages/About.vue"), meta: { title: "關於本站｜My-Diablo" } },
@@ -19,6 +20,10 @@ const router = createRouter({
   ],
   scrollBehavior: to => (to.hash ? { el: to.hash, behavior: "smooth" } : { top: 0 })
 });
-router.afterEach(to => { document.title = to.meta.title; });
+router.afterEach((to, from) => {
+  document.title = to.meta.title;
+  // 換頁後把焦點移到主要內容，螢幕閱讀器才知道換頁了；第一次載入不動
+  if (from.matched.length) nextTick(() => document.getElementById("main")?.focus({ preventScroll: true }));
+});
 
 createApp(App).use(router).mount("#app");

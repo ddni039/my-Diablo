@@ -36,6 +36,26 @@ export default {
       return Response.json({ visitors: row?.value ?? 0 });
     }
 
+    // 暗黑 4 最新消息：抓官方繁中新聞頁，取前 8 張卡片的圖、標題、連結
+    if (url.pathname === "/api/news") {
+      // ponytail: 直接解析官方頁面 HTML，官方改版就會抓不到（回空陣列），屆時改正規表示式
+      const res = await fetch("https://news.blizzard.com/zh-tw/diablo4", {
+        headers: { "User-Agent": "Mozilla/5.0" },
+        cf: { cacheTtl: 1800, cacheEverything: true }
+      });
+      const html = res.ok ? await res.text() : "";
+      const re = /class="news-card-link" href="([^"]+)"[\s\S]*?<blz-image slot="media"[^>]*?src="([^"]+)" alt="([^"]*)"/g;
+      const unescape = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+      const seen = new Set(), news = [];
+      for (const [, href, img, title] of html.matchAll(re)) {
+        if (seen.has(href)) continue;
+        seen.add(href);
+        news.push({ title: unescape(title), img, url: new URL(href, "https://news.blizzard.com").href });
+        if (news.length === 8) break;
+      }
+      return Response.json(news, { headers: { "Cache-Control": "public, max-age=1800" } });
+    }
+
     // 讀取留言
     if (url.pathname === "/api/messages" && request.method === "GET") {
       const { results } = await env.DB

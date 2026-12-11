@@ -2,10 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+TC:wght@600;700&display=swap');
 
 :root {
+  --live-h: 69px;  /* 合併後頁首高度：44px 按鈕 + 上下 12px + 1px 框線 */
   --bg: #0d0b0a; --card: #17120f; --card-hi: #1f1813;
   --fg: #e8dcc4; --muted: #a89a85; --gold: #c9a25a; --gold-hi: #e2c07c;
   --blood: #b3261e; --blood-hi: #d0352b; --blood-text: #e8665b; /* 紅色文字專用，卡片底對比 5.7:1 */
-  --border: #3a2c1f; --border-gold: rgb(201 162 90 / .35);
+  --border: #3a2c1f; --border-gold: rgb(201 162 90 / .35); --line: rgb(201 162 90 / .16);  /* 條目分隔線 */
   --rare-unique: #d4a04c; --rare-legendary: #e8892e; --rare-mythic: #b48ae6;
   --font-title: "Cinzel", "Noto Serif TC", "Songti TC", serif;
   --font-body: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
@@ -40,12 +41,129 @@ html { scrollbar-color: #5a4430 var(--bg); color-scheme: dark; }
 
 /* 頂部選單 */
 .topbar { border-bottom: 1px solid var(--border); background: rgb(13 11 10 / .85); }
-.topbar-inner { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
-.brand { font-family: "Cinzel", serif; font-weight: 700; font-size: 20px; letter-spacing: .12em; color: var(--gold); text-decoration: none; }
+.topbar-inner { max-width: 1400px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.brand { flex: none; font-family: "Noto Serif TC", serif; font-weight: 700; font-size: 22px; letter-spacing: .04em; color: var(--gold); text-decoration: none; }  /* Cinzel 沒有小寫，改用 Noto Serif TC */
 nav { display: flex; flex-wrap: wrap; gap: 4px; }
 nav a { padding: 8px 12px; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
 nav a:hover { color: var(--fg); }
 nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--blood); }
+
+/* 選單：品牌在左、選單鈕在右；展開後是蓋在頁面上的分組面板（不推擠內容） */
+.topbar { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(4px); }  /* 品牌・即時計時・選單合成一條置頂橫列 */
+.topbar-inner { justify-content: space-between; }
+.menu-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; font-weight: 600; color: var(--fg);
+  background: linear-gradient(180deg, var(--card-hi), var(--card)); border-color: var(--border-gold); }
+.menu-btn[aria-expanded="true"] { border-color: var(--gold); background: linear-gradient(180deg, rgb(208 53 43 / .45), rgb(179 38 30 / .3)); }
+.menu-panel { display: block; position: absolute; inset: 100% 0 auto; max-height: calc(100dvh - 70px); overflow-y: auto; overscroll-behavior: contain;
+  background: rgb(17 13 11); border-bottom: 1px solid var(--border-gold); box-shadow: 0 16px 32px rgb(0 0 0 / .6); }
+.menu-inner { max-width: 1400px; margin: 0 auto; padding: 20px; display: grid; gap: 8px 32px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.menu-group h2 { margin: 0 0 4px; font-size: 14px; letter-spacing: .1em; color: var(--muted); }
+.menu-group ul { margin: 0 0 12px; padding: 0; list-style: none; }
+.menu-group ul.cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }  /* 職業 8 個排兩欄，手機少捲一半 */
+.menu-panel a, .menu-panel .soon { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 8px; color: var(--fg); text-decoration: none; border-bottom: 0; border-left: 2px solid transparent; }
+.menu-panel a:hover { color: var(--gold-hi); background: rgb(201 162 90 / .08); }
+.menu-panel a[aria-current="page"] { color: var(--gold); border-left-color: var(--blood); }
+.menu-panel img { flex: none; }
+.menu-panel .soon { color: var(--muted); cursor: default; }
+.menu-panel .soon small { font-size: 13px; padding: 0 6px; border: 1px solid var(--border); }
+/* 選單背景：廢墟陷在大火裡。天空燒紅、兩層火牆在廢墟後被風吹向右、濃煙與火星斜飄；文字在最上層 */
+.menu-inner { position: relative; z-index: 1; }  /* 文字疊在燃燒廢墟上層 */
+.menu-panel a, .menu-panel .soon, .menu-group h2 { text-shadow: 0 1px 3px #000, 0 0 8px #000; }
+.menu-fire { position: absolute; inset: 0; z-index: 0; overflow: hidden; isolation: isolate; pointer-events: none;
+  background: linear-gradient(to top, rgb(255 90 0 / .35), rgb(179 38 30 / .18) 45%, transparent 80%); animation: glow 3s ease-in-out infinite alternate; }
+.menu-fire::after { content: ""; position: absolute; inset: 0; z-index: 2; background: url(/img/footer-bg.svg) center bottom / cover no-repeat; }
+.menu-fire .flames { position: absolute; left: -15%; right: -15%; bottom: 0; z-index: 1; transform-origin: 50% 100%; mix-blend-mode: screen;
+  background-repeat: repeat-x; background-position-y: 100%; animation: wind 2s ease-in-out infinite alternate, drift 7s linear infinite; }
+.menu-fire .back { height: 95%; opacity: .55; filter: blur(16px); background-size: 260px 100%; animation-duration: 3.2s, 11s;
+  background-image: radial-gradient(ellipse 75% 100% at 50% 100%, #ff7a18, #c2200f 45%, transparent 72%); }
+.menu-fire .mid { height: 70%; opacity: .8; filter: blur(10px); background-size: 170px 100%; animation-duration: 2.3s, 8s; animation-delay: -.8s, 0s;
+  background-image: radial-gradient(ellipse 80% 100% at 50% 100%, #ffb347, #ff5a00 35%, #b3261e 62%, transparent 75%); }
+.menu-fire .smoke { position: absolute; inset: 0; z-index: 1; opacity: .5; filter: blur(24px);
+  background: radial-gradient(30% 25% at 20% 30%, rgb(40 30 28 / .9), transparent), radial-gradient(35% 30% at 65% 20%, rgb(30 24 22 / .9), transparent),
+    radial-gradient(25% 20% at 90% 40%, rgb(45 34 30 / .8), transparent);
+  background-size: 120% 100%; animation: smoke 14s linear infinite; }
+.menu-fire .embers { position: absolute; inset: 0; z-index: 4;
+  background-image: radial-gradient(2px 2px at 10% 80%, #ffb347, transparent), radial-gradient(1.5px 1.5px at 35% 60%, #ff7a18, transparent),
+    radial-gradient(2.5px 2.5px at 62% 90%, #ffd27a, transparent), radial-gradient(1.5px 1.5px at 85% 70%, #ff5722, transparent),
+    radial-gradient(2px 2px at 50% 40%, #ffb347, transparent);
+  background-size: 300px 260px; animation: embers-wind 3.5s linear infinite; }
+@keyframes wind { 0% { transform: skewX(-12deg) scaleY(.92); } 50% { transform: skewX(-24deg) scaleY(1.1); } 100% { transform: skewX(-8deg) scaleY(1); } }
+@keyframes drift { from { background-position-x: 0; } to { background-position-x: 520px; } }
+@keyframes glow { from { opacity: .8; } to { opacity: 1; } }
+@keyframes smoke { from { background-position: 0 0; } to { background-position: 100vw -80px; } }
+@keyframes embers-wind { from { background-position: 0 0; } to { background-position: 300px -260px; } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* 即時資訊：固定在網站最上方的一行，窄螢幕可左右滑 */
+.live-bar { position: relative; flex: 1; min-width: 0; align-self: stretch; margin: -12px 0; font-size: 16px; }
+.live-inner { max-width: 1400px; height: 100%; margin: 0 auto; padding: 0; list-style: none; display: flex; align-items: center; justify-content: safe center; gap: 48px; overflow-x: auto; white-space: nowrap; }
+.live-inner li { display: flex; gap: 8px; }
+.live-name { color: var(--gold); font-family: var(--font-title); }
+.live-count { font-weight: 600; font-variant-numeric: tabular-nums; }
+.live-count.late { color: #ffe14d; }
+.live-count.soon { color: var(--blood-hi); }
+/* 流星雨背景，文字在上層 */
+.live-bar { overflow: hidden; }
+.live-inner { position: relative; z-index: 1; }
+.meteor { position: absolute; top: -8px; left: calc(var(--i) * 12.5% - 2%); width: 70px; height: 1px; background: linear-gradient(to right, #fff, rgb(255 225 150 / .5) 30%, transparent); border-radius: 1px; opacity: 0; pointer-events: none; animation: meteor calc(2.4s + var(--i) * .35s) linear calc(var(--i) * -.9s) infinite; }
+@keyframes meteor {
+  0% { opacity: 0; transform: rotate(-27deg) translateX(0); }
+  10% { opacity: .9; }
+  60%, 100% { opacity: 0; transform: rotate(-27deg) translateX(-160px); }
+}
+@media (prefers-reduced-motion: reduce) { .meteor { display: none; } }
+
+/* 全站左側欄（裝備搜尋），桌機跟著捲動固定在即時資訊下方，窄螢幕移到內容上方 */
+.layout { max-width: 1400px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 4px; }  /* 側欄縮 10px、欄距縮 20px，主內容共往左 30px */
+.layout > main { grid-column: 2; grid-row: 1; margin: 0; padding-inline: 0; min-width: 0; }
+.layout > main:focus { outline: none; }  /* 換頁時程式移過來的焦點不畫框 */
+.side { grid-column: 1; grid-row: 1; position: sticky; top: var(--live-h); align-self: start; max-height: calc(100dvh - var(--live-h)); overflow-y: auto; padding: 32px 0; min-height: calc(100dvh - var(--live-h)); isolation: isolate; }
+/* 側欄底部的火焰：兩層暖色光暈上下閃動，另一層火星往上飄；上方淡出不擋文字 */
+.side::before, .side::after { content: ""; position: absolute; inset: auto 0 0; z-index: -1; pointer-events: none; }
+.side::before { height: 55%;
+  background: radial-gradient(60% 45% at 50% 100%, rgb(255 201 77 / .45), transparent 70%),
+    radial-gradient(45% 70% at 25% 100%, rgb(255 110 20 / .4), transparent 70%),
+    radial-gradient(45% 80% at 75% 100%, rgb(255 61 0 / .35), transparent 70%),
+    radial-gradient(90% 100% at 50% 100%, rgb(179 38 30 / .45), transparent 75%);
+  filter: blur(10px); transform-origin: 50% 100%;
+  mask-image: linear-gradient(transparent, #000 60%), linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent); mask-composite: intersect; animation: flame 2.4s ease-in-out infinite alternate; }
+.side::after { height: 70%; opacity: .8;
+  background-image: radial-gradient(2px 2px at 20% 30%, #ffb347, transparent), radial-gradient(1.5px 1.5px at 60% 70%, #ff7a18, transparent),
+    radial-gradient(2px 2px at 85% 50%, #ffd27a, transparent), radial-gradient(1.5px 1.5px at 40% 90%, #ff5722, transparent);
+  background-size: 100% 220px; mask-image: linear-gradient(transparent, #000 40%, #000 80%, transparent); animation: embers 6s linear infinite; }
+@keyframes flame { 0% { transform: scaleY(1) scaleX(1); opacity: .85; } 50% { transform: scaleY(1.12) scaleX(.97); opacity: 1; } 100% { transform: scaleY(.95) scaleX(1.03); opacity: .9; } }
+@keyframes embers { from { background-position: 0 0; } to { background-position: 0 -220px; } }
+.side .section { margin-top: 0; }
+.side .hit-list { grid-template-columns: 1fr; }
+.side input[type="search"] { width: calc(100% - 50px); }  /* 側欄縮成 230px 後維持 180px 寬 */
+@media (max-width: 900px) { .side input[type="search"] { width: 100%; } }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .layout > main, .side { grid-column: 1; grid-row: auto; }
+  .side { position: relative; max-height: none; min-height: 0; padding-bottom: 32px; border-top: 1px solid var(--border); }
+  .side .examples { display: none; }
+  .live-inner { flex-wrap: wrap; justify-content: center; gap: 4px 20px; padding: 6px 0; }
+}
+
+@media (max-width: 1249px) {  /* 一列放不下（約需 1240px）：計時換到第二行 */
+  .live-bar { order: 3; flex-basis: 100%; margin: 0 0 -12px; border-top: 1px solid var(--border); }
+  :root { --live-h: 109px; }
+}
+
+/* 裝備搜尋：結果是精簡列表，點了到暗金頁看完整效果 */
+.examples { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.side .examples { row-gap: 3px; }  /* 側欄範例：行距再縮 3px */
+.side .examples .chip, .side .examples .chip:hover, .side .examples .chip:active { min-height: 0; padding: 2px 10px; font-size: 14px; }  /* 字比內文小 2px；手機版此區隱藏，不需 44px 觸控高度 */
+.hit-list { margin: 0 0 12px; padding: 0; list-style: none; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.hit { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "img name" "img meta"; column-gap: 12px; align-items: center; min-height: 56px; padding: 8px 12px;
+  text-decoration: none; color: var(--fg); border-bottom: 1px solid var(--line); transition: box-shadow .2s, background .2s; }
+.hit:hover { color: var(--fg); box-shadow: inset 2px 0 0 var(--gold); background: linear-gradient(90deg, rgb(201 162 90 / .08), transparent 70%); }
+.hit img { grid-area: img; object-fit: contain; }
+.hit-name { grid-area: name; font-family: var(--font-title); font-weight: 600; overflow-wrap: anywhere; }
+.hit.r-unique .hit-name { color: var(--rare-unique); }
+.hit.r-mythic .hit-name { color: var(--rare-mythic); }
+.hit-meta { grid-area: meta; font-size: 13px; color: var(--muted); }
+.more { display: inline-flex; align-items: center; min-height: 44px; }
 
 /* 標題兩側裝飾線 */
 .ornament { display: flex; align-items: center; gap: 16px; }
@@ -60,7 +178,7 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .hero h1 { margin-bottom: 8px; }
 /* 副標題：宋體加寬字距，帶一點餘燼紅光（padding-left 抵銷最後一字的字距，保持置中） */
 .tagline { font-family: var(--font-title); font-weight: 600; font-size: 17px; letter-spacing: .3em; padding-left: .3em; color: #d8c49a; text-shadow: 0 0 12px rgb(179 38 30 / .7), 0 1px 2px #000; }
-.season { display: inline-block; padding: 4px 16px; color: var(--fg); border: 1px solid var(--border-gold); background: rgb(179 38 30 / .25); font-family: var(--font-title); letter-spacing: .08em; }
+.season { display: inline-block; color: var(--fg); font-family: var(--font-title); letter-spacing: .08em; }
 
 .section { margin-top: 48px; }
 /* 區塊標題：菱形符文＋往右淡出的金線 */
@@ -69,23 +187,27 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--bloo
 .section > h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--border-gold), transparent); }
 .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 
-/* 卡片：暗褐石＋內側暗金細框＋四角護角（仿遊戲物品說明框），頂端依稀有度發光，可點的滑過浮起 */
-.card { --glow: transparent; position: relative; display: block; padding: 20px; color: var(--fg); text-decoration: none;
-  background: radial-gradient(ellipse 80% 60px at 50% 0, var(--glow), transparent), linear-gradient(180deg, var(--card-hi), var(--card));
-  border: 1px solid var(--border); box-shadow: inset 0 1px 0 rgb(255 255 255 / .03), 0 2px 8px rgb(0 0 0 / .4); transition: border-color .2s, box-shadow .2s, transform .2s; }
-.card::before { content: ""; position: absolute; inset: 4px; border: 1px solid var(--border-gold); pointer-events: none; }
-.card::after { content: ""; position: absolute; inset: 2px; pointer-events: none; --c: var(--gold);
-  background:
-    linear-gradient(var(--c), var(--c)) top left / 12px 2px, linear-gradient(var(--c), var(--c)) top left / 2px 12px,
-    linear-gradient(var(--c), var(--c)) top right / 12px 2px, linear-gradient(var(--c), var(--c)) top right / 2px 12px,
-    linear-gradient(var(--c), var(--c)) bottom left / 12px 2px, linear-gradient(var(--c), var(--c)) bottom left / 2px 12px,
-    linear-gradient(var(--c), var(--c)) bottom right / 12px 2px, linear-gradient(var(--c), var(--c)) bottom right / 2px 12px;
-  background-repeat: no-repeat; opacity: .6; transition: opacity .2s; }
-a.card:hover { border-color: var(--gold); box-shadow: 0 0 20px rgb(201 162 90 / .18), 0 6px 16px rgb(0 0 0 / .5); color: var(--fg); transform: translateY(-2px); }
-a.card:hover::after { opacity: 1; }
-.card.r-unique { --glow: rgb(212 160 76 / .14); }
-.card.r-legendary { --glow: rgb(232 137 46 / .14); }
-.card.r-mythic { --glow: rgb(180 138 230 / .18); }
+/* 條目（原卡片）：不加框與底色，條目間一條淡金細線；滑過時左側亮起稀有度色細邊、名稱泛光，像在遊戲裡指到一件裝備 */
+.card { --rc: var(--gold); position: relative; display: block; padding: 16px 12px 18px 16px; color: var(--fg); text-decoration: none;
+  border-bottom: 1px solid var(--line); transition: box-shadow .2s, background .2s; animation: rise .35s ease-out both; }
+.card.r-unique { --rc: var(--rare-unique); }
+.card.r-legendary { --rc: var(--rare-legendary); }
+.card.r-mythic { --rc: var(--rare-mythic); }
+.card:hover { box-shadow: inset 2px 0 0 var(--rc); background: linear-gradient(90deg, color-mix(in srgb, var(--rc) 9%, transparent), transparent 70%); color: var(--fg); }
+.card:hover h3 { text-shadow: 0 0 10px color-mix(in srgb, var(--rc) 70%, transparent); }
+/* 條目依序浮現（前 12 個錯開 40ms） */
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+.grid > :nth-child(2) { animation-delay: 40ms; }
+.grid > :nth-child(3) { animation-delay: 80ms; }
+.grid > :nth-child(4) { animation-delay: 120ms; }
+.grid > :nth-child(5) { animation-delay: 160ms; }
+.grid > :nth-child(6) { animation-delay: 200ms; }
+.grid > :nth-child(7) { animation-delay: 240ms; }
+.grid > :nth-child(8) { animation-delay: 280ms; }
+.grid > :nth-child(9) { animation-delay: 320ms; }
+.grid > :nth-child(10) { animation-delay: 360ms; }
+.grid > :nth-child(11) { animation-delay: 400ms; }
+.grid > :nth-child(12) { animation-delay: 440ms; }
 /* 卡片文字層級：標題（依稀有度上色）> 說明 fg > 標籤、英文名、部位 muted */
 .card p { margin: 0; color: var(--fg); font-size: 15px; }
 .card.r-unique h3 { color: var(--rare-unique); }
@@ -96,15 +218,10 @@ a.card:hover::after { opacity: 1; }
 /* 首頁職業卡：徽記置中，滑過時徽記亮起 */
 .grid.classes { grid-template-columns: repeat(auto-fill, minmax(max(140px, calc((100% - 48px) / 4)), 1fr)); }  /* 每排最多 4 張、最窄 140px */
 .class-card { text-align: center; padding: 24px 12px 18px; }
-.class-card .emblem { width: 48px; height: 48px; color: var(--gold); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: color .2s, filter .2s; }
+.class-card .emblem { width: 80px; height: 80px; filter: drop-shadow(0 2px 3px rgb(0 0 0 / .6)); transition: filter .2s; }
 .class-card h3 { margin: 10px 0 2px; }
-.class-card .en { margin: 0; font-family: var(--font-title); font-size: 12px; letter-spacing: .1em; color: var(--muted); }
-a.class-card:hover .emblem { color: var(--gold-hi); filter: drop-shadow(0 0 6px rgb(208 53 43 / .8)); }
-
-/* 倒數卡 */
-.timer .label { font-family: var(--font-title); color: var(--gold); }
-.timer .count { font-size: 36px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .04em; margin: 4px 0; }
-.timer .when { font-size: 14px; }
+.class-card .en { margin: 0; font-family: var(--font-title); font-size: 13px; letter-spacing: .1em; color: var(--muted); }
+a.class-card:hover .emblem { filter: brightness(1.15) drop-shadow(0 0 8px rgb(208 53 43 / .8)); }
 
 .site-footer { margin-top: 64px; padding: 24px 0 200px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; position: relative; isolation: isolate; }
 /* 原創廢墟剪影，貼齊頁面底部、往上淡出 */
@@ -113,12 +230,13 @@ a.class-card:hover .emblem { color: var(--gold-hi); filter: drop-shadow(0 0 6px 
 .visitors strong { color: var(--gold); font-variant-numeric: tabular-nums; }
 
 /* 留言板表單 */
-form { display: grid; gap: 16px; padding: 24px; margin-bottom: 32px; background: var(--card); border: 1px solid var(--border); }
+form { display: grid; gap: 20px; margin-bottom: 32px; }
 form p { margin: 0; }
 label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: var(--gold); }
-input, textarea { width: 100%; padding: 10px 12px; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 2px; }
+/* 輸入框只留底線，聚焦時底線轉金並泛光 */
+input, textarea { width: 100%; padding: 10px 2px; font: inherit; color: var(--fg); background: none; border: 0; border-bottom: 1px solid var(--border-gold); border-radius: 0; transition: border-color .2s, box-shadow .2s; }
 input::placeholder, textarea::placeholder { color: #7a6e5f; }
-input:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgb(201 162 90 / .2); }
+input:focus, textarea:focus { outline: none; border-bottom-color: var(--gold-hi); box-shadow: 0 1px 0 var(--gold-hi), 0 8px 12px -10px rgb(226 192 124 / .6); }
 /* 按鈕：石板浮雕（上緣受光、下緣陰影） */
 button { min-height: 44px; padding: 10px 28px; font: inherit; font-weight: 600; color: var(--fg); background: linear-gradient(180deg, var(--blood-hi), var(--blood)); border: 1px solid var(--gold); border-radius: 2px; cursor: pointer;
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), inset 0 -2px 0 rgb(0 0 0 / .35); transition: background-color .2s, box-shadow .2s; }
@@ -129,24 +247,133 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 
 /* 留言列表 */
 #list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
-#list li { padding: 16px 20px; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--blood); overflow-wrap: anywhere; }
+#list li { padding: 12px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 
 /* 傳奇威能查詢 */
-.notice { padding: 10px 14px; border-left: 3px solid var(--blood); background: rgb(179 38 30 / .12); font-size: 14px; }
+.notice { font-size: 14px; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
-.chip { min-height: 40px; padding: 6px 14px; font-weight: 400; color: var(--muted); background: linear-gradient(180deg, var(--card-hi), var(--card)); border-color: var(--border);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / .04), inset 0 -2px 0 rgb(0 0 0 / .3); }
-.chip:hover { color: var(--fg); border-color: var(--border-gold); box-shadow: inset 0 1px 0 rgb(255 255 255 / .04), inset 0 -2px 0 rgb(0 0 0 / .3); }
-.chip[aria-pressed="true"] { color: var(--fg); background: linear-gradient(180deg, rgb(208 53 43 / .45), rgb(179 38 30 / .3)); border-color: var(--gold); box-shadow: inset 0 2px 4px rgb(0 0 0 / .4), 0 0 10px rgb(179 38 30 / .35); }
-.chip:disabled:hover { color: var(--muted); border-color: var(--border); }
+.wp-presets > .muted { flex-basis: 100%; }
+.chip, .chip:hover, .chip:active { min-height: 44px; padding: 6px 10px; font-weight: 400; color: var(--muted); background: none; border: 0; box-shadow: none; transition: color .2s, text-shadow .2s; }
+.chip:hover, .chip[aria-pressed="true"] { color: var(--blood-hi); text-shadow: 0 0 2px rgb(208 53 43 / .9), 0 0 6px rgb(208 53 43 / .6); }  /* 小半徑才貼字形，太大會暈成方塊 */
+.chip[aria-pressed="true"] { font-weight: 600; }
+.chip:disabled:hover { color: var(--muted); text-shadow: none; }
 .count { font-size: 14px; margin-bottom: 12px; }
 .card h3 { overflow-wrap: anywhere; }
 .card .en { font-size: 13px; margin-bottom: 6px; color: var(--muted); }
 .source { font-size: 13px; margin-top: 24px; }
-.filter-label { margin: 16px 0 0; font-size: 14px; font-weight: 600; color: var(--gold); }
-.filter-label + .chips { margin-top: 8px; }
+.filter-label { display: inline-block; width: 4.5em; margin: 16px 0 0; vertical-align: middle; font-size: 14px; font-weight: 600; color: var(--gold); }
+.filter-label + .chips { display: inline-flex; width: calc(100% - 4.5em - 8px); margin: 16px 0 0; vertical-align: middle; }  /* 名稱與選項同一列 */
 .card p.desc { white-space: pre-line; clear: left; }
 .card .icon { float: left; width: 64px; height: 64px; object-fit: contain; margin: 0 12px 8px 0; }
 .card p.slots { margin-top: 10px; font-size: 13px; color: var(--muted); }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .card { animation: none; } .side::before, .side::after, .menu-fire, .menu-fire span { animation: none; } }
+
+/* 跳到主要內容：平常藏在畫面外，鍵盤 Tab 到時出現在左上角 */
+.skip-link { position: absolute; left: 12px; top: -100px; z-index: 100; padding: 10px 16px; background: var(--card); color: var(--gold); border: 1px solid var(--gold); }
+.skip-link:focus { top: 12px; }
+
+/* 回到頂端 */
+.to-top { position: fixed; right: 20px; bottom: 20px; z-index: 15; width: 48px; height: 48px; display: grid; place-items: center; padding: 0;
+  color: var(--gold); background: linear-gradient(180deg, var(--card-hi), var(--card)); border: 1px solid var(--border-gold); box-shadow: 0 6px 16px rgb(0 0 0 / .5); cursor: pointer; }
+.to-top:hover { border-color: var(--gold); }
+
+/* 首頁最新消息：圖在上、標題在下 */
+.card.news { padding: 0; overflow: hidden; }
+.card.news img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.card.news h3 { margin: 0; padding: 12px 16px 16px; font-size: 16px; line-height: 1.5; }
+
+/* 側欄工具連結 */
+.side .side-links { margin-top: 32px; }
+.side-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 征戰計畫戰術模擬器：外觀照暴雪官方遊戲介面截圖（深色金屬面板、四角星節點框、紅色投點連線） */
+.wp-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.wp-bar p { margin: 0; }
+.wp-bar button, .wp-bar button:hover, .wp-bar button:active { padding: 10px 4px; color: var(--gold-hi); background: none; border: 0; box-shadow: none; }
+.wp-sim .over { color: var(--blood-text); }
+.wp-board { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .wp-board { grid-template-columns: 1fr; } }
+
+.d4-panel { --metal: #3b3833; max-width: 700px; padding: 0 0 12px; color: #d8d2c6; font-family: var(--font-title);
+  background: #101011; border: 2px solid #2a2724; box-shadow: inset 0 0 0 1px #000, inset 0 0 0 3px var(--metal), 0 6px 24px rgb(0 0 0 / .6); }
+.wp-main { max-width: none; background: none; border: 0; box-shadow: none; }  /* 左欄不加外框 */
+/* 左欄：標題、分頁、樹狀圖同一欄，樹的寬度跟分頁列對齊 */
+.wp-main { display: grid; grid-template-columns: minmax(0, 1fr); padding: 12px; }
+.wp-main > .d4-head { display: contents; }
+.wp-main > .d4-tree, .wp-main > .d4-foot { margin: 12px 0 0 14px; }
+.wp-main .d4-tabs { justify-content: space-between; margin-left: 0; }
+.d4-title { display: flex; justify-content: space-between; margin: 0; padding: 10px 18px; font-size: 18px; letter-spacing: .06em; color: #e9e3d6;
+  background: linear-gradient(180deg, #2a2523, #161413); border-bottom: 1px solid #000; box-shadow: 0 1px 0 var(--metal); }
+.d4-title span { color: #a89a85; }
+.d4-head { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; margin: 12px; }
+.d4-lv { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; }
+.d4-lv-name { grid-column: 1 / -1; font-size: 18px; color: #ece6da; }
+
+/* 樹：節點尺寸用容器寬度（cqw）等比縮放，手機上整棵樹一起縮 */
+.d4-tree { position: relative; container-type: inline-size; aspect-ratio: 660 / 640; margin: 0 12px; overflow: visible; }
+.d4-tree svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.d4-tree .edge { stroke: #070707; stroke-width: 11; }
+.d4-tree .fill { stroke: #34312d; stroke-width: 6; }
+.d4-tree .on .fill { stroke: #9e1218; }
+.d4-hub { position: absolute; width: 2.4cqw; height: 2.4cqw; transform: translate(-50%, -50%) rotate(45deg); background: #4a4642; border: 1px solid #000; }
+.d4-hub.on { background: #d0242a; box-shadow: 0 0 1.2cqw rgb(220 40 40 / .8); }
+.d4-core { position: absolute; width: 9cqw; height: 9cqw; transform: translate(-50%, -50%) rotate(45deg);
+  background: linear-gradient(135deg, #d9dbdc, #6b6e70 45%, #2b2c2d); border: .6cqw solid #1b1b1b; outline: .3cqw solid #77797a; box-shadow: 0 0 2cqw #000; }
+.d4-core i { position: absolute; inset: 26%; background: linear-gradient(135deg, #9aa3a6, #3a3f41); border: .3cqw solid #1b1b1b; }
+
+.d4-n, .d4-n:hover, .d4-n:active { position: absolute; width: 10cqw; height: 10cqw; min-height: 0; padding: 0; transform: translate(-50%, -50%); background: none; border: 0; box-shadow: none; }
+.d4-n::before, .d4-n::after { content: ""; position: absolute; inset: 9%; background: linear-gradient(135deg, #5b5853, #1d1c1a 55%, #0c0c0b); border: 1px solid #000; }
+.d4-n::before { transform: rotate(45deg); }    /* 兩個方塊疊成八角星外框 */
+.d4-n::after { inset: 16%; }
+.d4-n.on::before { background: linear-gradient(135deg, #ff4a3d, #a3121a 50%, #4a0508); box-shadow: 0 0 1.6cqw rgb(220 40 40 / .7); }
+.d4-n img { position: absolute; z-index: 1; inset: 20%; width: 60%; height: 60%; border-radius: 50%; box-shadow: 0 0 0 .5cqw #0b0b0b; filter: hue-rotate(var(--hue, 0deg)) brightness(.5) saturate(.6); transition: filter .15s; }
+.d4-n:hover img, .d4-n:focus-visible img { filter: hue-rotate(var(--hue, 0deg)) brightness(.85); }
+.d4-n.on img { filter: hue-rotate(var(--hue, 0deg)) saturate(1.3); }
+.d4-n.dim img { filter: brightness(.3) grayscale(.8); }
+.d4-tip img[style], .wp-order img[style] { filter: hue-rotate(var(--hue)); }
+.d4-n:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+.d4-n .lv { position: absolute; z-index: 2; right: -32%; bottom: -12%; padding: 0 .6cqw; font: 600 max(12px, 2.8cqw) var(--font-title); color: #f2ede4; background: rgb(0 0 0 / .7); }
+
+/* 提示框：照遊戲內樣式，圖示壓在上緣、標題下有分隔線、數值金色 */
+.d4-tip { position: absolute; z-index: 5; width: min(300px, 70cqw); padding: 30px 18px 0; text-align: center; transform: translate(var(--tx), 2.2em); pointer-events: none;
+  font-family: var(--font-body); background: linear-gradient(180deg, #1d1b1a, #121110); border: 1px solid #000; box-shadow: inset 0 0 0 2px #3b3833, 0 8px 24px rgb(0 0 0 / .8); }
+.d4-tip.up { transform: translate(var(--tx), calc(-100% - 2.2em)); }
+.d4-tip > img { position: absolute; top: -22px; left: 50%; width: 44px; height: 44px; transform: translateX(-50%); border-radius: 50%; box-shadow: 0 0 0 3px #0b0b0b, 0 0 0 5px #5a1a14; }
+.d4-tip h4 { margin: 0 0 10px; padding-bottom: 10px; font: 600 19px var(--font-title); color: #f1ece2; border-bottom: 1px solid #3b3833; }
+.d4-tip p { margin: 0 0 10px; font-size: 14px; line-height: 1.6; text-align: left; color: #c9c1b3; }
+.d4-tip p::before { content: "◆ "; font-size: 9px; color: #8a8378; vertical-align: 2px; }
+.d4-tip b { color: #e0b552; font-weight: 600; }
+.d4-tip .d4-lock { color: var(--blood-text); }
+.d4-tip .d4-tip-foot { margin: 0 -18px; padding: 8px 18px; font-size: 13px; color: #a89a85; background: #0c0c0c; border-top: 1px solid #000; }
+.d4-tip .d4-tip-foot::before { content: none; }
+.d4-foot { margin: 12px 12px 0; padding: 10px; font: 15px var(--font-body); text-align: center; color: #bdb5a6; }
+
+.wp-order, .wp-order .d4-title { background: transparent; }  /* 右欄透明，透出頁面背景 */
+.wp-order ol { margin: 0; padding: 4px 12px; list-style: none; font-family: var(--font-body); }
+.wp-order li { display: flex; align-items: center; gap: 8px; border-top: 1px solid #222; }
+.wp-order li:first-child { border-top: 0; }
+.wp-order li img { border-radius: 50%; }
+.wp-fx-title { margin-top: 12px !important; border-top: 1px solid #000; }
+.wp-order .wp-fx { margin: 0; padding: 6px 18px 12px 34px; font: 14px/1.6 var(--font-body); color: #c9c1b3; }
+.wp-order .wp-fx li { display: list-item; padding: 4px 0; border: 0; }
+.wp-fx b { color: #e0b552; font-weight: 600; }
+.wp-order .idx { width: 1.2em; color: #8a8378; }
+.wp-order .what { flex: 1; }
+.wp-order .muted, .wp-order .over { margin: 12px; font-family: var(--font-body); }
+.wp-order .mini, .wp-order .mini:hover { width: 36px; min-height: 44px; padding: 0; color: #8a8378; background: none; border: 0; box-shadow: none; }
+.wp-order .mini:hover { color: var(--blood-hi); }
+
+/* 分頁列：照官方介面，方形金屬框，選取時紅底 */
+.d4-tabs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 2px; margin-left: -4px; }
+.d4-tabs button, .d4-tabs button:hover, .d4-tabs button:active { display: grid; place-items: center; width: 46px; height: 48px; min-height: 0; padding: 0; background: none; border: 0; box-shadow: none; }
+.d4-tabs img { width: 42px; height: 42px; opacity: .55; transition: opacity .15s; }
+.d4-tabs button:hover img { opacity: .85; }
+.d4-tabs button[aria-selected="true"] img { opacity: 1; filter: drop-shadow(0 0 6px rgb(220 40 40 / .8)); }
+
+/* 活動樹：綠灰色調背景，根節點 */
+.d4-root { position: absolute; width: 11cqw; height: 11cqw; transform: translate(-50%, -50%); }
+.d4-root::before { content: ""; position: absolute; inset: 6%; transform: rotate(45deg); background: linear-gradient(135deg, #8d8f90, #2b2c2d); border: .4cqw solid #a3121a; box-shadow: 0 0 1.4cqw rgb(200 30 30 / .6); }
+.d4-root img { position: absolute; inset: 20%; width: 60%; height: 60%; }
+
+.wp-order .mini.wide { width: auto; padding: 0 8px; margin-left: 8px; color: var(--gold-hi); }

@@ -15,7 +15,7 @@ watchEffect(() => { if (c.value) document.title = `${c.value.label}｜My-Diablo`
   <NotFound v-if="!c" />
   <main v-else class="class-page">
     <header class="class-head">
-      <svg class="emblem" aria-hidden="true"><use :href="`/img/classes.svg#${id}`" /></svg>
+      <img class="emblem" :src="`/img/classes/${id}.svg`" alt="" width="64" height="64">
       <div>
         <h1>{{ c.label }}</h1>
         <p class="en">{{ c.en }}</p>
@@ -60,13 +60,13 @@ watchEffect(() => { if (c.value) document.title = `${c.value.label}｜My-Diablo`
 .class-head { display: flex; align-items: center; gap: 16px; }
 .class-head h1 { margin: 0; }
 .class-head .en { margin: 0; color: var(--muted); letter-spacing: .15em; }
-.emblem { width: 72px; height: 72px; flex: none; color: var(--gold); }
-.intro .tag { font-size: 12px; color: var(--muted); border: 1px solid var(--border); padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
+.emblem { width: 80px; height: 80px; flex: none; filter: drop-shadow(0 0 10px rgb(179 38 30 / .45)); }
+.intro .tag { font-size: 13px; color: var(--muted); margin-left: 4px; white-space: nowrap; }
 .intro { font-size: 17px; line-height: 1.8; max-width: 70ch; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0 0 8px; }
 .facts dt { color: var(--muted); }
-.facts dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.pill { border: 1px solid var(--border); padding: 2px 8px; font-size: 14px; }
+.facts dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }  /* 無框文字靠間距分隔 */
+.pill { font-size: 14px; }
 .mech { margin-bottom: 16px; }
 .mech h3 { margin-top: 0; }
 .options { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }

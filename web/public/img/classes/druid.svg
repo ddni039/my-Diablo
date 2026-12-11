@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <!-- 原創職業徽記（druid）：盾徽框 + 金屬漸層主體 -->
+ <defs>
+  <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="46"><stop offset="0" stop-color="#f6e2a8"/><stop offset=".45" stop-color="#c9a25a"/><stop offset="1" stop-color="#6e4b20"/></linearGradient>
+  <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c07c"/><stop offset=".5" stop-color="#7a5a2a"/><stop offset="1" stop-color="#c9a25a"/></linearGradient>
+  <radialGradient id="g" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#5c1712"/><stop offset=".6" stop-color="#261009"/><stop offset="1" stop-color="#120b08"/></radialGradient>
+  <g id="s" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7 Q9 23 17 39 Q13 23 17 7 Z"/><path d="M23 5 Q17 23 25 41 Q21 23 25 5 Z"/><path d="M31 7 Q25 23 33 39 Q29 23 33 7 Z"/>
+  <path d="M34 24 Q44 18 43 31 Q36 33 34 24 Z"/></g>
+ </defs>
+ <path d="M32 2 L58 9 V30 Q58 50 32 62 Q6 50 6 30 V9 Z" fill="url(#g)" stroke="url(#f)" stroke-width="2"/>
+ <path d="M32 6 L54 12 V30 Q54 47 32 58 Q10 47 10 30 V12 Z" fill="none" stroke="#6e4b20" stroke-width=".8"/>
+ <circle cx="10" cy="11" r="1.3" fill="#c9a25a"/><circle cx="54" cy="11" r="1.3" fill="#c9a25a"/>
+ <g transform="translate(14 13) scale(.75)">
+  <use href="#s" fill="#140b07" stroke="#140b07" stroke-width="5"/>
+  <use href="#s" fill="url(#m)" stroke="url(#m)" stroke-width="2.4"/>
+  <g fill="#1d0f09" stroke="#1d0f09" stroke-width="1.6" stroke-linecap="round"><path fill="none" d="M35 25 L41 30"/></g>
+ </g>
+</svg>

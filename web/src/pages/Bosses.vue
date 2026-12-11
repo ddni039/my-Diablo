@@ -98,7 +98,7 @@ const host = url => new URL(url).hostname.replace(/^www\./, "");
 .drops { list-style: none; padding: 0; margin: 8px 0 0; columns: 3 220px; column-gap: 24px; font-size: 14px; }
 .drops li { break-inside: avoid; padding: 2px 0; }
 .drops li.hit a { color: var(--gold-hi); font-weight: 600; }
-.drops .muted { font-size: 12px; margin-left: 4px; }
+.drops .muted { font-size: 13px; margin-left: 4px; }
 .shared { margin-top: 32px; display: grid; gap: 16px; }
 .shared h2 { margin: 0; }
 </style>
