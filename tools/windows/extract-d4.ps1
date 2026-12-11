@@ -77,7 +77,8 @@ try {
 
   # 4. 先存完整檔案清單（抽錯資料夾時，靠它找出正確路徑），再抽指定資料夾
   Step "3/5 讀取遊戲檔案清單"
-  & $Cli --archive $Game --path "*" --dry-run --quiet 2>$null | Out-File (Join-Path $Out "file-list.txt") -Encoding utf8
+  # v0.9.0 起要寫子命令 export；--output 必填（dry-run 不會寫入，只是滿足參數檢查）
+  & $Cli export --archive $Game --path "*" --output $Out --dry-run --quiet 2>$null | Out-File (Join-Path $Out "file-list.txt") -Encoding utf8
   if ($LASTEXITCODE -ne 0) { Fail "讀取遊戲檔案清單失敗（代碼 $LASTEXITCODE）。" }
   Write-Host "清單共 $((Get-Content (Join-Path $Out 'file-list.txt')).Count) 行"
 
@@ -87,7 +88,7 @@ try {
     Write-Host "  $f"
     # 用「抽之前/之後的檔案總數差」計數，不依賴輸出資料夾的命名方式
     $before = @(Get-ChildItem (Join-Path $Out "files") -Recurse -File -ErrorAction SilentlyContinue).Count
-    & $Cli --archive $Game --path $f --output (Join-Path $Out "files") --quiet
+    & $Cli export --archive $Game --path $f --output (Join-Path $Out "files") --quiet
     $after = @(Get-ChildItem (Join-Path $Out "files") -Recurse -File -ErrorAction SilentlyContinue).Count
     $report += "$f`t$($after - $before)"
   }
