@@ -22,7 +22,7 @@ const goBack = () => (history.length > 1 ? router.back() : router.push("/"));
 </template>
 
 <style scoped>
-.not-found { max-width: 520px; margin-inline: auto; text-align: center; padding-top: 72px; position: relative; isolation: isolate; }
+.not-found { max-width: 520px; margin-inline: auto; text-align: center; padding-top: 72px; position: relative; isolation: isolate; overflow-x: clip; }
 /* 404：燒紅的鑄字，背後一團餘燼光（數字是大字，對比門檻 3:1） */
 .not-found::before { content: ""; position: absolute; inset: 0 -20% auto; height: 300px; z-index: -1; pointer-events: none;
   background: radial-gradient(45% 50% at 50% 45%, color-mix(in srgb, var(--blood-hi) 22%, transparent), transparent 70%); }

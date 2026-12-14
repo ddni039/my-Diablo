@@ -86,7 +86,7 @@ onMounted(async () => {
     return;
   }
   if (unmounted || !widget.value) { return; }
-  widgetId = window.turnstile.render(widget.value, { sitekey: SITE_KEY });
+  widgetId = window.turnstile.render(widget.value, { sitekey: SITE_KEY, theme: "dark" });
 });
 onUnmounted(() => { unmounted = true; if (widgetId !== undefined) { window.turnstile?.remove(widgetId); } });
 </script>
@@ -96,8 +96,8 @@ onUnmounted(() => { unmounted = true; if (widgetId !== undefined) { window.turns
     <h1>留言板</h1>
 
     <form @submit.prevent="submit">
-      <p><label for="name">名字</label><input id="name" v-model="name" placeholder="例如：小明" maxlength="30" required></p>
-      <p><label for="body">留言</label><textarea id="body" v-model="body" placeholder="想說的話（最多 500 字）" maxlength="500" rows="4" required></textarea></p>
+      <p><label for="name">名字</label><input id="name" v-model="name" autocomplete="nickname" placeholder="例如：小明" maxlength="30" required></p>
+      <p><label for="body">留言</label><textarea id="body" v-model="body" autocomplete="off" placeholder="想說的話（最多 500 字）" maxlength="500" rows="4" required></textarea></p>
       <div ref="widget"></div>
       <p><button :disabled="sending">送出</button> <span id="status" aria-live="polite">{{ status }}</span></p>
     </form>
