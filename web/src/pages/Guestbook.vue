@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from "vue";
 
-const SITE_KEY = "0x4AAAAAAGluoumjaX6NS02p";
+const SITE_KEY = "0x4AAAAAAGuw5LTmWvMbyIN2";
 const messages = ref([]);
 const name = ref("");
 const body = ref("");
