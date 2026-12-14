@@ -28,14 +28,15 @@ const nodes = [
 ];
 const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
 const live = g => nodes.some(n => n.group === g && pts.value[n.id]);
-const pct = ([x, y]) => ({ left: `${x / W * 100}%`, top: `${y / H * 100}%` });
+const SIZE = [W, H];
+const pos = ([x, y], [w, h]) => ({ left: `${x / w * 100}%`, top: `${y / h * 100}%` });
 
 // 提示框：文字照遊戲內說明翻譯（進階選項官方沒給百分比）
 const tip = ref(null);
 const tipText = n => n.req ? [`「${byId[n.req].label}」活動節點有更高機率變成「${n.label}」。`]
   : n.group === "act" ? [`提高「${n.label}」活動節點出現的機率 `, `${bonus(Math.max(pts.value[n.id] ?? 0, 1))}%`]
   : [`提高征戰計畫獎勵出現「${n.label}」的機率 `, `${bonus(Math.max(pts.value[n.id] ?? 0, 1))}%`];
-const tipStyle = n => ({ ...pct(n.at), "--tx": n.at[0] < W * .3 ? "-12%" : n.at[0] > W * .7 ? "-88%" : "-50%" });
+const tipStyle = (at, size) => ({ ...pos(at, size), "--tx": at[0] < size[0] * .3 ? "-12%" : at[0] > size[0] * .7 ? "-88%" : "-50%" });
 
 // ── 分頁 2–9：活動樹與泰瑞爾的恩澤，各自獨立配點
 const tab = ref(1);
@@ -54,7 +55,6 @@ function toggle(t, id) {
 }
 const can = (t, id) => canPick(sel.value[t.id], id, t.edges, t.root, lv.value[t.id]) && !exclusiveWith(t, sel.value[t.id], id);
 const isOn = (t, id) => (t.kind === "boons" ? boonPts.value[id] > 0 : sel.value[t.id].includes(id));
-const gpos = (t, [x, y]) => ({ left: `${x / t.size[0] * 100}%`, top: `${y / t.size[1] * 100}%` });
 const gat = (t, id) => (id === t.root ? t.rootAt : treeNode(t, id).at);
 const edgeOn = (t, e) => e.every(x => x === t.root || isOn(t, x));
 const boonCan = (t, x) => (boonPts.value[x.id] ?? 0) < x.max && boonSpent(boonPts.value) < boonBudget.value && boonReach(t, boonPts.value, x.id) && !boonFull(boonPts.value, x);
@@ -65,7 +65,7 @@ function nodeAdd(t, x) { if (t.kind === "boons") boonPts.value = boonAdd(t, boon
 function nodeRemove(t, x) { if (t.kind === "boons") boonPts.value = boonRemove(t, boonPts.value, x); else if (isOn(t, x.id)) toggle(t, x.id); }
 const gtip = ref(null);
 // 左欄標題列：目前分頁的名稱
-const head = computed(() => ({ name: tab.value === 1 ? "征戰計畫戰術" : cur.value.label }));
+const head = computed(() => (tab.value === 1 ? "征戰計畫戰術" : cur.value.label));
 // 活動樹推薦配點：照解鎖順序點；恩澤照順序給等級
 const treeNote = ref("");
 function useTreePreset(t, p) {
@@ -73,8 +73,7 @@ function useTreePreset(t, p) {
   else sel.value[t.id] = [...p.pick];
   treeNote.value = p.note;
 }
-const boonNodes = computed(() => trees.find(t => t.kind === "boons").paths.flatMap(p => p.nodes));
-const boonById = id => boonNodes.value.find(x => x.id === id);
+const boonById = Object.fromEntries(trees.find(t => t.kind === "boons").paths.flatMap(p => p.nodes).map(x => [x.id, x]));
 const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.value[k]));
 </script>
 
@@ -105,7 +104,7 @@ const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.
         <div class="d4-panel wp-main">
           <div class="d4-head">
             <div class="d4-lv">
-              <span class="d4-lv-name">{{ head.name }}</span>
+              <span class="d4-lv-name">{{ head }}</span>
               <div class="d4-tabs" role="tablist" aria-label="征戰計畫樹">
                 <button v-for="t in tabs" :key="t.tab" type="button" role="tab" :aria-selected="tab === t.tab" :title="t.label" @click="tab = t.tab; gtip = null; treeNote = ''">
                   <img :src="`/img/warplans/tab${t.tab}.webp`" :alt="t.label" width="32" height="32">
@@ -121,10 +120,10 @@ const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.
                 <line class="fill" :x1="e.a[0]" :y1="e.a[1]" :x2="e.b[0]" :y2="e.b[1]" />
               </g>
             </svg>
-            <span v-for="(h, g) in { act: TOP, rew: BOT }" :key="g" :class="['d4-hub', { on: live(g) }]" :style="pct(h)" aria-hidden="true"></span>
-            <span class="d4-core" :style="pct(CORE)" aria-hidden="true"><i></i></span>
+            <span v-for="(h, g) in { act: TOP, rew: BOT }" :key="g" :class="['d4-hub', { on: live(g) }]" :style="pos(h, SIZE)" aria-hidden="true"></span>
+            <span class="d4-core" :style="pos(CORE, SIZE)" aria-hidden="true"><i></i></span>
             <button v-for="n in nodes" :key="n.id" type="button"
-              :class="['d4-n', { on: pts[n.id], dim: locked(pts, n.id) }]" :style="pct(n.at)"
+              :class="['d4-n', { on: pts[n.id], dim: locked(pts, n.id) }]" :style="pos(n.at, SIZE)"
               :aria-label="`${n.label}，${pts[n.id] ?? 0}/${MAX} 點${locked(pts, n.id) ? `，需先在${byId[n.req].label}投點` : ''}。點擊加點，右鍵或 Delete 退點`"
               :aria-disabled="!canAdd(pts, n.id, budget)"
               @click="set(add(pts, n.id, budget))" @contextmenu.prevent="set(remove(pts, n.id))" @keydown.delete.prevent="set(remove(pts, n.id))"
@@ -132,7 +131,7 @@ const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.
               <img :src="`/img/warplans/${n.icon}.webp`" alt="" width="40" height="40">
               <span v-if="pts[n.id]" class="lv">{{ pts[n.id] }}/{{ MAX }}</span>
             </button>
-            <div v-if="tip" :class="['d4-tip', tip.at[1] > H / 2 ? 'up' : 'down']" :style="tipStyle(tip)" aria-hidden="true">
+            <div v-if="tip" :class="['d4-tip', tip.at[1] > H / 2 ? 'up' : 'down']" :style="tipStyle(tip.at, SIZE)" aria-hidden="true">
               <img :src="`/img/warplans/${tip.icon}.webp`" alt="" width="40" height="40">
               <h4>{{ tip.label }}</h4>
               <p v-if="locked(pts, tip.id)" class="d4-lock">需先在「{{ byId[tip.req].label }}」投 1 點</p>
@@ -151,16 +150,16 @@ const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.
                   <line class="fill" :x1="gat(cur, e[0])[0]" :y1="gat(cur, e[0])[1]" :x2="gat(cur, e[1])[0]" :y2="gat(cur, e[1])[1]" />
                 </g>
               </svg>
-              <span class="d4-root" :style="gpos(cur, cur.rootAt)" aria-hidden="true"><img :src="`/img/warplans/tab${cur.tab}.webp`" alt=""></span>
+              <span class="d4-root" :style="pos(cur.rootAt, cur.size)" aria-hidden="true"><img :src="`/img/warplans/tab${cur.tab}.webp`" alt=""></span>
               <button v-for="x in cur.nodes" :key="x.id" type="button"
-                :class="['d4-n', { on: isOn(cur, x.id), dim: !isOn(cur, x.id) && !nodeCan(cur, x) }]" :style="gpos(cur, x.at)"
+                :class="['d4-n', { on: isOn(cur, x.id), dim: !isOn(cur, x.id) && !nodeCan(cur, x) }]" :style="pos(x.at, cur.size)"
                 :aria-label="`${x.label}：${x.desc}${x.max ? `，${boonPts[x.id] ?? 0}/${x.max} 級` : isOn(cur, x.id) ? '（已點）' : ''}`" :aria-pressed="isOn(cur, x.id)"
                 @click="nodeAdd(cur, x)" @contextmenu.prevent="nodeRemove(cur, x)" @keydown.delete.prevent="nodeRemove(cur, x)"
                 @mouseenter="gtip = x" @mouseleave="gtip = null" @focus="gtip = x" @blur="gtip = null">
                 <img :src="nodeIcon(cur, x)" :style="hue(x)" alt="" width="40" height="40">
                 <span v-if="x.max" class="lv">{{ boonPts[x.id] ?? 0 }}/{{ x.max }}</span>
               </button>
-              <div v-if="gtip" :class="['d4-tip', gtip.at[1] > cur.size[1] / 2 ? 'up' : 'down']" :style="{ ...gpos(cur, gtip.at), '--tx': gtip.at[0] < cur.size[0] * .3 ? '-12%' : gtip.at[0] > cur.size[0] * .7 ? '-88%' : '-50%' }" aria-hidden="true">
+              <div v-if="gtip" :class="['d4-tip', gtip.at[1] > cur.size[1] / 2 ? 'up' : 'down']" :style="tipStyle(gtip.at, cur.size)" aria-hidden="true">
                 <img :src="nodeIcon(cur, gtip)" :style="hue(gtip)" alt="" width="40" height="40">
                 <h4>{{ gtip.label }}</h4>
                 <p>{{ gtip.desc }}</p>
@@ -217,15 +216,15 @@ const boonOrder = computed(() => Object.keys(boonPts.value).filter(k => boonPts.
           <ol v-if="boonOrder.length">
             <li v-for="(id, i) in boonOrder" :key="id">
               <span class="idx">{{ i + 1 }}</span>
-              <span class="what">{{ boonPts[id] }}× {{ boonById(id).label }}</span>
-              <button type="button" class="mini" :aria-label="`移除${boonById(id).label}`" @click="boonPts = boonRemove(cur, boonPts, boonById(id), true)">×</button>
+              <span class="what">{{ boonPts[id] }}× {{ boonById[id].label }}</span>
+              <button type="button" class="mini" :aria-label="`移除${boonById[id].label}`" @click="boonPts = boonRemove(cur, boonPts, boonById[id], true)">×</button>
             </li>
           </ol>
           <p v-else class="muted">還沒點任何節點。</p>
           <p v-if="boonOrder.length" class="muted">重置需 {{ (boonSpent(boonPts) * 5).toLocaleString() }},000,000 金幣<button type="button" class="mini wide" @click="boonPts = {}">清空</button></p>
           <p class="d4-title wp-fx-title">目前效果</p>
           <ul v-if="boonOrder.length" class="wp-fx">
-            <li v-for="id in boonOrder" :key="id"><b>{{ boonById(id).label }} {{ boonPts[id] }}/{{ boonById(id).max }}</b>：{{ boonById(id).desc }}</li>
+            <li v-for="id in boonOrder" :key="id"><b>{{ boonById[id].label }} {{ boonPts[id] }}/{{ boonById[id].max }}</b>：{{ boonById[id].desc }}</li>
           </ul>
           <p v-else class="muted">投點後在這裡列出效果。</p>
         </aside>

@@ -10,19 +10,45 @@ const sending = ref(false);
 const widget = ref(null);
 let widgetId;
 
+let unmounted = false;
+
 async function load() {
-  messages.value = await (await fetch("/api/messages")).json();
+  try {
+    const res = await fetch("/api/messages");
+    const data = await res.json();
+    if (!res.ok || !Array.isArray(data)) { throw new Error("bad response"); }
+    messages.value = data;
+  } catch {
+    status.value = "留言載入失敗，請稍後重新整理";
+  }
 }
 
 // Turnstile 人機驗證：換頁進來才載入、離開時移除
+const TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
 function loadTurnstile() {
   if (window.turnstile) { return Promise.resolve(); }
   return new Promise((resolve, reject) => {
-    const s = document.createElement("script");
-    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
-    s.onload = resolve;
-    s.onerror = reject;
-    document.head.appendChild(s);
+    // script 已存在（上次載入中或失敗）就等它，不重複 append
+    let s = document.querySelector(`script[src="${TURNSTILE_SRC}"]`);
+    if (s?.dataset.failed) { s.remove(); s = null; }
+    if (!s) {
+      s = document.createElement("script");
+      s.src = TURNSTILE_SRC;
+      s.onerror = () => { s.dataset.failed = "1"; };
+      document.head.appendChild(s);
+    }
+    // 已載入完成的 script 不會再觸發 load，加逾時避免永遠等下去
+    const done = (fn, arg) => {
+      clearTimeout(timer);
+      s.removeEventListener("load", onLoad);
+      s.removeEventListener("error", onError);
+      fn(arg);
+    };
+    const onLoad = () => done(window.turnstile ? resolve : reject, new Error("turnstile missing"));
+    const onError = () => done(reject, new Error("turnstile load error"));
+    const timer = setTimeout(() => done(reject, new Error("turnstile timeout")), 10000);
+    s.addEventListener("load", onLoad);
+    s.addEventListener("error", onError);
   });
 }
 
@@ -53,10 +79,16 @@ async function submit() {
 
 onMounted(async () => {
   load();
-  await loadTurnstile();
+  try {
+    await loadTurnstile();
+  } catch {
+    status.value = "人機驗證載入失敗，請關閉廣告攔截後重新整理";
+    return;
+  }
+  if (unmounted || !widget.value) { return; }
   widgetId = window.turnstile.render(widget.value, { sitekey: SITE_KEY });
 });
-onUnmounted(() => { if (widgetId !== undefined) { window.turnstile?.remove(widgetId); } });
+onUnmounted(() => { unmounted = true; if (widgetId !== undefined) { window.turnstile?.remove(widgetId); } });
 </script>
 
 <template>

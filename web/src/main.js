@@ -20,10 +20,27 @@ const router = createRouter({
   ],
   scrollBehavior: to => (to.hash ? { el: to.hash, behavior: "smooth" } : { top: 0 })
 });
+// 部署新版後舊分頁的 chunk 檔名已不存在；整頁重載抓新版，同一路徑只重載一次避免無限迴圈
+router.onError((err, to) => {
+  const isChunkError = /Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module/i.test(err?.message || "");
+  if (!isChunkError) {
+    console.error(err);
+    return;
+  }
+  const key = `chunk-reload:${to.fullPath}`;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+  } catch {
+    // 儲存被禁用（無痕等）時無法防重複重載，接受這個風險，仍重載一次
+  }
+  location.assign(to.fullPath);
+});
 router.afterEach((to, from) => {
   document.title = to.meta.title;
   // 換頁後把焦點移到主要內容，螢幕閱讀器才知道換頁了；第一次載入不動
   if (from.matched.length) nextTick(() => document.getElementById("main")?.focus({ preventScroll: true }));
+  try { sessionStorage.removeItem(`chunk-reload:${to.fullPath}`); } catch {}
 });
 
 createApp(App).use(router).mount("#app");

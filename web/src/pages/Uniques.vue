@@ -1,35 +1,9 @@
 <script setup>
-import { ref, computed } from "vue";
+import { ref, computed, watch } from "vue";
 import { norm, matches } from "../search.js";
+import { slots, slotLabel, classes, classLabel, classTag } from "../labels.js";
 import { useRoute } from "vue-router";
 import data from "../../../data/uniques.json";
-
-const classes = [
-  { id: "", label: "全部" },
-  { id: "barbarian", label: "野蠻人" },
-  { id: "druid", label: "德魯伊" },
-  { id: "necromancer", label: "死靈法師" },
-  { id: "rogue", label: "盜賊" },
-  { id: "sorcerer", label: "魔法師" },
-  { id: "spiritborn", label: "靈巫" },
-  { id: "paladin", label: "聖騎士" },
-  { id: "warlock", label: "術士" },
-  { id: "generic", label: "通用" }
-];
-const classLabel = Object.fromEntries(classes.map(c => [c.id, c.label]));
-const slots = [
-  { id: "", label: "全部" },
-  { id: "weapon", label: "武器" },
-  { id: "offhand", label: "副手" },
-  { id: "helm", label: "頭盔" },
-  { id: "chest", label: "胸甲" },
-  { id: "gloves", label: "手套" },
-  { id: "pants", label: "褲子" },
-  { id: "boots", label: "鞋子" },
-  { id: "amulet", label: "項鍊" },
-  { id: "ring", label: "戒指" }
-];
-const slotLabel = Object.fromEntries(slots.map(s => [s.id, s.label]));
 
 const rarities = [
   { id: "", label: "全部" },
@@ -39,12 +13,17 @@ const rarities = [
 
 const route = useRoute();
 const rarity = ref("");
-const cls = ref(Object.hasOwn(classLabel, route.query.cls ?? "") ? route.query.cls ?? "" : "");  // 首頁職業卡連過來：/uniques?cls=barbarian
+const first = v => [v].flat()[0] ?? "";  // 重複參數是陣列，取第一個值
+const cls = ref("");
 const slot = ref("");
-const q = ref(route.query.q ?? "");  // Boss 掉落頁連過來：/uniques?q=裝備名
+const q = ref("");
+// 首頁職業卡 /uniques?cls=barbarian、Boss 掉落頁 /uniques?q=裝備名；同頁換網址（側欄搜尋、上下頁）也要同步
+watch(() => route.query, ({ cls: c, q: s }) => {
+  cls.value = Object.hasOwn(classLabel, first(c)) ? first(c) : "";
+  q.value = first(s);
+}, { immediate: true });
 
-// classes 空陣列 = 全職業通用
-const tag = it => (it.rarity === "mythic" ? "神話・" : "") + (it.classes.length ? it.classes.map(c => classLabel[c]).join("、") : "通用");
+const tag = it => (it.rarity === "mythic" ? "神話・" : "") + classTag(it.classes);
 const matchClass = it => !cls.value || (cls.value === "generic" ? !it.classes.length : it.classes.includes(cls.value));
 
 // 關鍵字同時比對中英文名稱與效果，不分大小寫

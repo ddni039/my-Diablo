@@ -2,6 +2,8 @@
 // 效果為摘要非遊戲原文；沒有官方繁中譯名的節點保留英文名。
 // kind：graph = 節點加連線；boons = 泰瑞爾的恩澤（多等級）
 
+import { near, spent, reachable } from "./warplans.js";
+
 const n = (id, label, desc, extra) => ({ id, label, desc, ...extra });
 
 // 巢穴首領：版面、連線照暴雪官方截圖量出（655×620 座標）；連線與 3.3.0 說明列的 6 條新連線吻合。
@@ -249,12 +251,11 @@ export const exclusiveWith = (tree, sel, id) => (tree.ex ?? []).some(g => g.incl
 // 恩澤：要連到中心或已投點的節點；每條路徑起點以外最多 4 個節點（官方「4 of 6」，總計 132 點）；
 // 退到 0 時，斷開中心的節點一起清掉
 export const PATH_PICKS = 4;
-export const boonSpent = pts => Object.values(pts).reduce((a, b) => a + b, 0);
-const nb = (edges, id) => edges.flatMap(([a, b]) => (a === id ? [b] : b === id ? [a] : []));
+export const boonSpent = spent;
 const pathOf = id => id.split(".")[0];
 const picked = (pts, p) => Object.keys(pts).filter(k => pts[k] && pathOf(k) === p && !k.endsWith(".root")).length;
 export const boonFull = (pts, node) => !node.id.endsWith(".root") && !pts[node.id] && picked(pts, pathOf(node.id)) >= PATH_PICKS;
-export const boonReach = (tree, pts, id) => nb(tree.edges, id).some(n => n === tree.root || pts[n]);
+export const boonReach = (tree, pts, id) => near(tree.edges, id).some(n => n === tree.root || pts[n]);
 export function boonAdd(tree, pts, node, budget) {
   if ((pts[node.id] ?? 0) >= node.max || boonSpent(pts) >= budget || !boonReach(tree, pts, node.id) || boonFull(pts, node)) return pts;
   return { ...pts, [node.id]: (pts[node.id] ?? 0) + 1 };
@@ -263,8 +264,7 @@ export function boonRemove(tree, pts, node, all = false) {
   if (!pts[node.id]) return pts;
   const next = { ...pts, [node.id]: all ? 0 : pts[node.id] - 1 };
   if (next[node.id]) return next;
-  const ok = new Set([tree.root]);
-  for (let grew = true; grew;) { grew = false; for (const k in next) if (next[k] && !ok.has(k) && nb(tree.edges, k).some(m => ok.has(m))) { ok.add(k); grew = true; } }
+  const ok = reachable(tree.edges, tree.root, Object.keys(next).filter(k => next[k]));
   for (const k in next) if (!ok.has(k)) next[k] = 0;
   return next;
 }

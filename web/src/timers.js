@@ -16,7 +16,7 @@ export function nextOccurrence({ anchor, periodMs }, now) {
 
 export function nextWorldBoss(now) {
   const { at, index } = nextOccurrence(WORLD_BOSS, now);
-  return { at, name: BOSS_NAMES[BOSS_ROTATION[index % 15]] };
+  return { at, name: BOSS_NAMES[BOSS_ROTATION[index % BOSS_ROTATION.length]] };
 }
 
 export function nextLegion(now) {

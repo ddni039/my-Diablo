@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from "vue";
 import { norm, matches } from "../search.js";
+import { slots, slotLabel, classTag } from "../labels.js";
 import data from "../../../data/affixes.json";
 
 // 遊戲資料的赫拉迪姆方塊分類標籤：HoradricCube_CoreStat_SkillRank / _Utility_Mobility / _Legendary_Utility_Mobility
@@ -11,29 +12,11 @@ const categories = [
   { id: "legendary", label: "傳奇威能" }
 ];
 const categoryLabel = Object.fromEntries(categories.map(c => [c.id, c.label]));
-const classLabel = {
-  barbarian: "野蠻人", druid: "德魯伊", necromancer: "死靈法師", rogue: "盜賊",
-  sorcerer: "魔法師", spiritborn: "靈巫", paladin: "聖騎士", warlock: "術士"
-};
-const slots = [
-  { id: "", label: "全部" },
-  { id: "weapon", label: "武器" },
-  { id: "offhand", label: "副手" },
-  { id: "helm", label: "頭盔" },
-  { id: "chest", label: "胸甲" },
-  { id: "gloves", label: "手套" },
-  { id: "pants", label: "褲子" },
-  { id: "boots", label: "鞋子" },
-  { id: "amulet", label: "項鍊" },
-  { id: "ring", label: "戒指" }
-];
-const slotLabel = Object.fromEntries(slots.map(s => [s.id, s.label]));
-
 const category = ref("");
 const slot = ref("");
 const q = ref("");
 
-const tag = it => categoryLabel[it.category] + "・" + (it.classes.length ? it.classes.map(c => classLabel[c]).join("、") : "通用");
+const tag = it => categoryLabel[it.category] + "・" + classTag(it.classes);
 
 // 關鍵字同時比對名稱與說明，不分大小寫
 const base = computed(() => {

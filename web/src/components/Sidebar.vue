@@ -1,13 +1,13 @@
 <script setup>
 import { ref, computed } from "vue";
 import { norm, matches } from "../search.js";
+import { slotLabel } from "../labels.js";
 
 // 裝備搜尋：第一次輸入才載入暗金資料，不必每頁先下載
 const q = ref("");
 const uniques = ref(null);
 const loadUniques = async () => { uniques.value ??= (await import("../../../data/uniques.json")).default.items; };
 const rarityLabel = { unique: "暗金", mythic: "神話" };
-const slotLabel = { weapon: "武器", offhand: "副手", helm: "頭盔", chest: "胸甲", gloves: "手套", pants: "褲子", boots: "鞋子", amulet: "項鍊", ring: "戒指" };
 const hits = computed(() => {
   const k = norm(q.value);
   if (!k || !uniques.value) return [];

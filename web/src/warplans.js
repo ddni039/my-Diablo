@@ -43,16 +43,20 @@ export const presets = [
 
 // ── 活動樹（分頁 2–9）：每個節點 1 點，必須連到根節點或已點的節點；最多 7 點（官方截圖 Lv x/7）
 export const TREE_MAX = 7;
-const near = (edges, id) => edges.flatMap(([a, b]) => (a === id ? [b] : b === id ? [a] : []));
+export const near = (edges, id) => edges.flatMap(([a, b]) => (a === id ? [b] : b === id ? [a] : []));
 export const canPick = (sel, id, edges, root, budget = TREE_MAX) =>
   id !== root && !sel.includes(id) && sel.length < budget && near(edges, id).some(n => n === root || sel.includes(n));
 export const pick = (sel, id, edges, root, budget) => (canPick(sel, id, edges, root, budget) ? [...sel, id] : sel);
 // 退掉一個節點後，斷開根節點的節點一起退掉（保持原本的點選順序）
-export function unpick(sel, id, edges, root) {
-  const left = sel.filter(n => n !== id), ok = new Set([root]);
+export function reachable(edges, root, ids) {
+  const ok = new Set([root]);
   for (let grew = true; grew;) {
     grew = false;
-    for (const n of left) if (!ok.has(n) && near(edges, n).some(m => ok.has(m))) { ok.add(n); grew = true; }
+    for (const n of ids) if (!ok.has(n) && near(edges, n).some(m => ok.has(m))) { ok.add(n); grew = true; }
   }
+  return ok;
+}
+export function unpick(sel, id, edges, root) {
+  const left = sel.filter(n => n !== id), ok = reachable(edges, root, left);
   return left.filter(n => ok.has(n));
 }

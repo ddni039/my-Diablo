@@ -1,7 +1,7 @@
 // 執行：node test/warplanTrees.test.mjs
 import assert from "node:assert/strict";
 import { trees, exclusiveWith, boonAdd, boonRemove, boonSpent } from "../web/src/warplanTrees.js";
-import { pick } from "../web/src/warplans.js";
+import { pick, TREE_MAX } from "../web/src/warplans.js";
 
 assert.deepEqual(trees.map(t => t.id), ["whispers", "nightmare", "helltide", "undercity", "lair", "hordes", "pit", "boons"]);
 // 每棵樹：每個節點都能從根一路點到，座標都在 size 內
@@ -34,7 +34,7 @@ console.log("warplanTrees ok");
 // InfinityBuilds 推薦配點：活動樹 7 點都能依序點到且不互斥；恩澤剛好 132 點、每條路徑 4 個非起點節點
 for (const t of trees.filter(t => t.kind === "graph")) for (const p of t.presets ?? []) {
   let s = [];
-  for (const id of p.pick) { assert.ok(!exclusiveWith(t, s, id), `${t.id} ${p.title} ${id}`); s = pick(s, id, t.edges, t.root, 7); }
+  for (const id of p.pick) { assert.ok(!exclusiveWith(t, s, id), `${t.id} ${p.title} ${id}`); s = pick(s, id, t.edges, t.root, TREE_MAX); }
   assert.deepEqual(s, p.pick, `${t.id} ${p.title}`);
 }
 const bp = Object.fromEntries(boons.presets[0].pick);

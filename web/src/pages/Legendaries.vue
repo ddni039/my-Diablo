@@ -1,41 +1,15 @@
 <script setup>
 import { ref, computed } from "vue";
 import { norm, matches } from "../search.js";
+import { slots, slotLabel, classes, classTag } from "../labels.js";
 import data from "../../../data/legendaries.json";
-
-const classes = [
-  { id: "", label: "全部" },
-  { id: "barbarian", label: "野蠻人" },
-  { id: "druid", label: "德魯伊" },
-  { id: "necromancer", label: "死靈法師" },
-  { id: "rogue", label: "盜賊" },
-  { id: "sorcerer", label: "魔法師" },
-  { id: "spiritborn", label: "靈巫" },
-  { id: "paladin", label: "聖騎士" },
-  { id: "warlock", label: "術士" },
-  { id: "generic", label: "通用" }
-];
-const classLabel = Object.fromEntries(classes.map(c => [c.id, c.label]));
-const slots = [
-  { id: "", label: "全部" },
-  { id: "weapon", label: "武器" },
-  { id: "offhand", label: "副手" },
-  { id: "helm", label: "頭盔" },
-  { id: "chest", label: "胸甲" },
-  { id: "gloves", label: "手套" },
-  { id: "pants", label: "褲子" },
-  { id: "boots", label: "鞋子" },
-  { id: "amulet", label: "項鍊" },
-  { id: "ring", label: "戒指" }
-];
-const slotLabel = Object.fromEntries(slots.map(s => [s.id, s.label]));
 
 const cls = ref("");
 const slot = ref("");
 const q = ref("");
 
-// classes 空陣列 = 全職業通用；選某職業時也列出含該職業的多職業威能
-const tag = it => it.classes.length ? it.classes.map(c => classLabel[c]).join("、") : "通用";
+// 選某職業時也列出含該職業的多職業威能
+const tag = it => classTag(it.classes);
 const matchClass = it => !cls.value || (cls.value === "generic" ? !it.classes.length : it.classes.includes(cls.value));
 
 // 關鍵字同時比對中英文名稱與效果，不分大小寫
