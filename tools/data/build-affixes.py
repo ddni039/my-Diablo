@@ -7,7 +7,7 @@
 #   「S16 可用」沿用傳奇威能的推論：dwFlags 128 = 停用（非官方定義）。
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from d4common import J, SLOT_TYPES, classes_of, ev, fmt, listing, render, strings
+from d4common import J, SLOT_TYPES, classes_of, ev, fmt, listing, render, save, strings, tidy
 
 R, OUT = sys.argv[1], sys.argv[2]
 aff, stl = listing(R, 'base/meta/Affix'), listing(R, 'enUS_Text/meta/StringList')
@@ -53,8 +53,7 @@ def attr_text(a, base, values=True):
         return '–'.join(vals) + pct
     t = re.sub(r'\[([^\]]*)\]', lambda m: num(*(m.group(1).split('|') + [''])[:2]), t)
     t = re.sub(r'\{value\d*\}', lambda m: num(m.group(0)), t, flags=re.I)  # 原文偶有 {vALUE2}
-    t = re.sub(r'\|\d+([^:|;]*):([^;]*);', lambda m: max(m.groups(), key=len), t)  # 單複數取複數，同 d4common.render
-    return re.sub(r'\{/?[a-z_]+\}', '', t).strip()
+    return tidy(t)
 
 items, missing = [], []
 for f in sorted(os.listdir(f'{R}/json/base/meta/Affix')):
@@ -91,8 +90,6 @@ items = [{k: v for k, v in it.items() if k != 'tmpl'} for it in items if it['id'
 items.sort(key=lambda it: (list(CATEGORY.values()).index(it['category']), len(it['classes']) != 1, it['classes'], it['name']))
 
 print(len(items), 'items；沒有說明文字而略過', len(missing), missing[:15], '；已有數值版本而略過', dropped)
-json.dump({'season': 'S16', 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items},
-          open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 # 最小檢查：已知詞綴的換算結果
 by = {it['name']: it for it in items}
 assert by['+2–3 to Teleport']['classes'] == ['sorcerer'] and by['+2–3 to Teleport']['category'] == 'core'
@@ -100,3 +97,4 @@ assert by['+1–2 to Weapon Mastery Skills']['classes'] == ['barbarian']
 assert by['5.0–8.0% Cooldown Reduction']['slots'] == ['offhand', 'helm', 'gloves', 'amulet', 'ring']
 assert by['69–83 Strength']['slots'] == ['helm', 'chest', 'pants', 'boots', 'ring'] and by['103–124 Strength']['slots'] == ['weapon', 'offhand', 'gloves', 'amulet']
 assert not any('{' in it['description'] or '|' in it['description'] for it in items)
+save(OUT, {'season': 'S16', 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items})

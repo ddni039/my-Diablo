@@ -38,6 +38,19 @@ def fmt(v, spec):
     s = f'{v:.{dec}f}' if dec else f'{round(v):d}' if abs(v - round(v)) < 1e-6 else f'{v:.1f}'
     return ('+' if '+' in spec and v > 0 else '') + s
 
+def tidy(s):
+    # 單複數取複數（原文偶有前後顛倒）：|4second:seconds; 與 |4seconds;second.（無冒號，以 ; 分隔）
+    s = re.sub(r'\|\d+([^:|;]*):([^;]*);', lambda m: max(m.groups(), key=len), s)
+    s = re.sub(r'\|\d+([a-z]+);([a-z]+)', lambda m: max(m.groups(), key=len), s, flags=re.I)
+    s = re.sub(r'\{icon:bullet[^}]*\}', '• ', s)
+    return re.sub(r'\{/?[a-z_]+\}', '', s).strip()
+
+def save(path, data):
+    # 先寫暫存檔再 replace，中途失敗不會留下半個 json
+    with open(path + '.tmp', 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(path + '.tmp', path)
+
 def render(desc, d):
     attrs = {a['tAttribute']['__eAttribute_name__']: a['tAttribute']['szAttributeFormula']['value'] for a in d.get('ptItemAffixAttributes', [])}
     static = d.get('arStaticValues', [])
@@ -58,10 +71,13 @@ def render(desc, d):
         return '–'.join(lo_hi) + pct + x
     desc = re.sub(r'\{if:[^}]*\}(.*?)(?:\{else\}(.*?))?\{/if\}', lambda m: m.group(2) or '', desc, flags=re.S)  # 只見 SF.IsMythic，分支內是顏色標籤
     s = re.sub(r'\[([^\]]+)\]', sub, desc)
-    s = re.sub(r'\|\d+([^:|;]*):([^;]*);', lambda m: max(m.groups(), key=len), s)  # 單複數取複數；原文偶有前後顛倒
-    s = re.sub(r'\{icon:bullet[^}]*\}', '• ', s)
-    return re.sub(r'\{/?[a-z_]+\}', '', s).strip()
+    return tidy(s)
 
 def strings(R, stl, name):
     f = stl.get(name.lower())
     return {e['szLabel']: e['szText'] for e in J(f'{R}/json/enUS_Text/meta/StringList/{f}')['arStrings']} if f else {}
+
+if __name__ == '__main__':
+    assert tidy('over 5 |4second:seconds;.') == 'over 5 seconds.'
+    assert tidy('by 0.7–2.2 |4seconds;second.') == 'by 0.7–2.2 seconds.'
+    assert tidy('{icon:bullet}A {c_white}B{/c_white} |1sec:secs;  ') == '• A B secs'

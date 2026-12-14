@@ -6,7 +6,7 @@
 #   S16 攻略用到的 87 個威能中有 86 個符合，例外是 Aspect of the Dire Whirlwind（見 docs/research）。改版後要重新驗證。
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from d4common import J, SLOT_TYPES, classes_of, listing, render, strings
+from d4common import J, SLOT_TYPES, classes_of, listing, render, save, strings
 
 R, OUT = sys.argv[1], sys.argv[2]
 aff, stl = listing(R, 'base/meta/Affix'), listing(R, 'enUS_Text/meta/StringList')
@@ -30,8 +30,6 @@ for f in sorted(os.listdir(R + '/json/base/meta/Aspect')):
                   'slots': [k for k, v in SLOT_LABELS.items() if v & set(d.get('arAllowedItemLabels') or [])],
                   'description': render(s.get('Desc', ''), d)})
 items.sort(key=lambda it: (len(it['classes']) != 1, it['classes'], it['name']))
-json.dump({'season': 'S16', 'sample': False, 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items},
-          open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(items), 'items')
 # 最小檢查：已知威能的換算結果
 by = {it['id']: it for it in items}
@@ -39,3 +37,5 @@ assert by['legendary_barb_001']['description'] == 'While Berserking, your direct
 assert '10.0–15.0%[x]' in by['legendary_barb_058_x2']['description']
 assert by['legendary_barb_001']['classes'] == ['barbarian']
 assert by['legendary_barb_001']['slots'] == ['weapon', 'offhand', 'gloves', 'amulet', 'ring']  # 攻擊型（副手 = 法器／圖騰）
+assert not any('{' in it['description'] or '|' in it['description'] for it in items)
+save(OUT, {'season': 'S16', 'sample': False, 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items})

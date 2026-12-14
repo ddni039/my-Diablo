@@ -8,7 +8,7 @@
 #   S05_BSK 物品已轉常駐（S16 攻略有用到），保留。S16 攻略用到的 66 件全部都在。
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from d4common import J, TYPE_SLOT, classes_of, listing, render, strings
+from d4common import J, TYPE_SLOT, classes_of, listing, render, save, strings
 
 R, OUT = sys.argv[1], sys.argv[2]
 ICONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../web/public/img/uniques')
@@ -41,8 +41,6 @@ for name, g in groups.items():
                   'classes': classes_of(g['flags']), 'description': power})
     if os.path.exists(f'{ICONS}/{icon}.webp'): items[-1]['icon'] = f'/img/uniques/{icon}.webp'  # 圖由 build-icons.py 產生
 items.sort(key=lambda it: (it['rarity'] != 'mythic', len(it['classes']) != 1, it['classes'], it['name']))
-json.dump({'season': 'S16', 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items},
-          open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(items), 'items')
 # 最小檢查：已知暗金
 by = {it['name']: it for it in items}
@@ -50,3 +48,5 @@ assert by['Razorplate']['slot'] == 'chest' and by['Razorplate']['rarity'] == 'un
 assert by['Harlequin Crest']['slot'] == 'helm' and by['Harlequin Crest']['rarity'] == 'mythic'
 assert not any('Crucible' in n for n in by) and 'Heart of War' not in by and 'Mantle of the Grey' in by
 assert by['Condemnation']['classes'] == ['rogue'] and by['Condemnation']['slot'] == 'weapon'
+assert not any('{' in it['description'] or '|' in it['description'] for it in items)
+save(OUT, {'season': 'S16', 'source': 'DiabloTools/d4data 3.3.0.74415（遊戲檔案解包，英文）', 'items': items})

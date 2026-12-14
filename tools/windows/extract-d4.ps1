@@ -11,6 +11,10 @@ param(
 
 $ErrorActionPreference = "Continue"
 $RustyDemonVersion = "v0.9.0"
+# v0.9.0 tag 指向的 commit（tag 可被移動，所以改釘 SHA）。
+# 2026-12-14 查詢：git ls-remote https://github.com/HoldMyBeer-gg/rustydemon.git refs/tags/v0.9.0 "refs/tags/v0.9.0^{}"
+# 是 annotated tag，取 ^{} 那行（tag 物件本身是 e13fe86e…，不能用）。該 commit 含 Cargo.lock，故可用 --locked。
+$RustyDemonCommit = "64770f83b938db2c840acf6be7dea0484fc4b2dd"
 
 # 要抽的資料夾：遊戲結構定義（base/meta）＋繁中與英文文字
 $Folders = @(
@@ -32,12 +36,17 @@ Start-Transcript -Path $Log -Force | Out-Null
 try {
   # 1. 找遊戲安裝位置
   Step "1/5 尋找暗黑破壞神 4 安裝位置"
-  $candidates = @($GamePath,
-    "C:\Program Files (x86)\Diablo IV", "C:\Program Files\Diablo IV",
-    "C:\Program Files (x86)\Steam\steamapps\common\Diablo IV", "D:\Diablo IV", "D:\Games\Diablo IV") | Where-Object { $_ }
-  $Game = $candidates | Where-Object { Test-Path (Join-Path $_ "Diablo IV.exe") } | Select-Object -First 1
+  if ($GamePath) {
+    # 使用者指定路徑時不改用預設位置，避免抽到別的安裝
+    if (-not (Test-Path (Join-Path $GamePath "Diablo IV.exe"))) { Fail "-GamePath 指定的資料夾裡沒有 Diablo IV.exe，請確認路徑：$GamePath" }
+    $Game = $GamePath
+  } else {
+    $candidates = @("C:\Program Files (x86)\Diablo IV", "C:\Program Files\Diablo IV",
+      "C:\Program Files (x86)\Steam\steamapps\common\Diablo IV", "D:\Diablo IV", "D:\Games\Diablo IV")
+    $Game = $candidates | Where-Object { Test-Path (Join-Path $_ "Diablo IV.exe") } | Select-Object -First 1
+  }
   if (-not $Game) {
-    $Game = Read-Host "找不到遊戲，請貼上安裝資料夾路徑（裡面有 Diablo IV.exe 的那層）"
+    $Game = (Read-Host "找不到遊戲，請貼上安裝資料夾路徑（裡面有 Diablo IV.exe 的那層）").Trim().Trim('"').TrimEnd('\')
     if (-not (Test-Path (Join-Path $Game "Diablo IV.exe"))) { Fail "這個資料夾裡沒有 Diablo IV.exe：$Game" }
   }
   Write-Host "遊戲位置：$Game"
@@ -45,7 +54,11 @@ try {
   # 2. 準備抽取工具 rustydemon-cli（第一次會下載並編譯，之後直接沿用）
   Step "2/5 準備抽取工具 rustydemon-cli"
   $Cli = Join-Path $ToolDir "rustydemon-cli.exe"
-  if (-not (Test-Path $Cli)) {
+  # 編譯完成時把 commit SHA 寫進標記檔；沿用舊 exe 前比對，不符就重新編譯
+  $CliMark = Join-Path $ToolDir "rustydemon-cli.commit"
+  $builtCommit = ""
+  if (Test-Path $CliMark) { $builtCommit = (Get-Content $CliMark -ErrorAction SilentlyContinue | Select-Object -First 1) }
+  if (-not ((Test-Path $Cli) -and ($builtCommit -eq $RustyDemonCommit))) {
     $missing = @()
     if (-not (Get-Command git -ErrorAction SilentlyContinue)) { $missing += "Git.Git" }
     if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) { $missing += "Rustlang.Rustup" }
@@ -60,13 +73,24 @@ try {
       if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) { Fail "安裝完成但找不到 cargo，請關掉視窗重新執行一次。" }
     }
     $src = Join-Path $ToolDir "src"
-    if (-not (Test-Path $src)) { git clone --depth 1 --branch $RustyDemonVersion https://github.com/HoldMyBeer-gg/rustydemon.git $src }
+    # 既有原始碼資料夾的 commit 不符就刪掉重抓（這是工具自己的快取資料夾，刪除安全）
+    if (Test-Path $src) {
+      $head = (git -C $src rev-parse HEAD 2>$null)
+      if ($LASTEXITCODE -ne 0 -or $head -ne $RustyDemonCommit) { Remove-Item $src -Recurse -Force }
+    }
+    if (-not (Test-Path $src)) {
+      git clone --depth 1 --branch $RustyDemonVersion https://github.com/HoldMyBeer-gg/rustydemon.git $src
+      if ($LASTEXITCODE -ne 0) { Fail "下載 rustydemon 原始碼失敗（代碼 $LASTEXITCODE）。" }
+      $head = (git -C $src rev-parse HEAD)
+      if ($LASTEXITCODE -ne 0 -or $head -ne $RustyDemonCommit) { Fail "rustydemon $RustyDemonVersion 的 commit 是 $head，與預期 $RustyDemonCommit 不符，已中止。" }
+    }
     Push-Location $src
-    cargo build --release -p rustydemon-cli
+    cargo build --release --locked -p rustydemon-cli
     $built = $LASTEXITCODE
     Pop-Location
     if ($built -ne 0) { Fail "編譯 rustydemon-cli 失敗，請把上面的錯誤訊息截圖給我。" }
-    Copy-Item (Join-Path $src "target\release\rustydemon-cli.exe") $Cli
+    Copy-Item (Join-Path $src "target\release\rustydemon-cli.exe") $Cli -Force
+    Set-Content $CliMark $RustyDemonCommit -Encoding ASCII
   }
   Write-Host "工具：$Cli"
 
@@ -84,13 +108,16 @@ try {
 
   Step "4/5 抽取資料"
   $report = @()
+  $Required = @("base/meta/Item", "base/meta/Affix", "enUS_Text/meta/StringList")
   foreach ($f in $Folders) {
     Write-Host "  $f"
     # 用「抽之前/之後的檔案總數差」計數，不依賴輸出資料夾的命名方式
     $before = @(Get-ChildItem (Join-Path $Out "files") -Recurse -File -ErrorAction SilentlyContinue).Count
     & $Cli export --archive $Game --path $f --output (Join-Path $Out "files") --quiet
+    if ($LASTEXITCODE -ne 0) { Fail "抽取 $f 失敗（代碼 $LASTEXITCODE）。" }
     $after = @(Get-ChildItem (Join-Path $Out "files") -Recurse -File -ErrorAction SilentlyContinue).Count
     $report += "$f`t$($after - $before)"
+    if (($after - $before) -eq 0 -and $Required -contains $f) { Fail "必要資料夾 $f 抽到 0 個檔案，已中止（資料夾保留在 $Out）。" }
   }
   $report | Set-Content (Join-Path $Out "extract-report.txt") -Encoding UTF8
   Copy-Item (Join-Path $Game ".build.info") $Out -ErrorAction SilentlyContinue
@@ -102,7 +129,8 @@ try {
   # 5. 壓縮到桌面
   Step "5/5 壓縮"
   $Zip = Join-Path $Desktop "d4-data-$Stamp.zip"
-  Compress-Archive -Path "$Out\*" -DestinationPath $Zip -Force
+  Compress-Archive -Path "$Out\*" -DestinationPath $Zip -Force -ErrorAction Stop
+  if (-not (Test-Path $Zip) -or (Get-Item $Zip).Length -le 0) { Fail "壓縮檔未產生或大小為 0，已保留資料夾：$Out" }
   Remove-Item $Out -Recurse -Force
   Write-Host "`n完成！請把這個檔案帶回 Mac：`n$Zip" -ForegroundColor Green
 } catch {
