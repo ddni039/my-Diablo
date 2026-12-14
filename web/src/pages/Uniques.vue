@@ -65,19 +65,21 @@ const results = computed(() => {
     <p class="muted">{{ data.season }} 遊戲檔案中的暗金與神話裝備特殊效果，可依稀有度、職業、部位篩選或輸入關鍵字搜尋。</p>
     <p class="notice">目前為英文原文，官方繁中譯名整理中。數值為掉落時的隨機範圍，[x] 表示乘法加成，# 表示依角色屬性計算。已排除 S12 季節限定與未啟用的舊裝備；遊戲資料沒有官方的「本季可取得」標記，這是依資料欄位推論。</p>
 
-    <input v-model="q" type="search" placeholder="搜尋，例如：Grandfather" aria-label="搜尋暗金裝備">
+    <div class="filters">
+      <input v-model="q" type="search" placeholder="搜尋，例如：Grandfather" aria-label="搜尋暗金裝備">
 
-    <p class="filter-label">稀有度</p>
-    <div class="chips" role="group" aria-label="依稀有度篩選">
-      <button v-for="r in rarities" :key="r.id" type="button" class="chip" :aria-pressed="rarity === r.id" @click="rarity = r.id">{{ r.label }}</button>
-    </div>
-    <p class="filter-label">職業</p>
-    <div class="chips" role="group" aria-label="依職業篩選">
-      <button v-for="c in classes" :key="c.id" type="button" class="chip" :aria-pressed="cls === c.id" @click="cls = c.id">{{ c.label }}</button>
-    </div>
-    <p class="filter-label">部位</p>
-    <div class="chips" role="group" aria-label="依裝備部位篩選">
-      <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" @click="slot = s.id">{{ s.label }}</button>
+      <p class="filter-label">稀有度</p>
+      <div class="chips" role="group" aria-label="依稀有度篩選">
+        <button v-for="r in rarities" :key="r.id" type="button" class="chip" :aria-pressed="rarity === r.id" @click="rarity = r.id">{{ r.label }}</button>
+      </div>
+      <p class="filter-label">職業</p>
+      <div class="chips" role="group" aria-label="依職業篩選">
+        <button v-for="c in classes" :key="c.id" type="button" class="chip" :aria-pressed="cls === c.id" @click="cls = c.id">{{ c.label }}</button>
+      </div>
+      <p class="filter-label">部位</p>
+      <div class="chips" role="group" aria-label="依裝備部位篩選">
+        <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" @click="slot = s.id">{{ s.label }}</button>
+      </div>
     </div>
 
     <p class="muted count" aria-live="polite">共 {{ results.length }} 筆</p>

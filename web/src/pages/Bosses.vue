@@ -35,11 +35,13 @@ const host = url => new URL(url).hostname.replace(/^www\./, "");
     <p class="muted">{{ data.season }} 各 Boss 的地點、召喚／開寶箱所需道具與專屬暗金掉落。搜尋裝備名稱可查出由哪個 Boss 掉落。</p>
     <p class="notice">掉落表在遊戲伺服器上，不在遊戲檔案裡，本頁整理自攻略網站（{{ data.updated }} 查詢），並以遊戲資料核對裝備與鑰匙名稱。標示「來源不一致」的欄位請以遊戲內為準。</p>
 
-    <input v-model="q" type="search" placeholder="搜尋 Boss 或裝備，例如：Harlequin Crest" aria-label="搜尋 Boss 或掉落物">
+    <div class="filters">
+      <input v-model="q" type="search" placeholder="搜尋 Boss 或裝備，例如：Harlequin Crest" aria-label="搜尋 Boss 或掉落物">
 
-    <p class="filter-label">類型</p>
-    <div class="chips" role="group" aria-label="依 Boss 類型篩選">
-      <button v-for="t in tiers" :key="t.id" type="button" class="chip" :aria-pressed="tier === t.id" @click="tier = t.id">{{ t.label }}</button>
+      <p class="filter-label">類型</p>
+      <div class="chips" role="group" aria-label="依 Boss 類型篩選">
+        <button v-for="t in tiers" :key="t.id" type="button" class="chip" :aria-pressed="tier === t.id" @click="tier = t.id">{{ t.label }}</button>
+      </div>
     </div>
 
     <p class="muted count" aria-live="polite">共 {{ results.length }} 個 Boss</p>

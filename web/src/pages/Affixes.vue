@@ -54,15 +54,17 @@ const slotCount = computed(() => Object.fromEntries(slots.map(s => [s.id, s.id ?
     <p class="muted">{{ data.season }} 遊戲檔案中帶有赫拉迪姆方塊分類的裝備詞綴，可依分類、裝備部位篩選或輸入關鍵字搜尋。</p>
     <p class="notice">目前為英文原文，官方繁中譯名整理中。<strong>數值以先祖裝備（物品強度 800）的一般詞綴計算</strong>，巨型詞綴與較低物品強度的數值不同；依角色屬性計算的數值仍以 # 表示。分類名稱依遊戲資料標籤翻譯；已排除未啟用的詞綴，這是依資料欄位推論。</p>
 
-    <input v-model="q" type="search" placeholder="搜尋，例如：Teleport" aria-label="搜尋詞綴">
+    <div class="filters">
+      <input v-model="q" type="search" placeholder="搜尋，例如：Teleport" aria-label="搜尋詞綴">
 
-    <p class="filter-label">分類</p>
-    <div class="chips" role="group" aria-label="依分類篩選">
-      <button v-for="c in categories" :key="c.id" type="button" class="chip" :aria-pressed="category === c.id" @click="category = c.id">{{ c.label }}</button>
-    </div>
-    <p class="filter-label">部位</p>
-    <div class="chips" role="group" aria-label="依裝備部位篩選">
-      <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" :disabled="!slotCount[s.id] && slot !== s.id" @click="slot = s.id">{{ s.label }} ({{ slotCount[s.id] }})</button>
+      <p class="filter-label">分類</p>
+      <div class="chips" role="group" aria-label="依分類篩選">
+        <button v-for="c in categories" :key="c.id" type="button" class="chip" :aria-pressed="category === c.id" @click="category = c.id">{{ c.label }}</button>
+      </div>
+      <p class="filter-label">部位</p>
+      <div class="chips" role="group" aria-label="依裝備部位篩選">
+        <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" :disabled="!slotCount[s.id] && slot !== s.id" @click="slot = s.id">{{ s.label }} ({{ slotCount[s.id] }})</button>
+      </div>
     </div>
 
     <p class="muted count" aria-live="polite">共 {{ results.length }} 筆</p>

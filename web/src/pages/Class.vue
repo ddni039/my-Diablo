@@ -57,21 +57,23 @@ watchEffect(() => { if (c.value) document.title = `${c.value.label}｜My-Diablo`
 </template>
 
 <style scoped>
-.class-head { display: flex; align-items: center; gap: 16px; }
+/* 職業頁首：徽記放在一圈火光裡，像祭壇上的紋章 */
+.class-head { display: flex; align-items: center; gap: 20px; margin-bottom: 8px; }
 .class-head h1 { margin: 0; }
-.class-head .en { margin: 0; color: var(--muted); letter-spacing: .15em; }
-.emblem { width: 80px; height: 80px; flex: none; filter: drop-shadow(0 0 10px rgb(179 38 30 / .45)); }
+.class-head .en { margin: 0; font-family: var(--font-title); color: var(--muted); letter-spacing: .2em; }
+.emblem { width: 96px; height: 96px; flex: none; padding: 8px; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--ember) 22%, transparent), transparent); filter: drop-shadow(0 0 12px color-mix(in srgb, var(--blood) 55%, transparent)); }
 .intro .tag { font-size: 13px; color: var(--muted); margin-left: 4px; white-space: nowrap; }
 .intro { font-size: 17px; line-height: 1.8; max-width: 70ch; }
-.facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin: 0 0 8px; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; margin: 0 0 8px; }
 .facts dt { color: var(--muted); }
-.facts dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }  /* 無框文字靠間距分隔 */
-.pill { font-size: 14px; }
+.facts dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+/* 技能分類：刻進石板的小凹槽 */
+.pill { padding: 0 10px; font-size: 14px; background: var(--well); box-shadow: var(--sunken); border-radius: 2px; }
 .mech { margin-bottom: 16px; }
 .mech h3 { margin-top: 0; }
 .options { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 .options p { margin: 4px 0 0; }
-.btn { display: inline-flex; align-items: center; min-height: 44px; margin: 8px 0 24px; padding: 10px 28px; color: var(--fg); background: var(--blood); border: 1px solid var(--gold); text-decoration: none; font-weight: 600; }
-.btn:hover { background: var(--blood-hi); color: var(--fg); }
-.others { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.btn { margin: 16px 0 24px; }
+.others { display: flex; flex-wrap: wrap; gap: 0 4px; }
 </style>

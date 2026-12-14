@@ -17,7 +17,7 @@ onMounted(async () => {
 <template>
   <main>
     <section class="hero">
-      <h1 class="ornament">庇護之地資料站</h1>
+      <h1>庇護之地資料站</h1>
       <p class="tagline">暗黑破壞神 4 繁體中文資料與工具</p>
       <span class="season">S16 泰瑞爾之謀</span>
     </section>

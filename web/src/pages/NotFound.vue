@@ -22,13 +22,14 @@ const goBack = () => (history.length > 1 ? router.back() : router.push("/"));
 </template>
 
 <style scoped>
-.not-found { max-width: 480px; text-align: center; padding-top: 80px; }
-.code { font-family: "Cinzel", serif; font-size: clamp(72px, 18vw, 128px); line-height: 1; margin: 0; color: var(--blood); }
-h1 { font-size: 24px; margin: 8px 0 12px; }
-.path { display: inline-block; margin: 0 0 28px; padding: 4px 10px; background: var(--card); border: 1px solid var(--border); font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
+.not-found { max-width: 520px; margin-inline: auto; text-align: center; padding-top: 72px; position: relative; isolation: isolate; }
+/* 404：燒紅的鑄字，背後一團餘燼光（數字是大字，對比門檻 3:1） */
+.not-found::before { content: ""; position: absolute; inset: 0 -20% auto; height: 300px; z-index: -1; pointer-events: none;
+  background: radial-gradient(45% 50% at 50% 45%, color-mix(in srgb, var(--blood-hi) 22%, transparent), transparent 70%); }
+.code { width: fit-content; margin: 0 auto; font-family: var(--font-title); font-weight: 700; font-size: clamp(80px, 20vw, 144px); line-height: 1; letter-spacing: .06em;
+  background: linear-gradient(180deg, var(--ember), var(--blood-text) 50%, var(--blood-hi)); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 3px 2px rgb(0 0 0 / .9)) drop-shadow(0 0 24px color-mix(in srgb, var(--blood-hi) 55%, transparent)); }
+h1 { font-size: 26px; margin: 12px auto; }
+.path { display: inline-block; margin: 0 0 32px; padding: 6px 12px; background: var(--well); box-shadow: var(--sunken); border-radius: 2px; font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
 .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 28px; color: var(--fg); background: var(--blood); border: 1px solid var(--gold); text-decoration: none; font-weight: 600; }
-.btn:hover { background: var(--blood-hi); color: var(--fg); }
-.ghost { background: transparent; border-color: var(--border-gold); }
-.ghost:hover { background: var(--card-hi); box-shadow: none; }
 </style>

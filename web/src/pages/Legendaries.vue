@@ -56,15 +56,17 @@ const results = computed(() => {
     <p v-if="data.sample" class="notice">目前是範例資料，等遊戲資料抽取完成後會換成完整內容。</p>
     <p v-else class="notice">目前為英文原文，官方繁中譯名整理中。數值為威能等級 1 到最高等級的範圍，[x] 表示乘法加成，# 表示依角色屬性計算。</p>
 
-    <input v-model="q" type="search" placeholder="搜尋，例如：Bleeding" aria-label="搜尋傳奇威能">
+    <div class="filters">
+      <input v-model="q" type="search" placeholder="搜尋，例如：Bleeding" aria-label="搜尋傳奇威能">
 
-    <p class="filter-label">職業</p>
-    <div class="chips" role="group" aria-label="依職業篩選">
-      <button v-for="c in classes" :key="c.id" type="button" class="chip" :aria-pressed="cls === c.id" @click="cls = c.id">{{ c.label }}</button>
-    </div>
-    <p class="filter-label">部位</p>
-    <div class="chips" role="group" aria-label="依裝備部位篩選">
-      <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" @click="slot = s.id">{{ s.label }}</button>
+      <p class="filter-label">職業</p>
+      <div class="chips" role="group" aria-label="依職業篩選">
+        <button v-for="c in classes" :key="c.id" type="button" class="chip" :aria-pressed="cls === c.id" @click="cls = c.id">{{ c.label }}</button>
+      </div>
+      <p class="filter-label">部位</p>
+      <div class="chips" role="group" aria-label="依裝備部位篩選">
+        <button v-for="s in slots" :key="s.id" type="button" class="chip" :aria-pressed="slot === s.id" @click="slot = s.id">{{ s.label }}</button>
+      </div>
     </div>
 
     <p class="muted count" aria-live="polite">共 {{ results.length }} 筆</p>
