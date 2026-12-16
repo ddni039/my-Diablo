@@ -13,6 +13,8 @@ const router = createRouter({
     { path: "/legendaries", component: () => import("./pages/Legendaries.vue"), meta: { title: "傳奇威能｜My-Diablo" } },
     { path: "/affixes", component: () => import("./pages/Affixes.vue"), meta: { title: "赫拉迪姆詞綴｜My-Diablo" } },
     { path: "/war-plans", component: () => import("./pages/WarPlans.vue"), meta: { title: "征戰計畫戰術模擬器｜My-Diablo" } },
+    { path: "/skill-tree", redirect: "/skill-tree/barbarian" },
+    { path: "/skill-tree/:cls", component: () => import("./pages/SkillTree.vue"), meta: { title: "技能樹模擬器｜My-Diablo" } },
     { path: "/bosses", component: () => import("./pages/Bosses.vue"), meta: { title: "Boss 掉落｜My-Diablo" } },
     { path: "/guestbook", component: () => import("./pages/Guestbook.vue"), meta: { title: "留言板｜My-Diablo" } },
     { path: "/about", component: () => import("./pages/About.vue"), meta: { title: "關於本站｜My-Diablo" } },

@@ -46,6 +46,7 @@ const tryExample = async e => { await loadUniques(); q.value = e; };
     <nav class="section side-links" aria-label="工具">
       <h2>工具</h2>
       <RouterLink to="/war-plans">征戰計畫戰術模擬器 →</RouterLink>
+      <RouterLink to="/skill-tree">技能樹模擬器 →</RouterLink>
     </nav>
   </aside>
 </template>
