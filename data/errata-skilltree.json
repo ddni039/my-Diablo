@@ -1,0 +1,62 @@
+{
+ "Druid_Ravens": {
+  "status": "來源確認",
+  "note": "主動效果持續 6 秒，Wowhead 和 Fextralife 一致（遊戲原始公式有錯字，算出 0 秒）。",
+  "sources": ["https://www.wowhead.com/diablo-4/skill/ravens-281516", "https://diablo4.wiki.fextralife.com/Ravens"],
+  "sf": { "4": "6" },
+  "expect": { "sf.4": "(SF_35 ? : SF_37 : 6)" }
+ },
+ "Druid_LightningStorm": {
+  "status": "來源確認",
+  "note": "每階段消耗 15 點靈力，Wowhead 和 Fextralife 都寫「15 per period」（op.gg 資料缺這個值）。",
+  "sources": ["https://www.wowhead.com/diablo-4/skill/lightning-storm-548399", "https://diablo4.wiki.fextralife.com/Lightning_Storm"],
+  "fields": { "resourceCost": "SF_5" },
+  "expect": { "fields.resourceCost": "0" }
+ },
+ "Warlock_Demonic_Breath": {
+  "status": "未知",
+  "mod": 0,
+  "note": "變成引導技能後每秒消耗多少統御力，公開資料都沒有寫，目前顯示 0，需實測。",
+  "sources": ["https://d4guides.gg/en/database/skills/infernal-breath"],
+  "expect": { "fields.resourceCost": "SF_13 ? 0 : SF_24" }
+ },
+ "Rogue_BladeShift": {
+  "status": "推定",
+  "mod": 1,
+  "note": "「+」後面的數值隨角色等級變化（公式為角色等級 × 10），這裡以 70 級計算為 +700；D4Guides 顯示 +600，可能是以較低等級計算，需實測。",
+  "sources": ["https://d4guides.gg/en/database/skills/blade-shift"],
+  "sf": { "31": "100 * (70 / 10)" },
+  "expect": { "sf.31": "100 * (gLevel / 10)" }
+ },
+ "Sorcerer_Firewall": {
+  "status": "未知",
+  "mod": 7,
+  "note": "治療量是生命值上限的 0.3%（每個受影響的敵人各算一次）；但累積治療多少生命值才給 1 層壓制，沒有公開數字，所以顯示 0。",
+  "sources": ["https://d4guides.gg/en/database/skills/firewall"]
+ },
+ "Barbarian_Whirlwind": {
+  "status": "推定",
+  "note": "op.gg 引導消耗為 0；取基礎消耗（不含攻速係數），未與遊戲內數字核對。",
+  "fields": { "resourceCost": "SF_1" },
+  "expect": { "fields.resourceCost": "0" }
+ },
+ "Rogue_DanceOfKnives": {
+  "status": "推定",
+  "note": "op.gg 引導消耗為 0；取基礎消耗（不含攻速係數），未與遊戲內數字核對。",
+  "fields": { "resourceCost": "SF_41" },
+  "expect": { "fields.resourceCost": "0" }
+ },
+ "Sorcerer_Incinerate": {
+  "status": "待驗證",
+  "note": "op.gg 引導消耗為 0；取基礎消耗。S16（3.3.0）改過熾焚烈焰的引導機制，基礎法力消耗是否變動未確認。",
+  "sources": ["https://news.blizzard.com/article/24316980/diablo-iv-patch-notes"],
+  "fields": { "resourceCost": "SF_4" },
+  "expect": { "fields.resourceCost": "0" }
+ },
+ "Druid_EarthenBulwark": {
+  "status": "推定",
+  "mod": 11,
+  "note": "數值由遊戲公式 (SF_6 + SF_9) × 100 算出，其中 SF_6 ＝ 0.6、SF_9 ＝ 0.03 × 技能等級，所以技能第 1 級為 63%；同一公式算出的本體 48%、51% 與 D4Guides 一致。D4Guides 的這個修飾寫 60%，可能是未加等級成長的值，需實測。",
+  "sources": ["https://d4guides.gg/en/database/skills/earthen-bulwark"]
+ }
+}

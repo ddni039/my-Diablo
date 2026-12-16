@@ -1,0 +1,5877 @@
+{
+ "tree": {
+  "id": 199278,
+  "nodes": {
+   "1": {
+    "connections": [
+     {
+      "nodeId": 364
+     },
+     {
+      "nodeId": 606,
+      "points": [
+       [
+        22.129441770018964,
+        52.41067017928474
+       ]
+      ]
+     },
+     {
+      "nodeId": 607,
+      "points": [
+       [
+        22.13436380156498,
+        59.53363062832221
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/3328799720.webp",
+    "id": 1,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "狂襲",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 358339,
+    "skillTags": [
+     "割喉",
+     "可灌注",
+     "傷害",
+     "物理",
+     "能量",
+     "核心"
+    ],
+    "x": 22.249037,
+    "y": 56.074257
+   },
+   "2": {
+    "connections": [
+     {
+      "nodeId": 361,
+      "points": [
+       [
+        60.238932348076595,
+        12.292547691889324
+       ]
+      ]
+     },
+     {
+      "nodeId": 518,
+      "points": [
+       [
+        58.49557420528889,
+        18.170692628912814
+       ],
+       [
+        58.45927441072946,
+        9.908129008570988
+       ]
+      ]
+     },
+     {
+      "nodeId": 519,
+      "points": [
+       [
+        62.05431900636936,
+        18.190898452047893
+       ],
+       [
+        61.98428750843467,
+        14.6737368515549
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/23/2825736727.webp",
+    "id": 2,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "穿心箭",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 363402,
+    "skillTags": [
+     "基本",
+     "射手",
+     "傷害",
+     "物理"
+    ],
+    "x": 60.34405,
+    "y": 18.313076
+   },
+   "5": {
+    "connections": [
+     {
+      "nodeId": 358,
+      "points": [
+       [
+        37.95131513068169,
+        12.285680864131816
+       ]
+      ]
+     },
+     {
+      "nodeId": 499,
+      "points": [
+       [
+        39.69995048772897,
+        18.215820287361602
+       ],
+       [
+        39.71335768133165,
+        9.965918188088706
+       ]
+      ]
+     },
+     {
+      "nodeId": 498,
+      "points": [
+       [
+        36.21323420928502,
+        18.181466441161177
+       ],
+       [
+        36.17764825317711,
+        14.660535983184289
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/90/166406234.webp",
+    "id": 5,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "移行之刃",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 399111,
+    "skillTags": [
+     "基本",
+     "割喉",
+     "傷害",
+     "物理",
+     "無礙"
+    ],
+    "x": 38.073335,
+    "y": 18.308766
+   },
+   "6": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 111,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/23/2825736727.webp",
+    "id": 6,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "行進",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "傷害",
+     "壓制",
+     "爆擊"
+    ],
+    "x": 73.255714,
+    "y": 8.829541
+   },
+   "8": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 214,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/3328799720.webp",
+    "id": 8,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "熱烈",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 9.31983,
+    "y": 59.617281
+   },
+   "9": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 208,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/122/353880186.webp",
+    "id": 9,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "爆裂射擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "傷害",
+     "榴彈"
+    ],
+    "x": 60.971477,
+    "y": 60.82532
+   },
+   "10": {
+    "connections": [
+     {
+      "nodeId": 372,
+      "points": [
+       [
+        29.174975975605925,
+        128.0813446233652
+       ]
+      ]
+     },
+     {
+      "nodeId": 657
+     },
+     {
+      "nodeId": 658,
+      "points": [
+       [
+        30.323497344064798,
+        130.4473120090535
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/170/1196437418.webp",
+    "id": 10,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "煙霧彈",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 356162,
+    "skillTags": [
+     "欺敵",
+     "暈眩",
+     "榴彈",
+     "控場",
+     "冷卻時間",
+     "傷害"
+    ],
+    "x": 30.45379,
+    "y": 125.811962
+   },
+   "11": {
+    "connections": [
+     {
+      "nodeId": 367,
+      "points": [
+       [
+        45.5705245876755,
+        44.181112030153876
+       ]
+      ]
+     },
+     {
+      "nodeId": 591,
+      "points": [
+       [
+        43.806206877979555,
+        50.125261349442056
+       ],
+       [
+        43.82957653128928,
+        41.850437428326
+       ]
+      ]
+     },
+     {
+      "nodeId": 592,
+      "points": [
+       [
+        47.35821216462518,
+        50.07824596870214
+       ],
+       [
+        47.346523854248694,
+        46.55879543909386
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/184/2489669816.webp",
+    "id": 11,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "箭幕",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 439762,
+    "skillTags": [
+     "射手",
+     "可灌注",
+     "傷害",
+     "物理",
+     "能量",
+     "核心",
+     "連鎖"
+    ],
+    "x": 45.654854,
+    "y": 50.258348
+   },
+   "12": {
+    "connections": [
+     {
+      "nodeId": 370
+     },
+     {
+      "nodeId": 636,
+      "points": [
+       [
+        77.2416328366169,
+        80.80079718188637
+       ]
+      ]
+     },
+     {
+      "nodeId": 637,
+      "points": [
+       [
+        77.23000937980125,
+        87.88441976250671
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/44/4095714092.webp",
+    "id": 12,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "釘爪刺",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 389667,
+    "skillTags": [
+     "靈巧",
+     "陷阱",
+     "控場",
+     "傷害",
+     "物理",
+     "冷卻時間"
+    ],
+    "x": 77.36023,
+    "y": 84.382885
+   },
+   "13": {
+    "connections": [
+     {
+      "nodeId": 359,
+      "points": [
+       [
+        36.76906032590108,
+        28.850009503103138
+       ]
+      ]
+     },
+     {
+      "nodeId": 489
+     },
+     {
+      "nodeId": 490,
+      "points": [
+       [
+        37.96244063994609,
+        31.201021481445242
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/71/2590867783.webp",
+    "id": 13,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "振奮之擊",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 416057,
+    "skillTags": [
+     "基本",
+     "割喉",
+     "傷害",
+     "物理",
+     "能量"
+    ],
+    "x": 38.073691,
+    "y": 26.544929
+   },
+   "14": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 105,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/90/166406234.webp",
+    "id": 14,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "榴彈移行",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "無礙",
+     "震撼榴彈",
+     "榴彈",
+     "傷害",
+     "控場"
+    ],
+    "x": 22.767281,
+    "y": 12.388055
+   },
+   "16": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 305,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/191/3358809279.webp",
+    "id": 16,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "泥沼神射手",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "skillTags": [
+     "射手",
+     "易傷",
+     "暗影",
+     "傷害"
+    ],
+    "x": 92.673201,
+    "y": 84.373321
+   },
+   "17": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 102,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/71/2590867783.webp",
+    "id": 17,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "蓄力打擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "凶暴",
+     "決心"
+    ],
+    "x": 25.18763,
+    "y": 25.411382
+   },
+   "20": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 214,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/3328799720.webp",
+    "id": 20,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "環繞刀刃",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 9.295797,
+    "y": 52.481258
+   },
+   "21": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 205,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/184/2489669816.webp",
+    "id": 21,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "多重射擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "x": 58.571168,
+    "y": 40.756762
+   },
+   "23": {
+    "connections": [
+     {
+      "nodeId": 368,
+      "points": [
+       [
+        70.23489513078894,
+        67.79632908885708
+       ]
+      ]
+     },
+     {
+      "nodeId": 629,
+      "points": [
+       [
+        69.02261712809835,
+        65.39803206285951
+       ]
+      ]
+     },
+     {
+      "nodeId": 630
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/38/446244646.webp",
+    "id": 23,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "暗影步伐",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 355606,
+    "skillTags": [
+     "靈巧",
+     "割喉",
+     "處決",
+     "可灌注",
+     "傷害",
+     "物理",
+     "冷卻時間",
+     "移動",
+     "機動"
+    ],
+    "x": 69.165532,
+    "y": 70.237866
+   },
+   "24": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 302,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/38/446244646.webp",
+    "id": 24,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "安全抵達",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "暈眩",
+     "傷害",
+     "震撼榴彈",
+     "榴彈",
+     "控場"
+    ],
+    "x": 84.380161,
+    "y": 67.892239
+   },
+   "25": {
+    "connections": [
+     {
+      "nodeId": 377
+     },
+     {
+      "nodeId": 693,
+      "points": [
+       [
+        38.54914569485386,
+        143.41716151918763
+       ]
+      ]
+     },
+     {
+      "nodeId": 694,
+      "points": [
+       [
+        38.54964538961454,
+        150.51883416367278
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/34/3825033762.webp",
+    "id": 25,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "冰寒灌注",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 359246,
+    "skillTags": [
+     "冰冷",
+     "傷害",
+     "冰寒",
+     "冷卻時間",
+     "控場",
+     "可灌注",
+     "灌注",
+     "削弱"
+    ],
+    "x": 38.680365,
+    "y": 147.057173
+   },
+   "26": {
+    "connections": [
+     {
+      "nodeId": 365,
+      "points": [
+       [
+        36.17864676552802,
+        67.16833052976465
+       ]
+      ]
+     },
+     {
+      "nodeId": 614,
+      "points": [
+       [
+        38.550001435235586,
+        66.03263105613723
+       ]
+      ]
+     },
+     {
+      "nodeId": 615
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/3/3769175811.webp",
+    "id": 26,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "穿透射擊",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 377137,
+    "skillTags": [
+     "射手",
+     "可灌注",
+     "傷害",
+     "物理",
+     "能量",
+     "核心"
+    ],
+    "x": 33.995918,
+    "y": 66.117494
+   },
+   "27": {
+    "connections": [
+     {
+      "nodeId": 375,
+      "points": [
+       [
+        60.83062995760747,
+        155.27016573049661
+       ]
+      ]
+     },
+     {
+      "nodeId": 686
+     },
+     {
+      "nodeId": 687,
+      "points": [
+       [
+        59.66306638845588,
+        157.6254924872521
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/120/7199608.webp",
+    "id": 27,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "毒素灌注",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 358508,
+    "skillTags": [
+     "傷害",
+     "毒素",
+     "冷卻時間",
+     "可灌注",
+     "灌注"
+    ],
+    "x": 59.761766,
+    "y": 153.032843
+   },
+   "28": {
+    "connections": [
+     {
+      "nodeId": 360
+     },
+     {
+      "nodeId": 506,
+      "points": [
+       [
+        45.5778771658018,
+        15.277622603021392
+       ]
+      ]
+     },
+     {
+      "nodeId": 505,
+      "points": [
+       [
+        52.64533919896493,
+        15.269677094131088
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/26/3948011034.webp",
+    "id": 28,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "穿刺飛刀",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 364877,
+    "skillTags": [
+     "基本",
+     "射手",
+     "傷害",
+     "物理"
+    ],
+    "x": 49.193239,
+    "y": 15.362353
+   },
+   "29": {
+    "connections": [
+     {
+      "nodeId": 371,
+      "points": [
+       [
+        29.144951037618,
+        97.37087859382136
+       ]
+      ]
+     },
+     {
+      "nodeId": 672,
+      "points": [
+       [
+        30.329345631938164,
+        95.0011530462649
+       ]
+      ]
+     },
+     {
+      "nodeId": 673
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/155/3340286619.webp",
+    "id": 29,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "黑暗籠罩",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 786381,
+    "skillTags": [
+     "欺敵",
+     "傷害減免",
+     "冷卻時間"
+    ],
+    "x": 30.48417,
+    "y": 99.797584
+   },
+   "32": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 108,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/26/3948011034.webp",
+    "id": 32,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "爆發衝波",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "控場",
+     "傷害",
+     "連鎖"
+    ],
+    "x": 45.682046,
+    "y": 2.370143
+   },
+   "33": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 405,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/42/3057540394.webp",
+    "id": 33,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "冷血預謀",
+    "reqPointsSpent": 36,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "冰寒",
+     "冰冷",
+     "傷害"
+    ],
+    "x": 17.567158,
+    "y": 101.01124
+   },
+   "34": {
+    "connections": [
+     {
+      "nodeId": 373
+     },
+     {
+      "nodeId": 665,
+      "points": [
+       [
+        46.75404863668846,
+        116.2522230080039
+       ]
+      ]
+     },
+     {
+      "nodeId": 666,
+      "points": [
+       [
+        46.757849637280636,
+        109.16533388666276
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/211/3831419091.webp",
+    "id": 34,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "劇毒陷阱",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 416528,
+    "skillTags": [
+     "欺敵",
+     "陷阱",
+     "傷害",
+     "毒素",
+     "冷卻時間"
+    ],
+    "x": 46.857027,
+    "y": 112.826218
+   },
+   "35": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 302,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/38/446244646.webp",
+    "id": 35,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "無形意象",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "傷害",
+     "冷卻時間"
+    ],
+    "x": 82.056729,
+    "y": 64.335206
+   },
+   "36": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 508,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/34/3825033762.webp",
+    "id": 36,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "凍霜之心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 25.783178,
+    "y": 143.503776
+   },
+   "37": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 408,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/211/3831419091.webp",
+    "id": 37,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "入侵者",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "匿蹤",
+     "冷卻時間"
+    ],
+    "x": 62.104881,
+    "y": 112.82611
+   },
+   "38": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 205,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/184/2489669816.webp",
+    "id": 38,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "猛烈火力",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "傷害",
+     "震撼榴彈",
+     "榴彈"
+    ],
+    "x": 60.983957,
+    "y": 44.270958
+   },
+   "40": {
+    "connections": [
+     {
+      "nodeId": 363,
+      "points": [
+       [
+        23.243235532868578,
+        38.22807004728066
+       ]
+      ]
+     },
+     {
+      "nodeId": 584,
+      "points": [
+       [
+        21.534392577814298,
+        44.17706691865607
+       ],
+       [
+        21.4832605157346,
+        40.6309449584499
+       ]
+      ]
+     },
+     {
+      "nodeId": 585,
+      "points": [
+       [
+        25.006419367838628,
+        44.15039550152874
+       ],
+       [
+        25.025959516082608,
+        35.895507723161664
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/8/983874568.webp",
+    "id": 40,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "迴鋒刀刃",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 398258,
+    "skillTags": [
+     "割喉",
+     "可灌注",
+     "傷害",
+     "物理",
+     "能量",
+     "核心"
+    ],
+    "x": 23.374383,
+    "y": 44.268668
+   },
+   "41": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 405,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/155/3340286619.webp",
+    "id": 41,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "溢流",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 15.169059,
+    "y": 97.446596
+   },
+   "42": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 505,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/120/7199608.webp",
+    "id": 42,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "工兵",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "強韌"
+    ],
+    "x": 75.012765,
+    "y": 155.402986
+   },
+   "43": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 202,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/8/983874568.webp",
+    "id": 43,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "刃舞者",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 10.433195,
+    "y": 34.775299
+   },
+   "44": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 308,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/36/1561866532.webp",
+    "id": 44,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "引爆",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "控場",
+     "傷害",
+     "榴彈"
+    ],
+    "x": 84.436285,
+    "y": 100.971987
+   },
+   "45": {
+    "connections": [
+     {
+      "nodeId": 369,
+      "points": [
+       [
+        70.22106050558062,
+        100.85627537411445
+       ]
+      ]
+     },
+     {
+      "nodeId": 643,
+      "points": [
+       [
+        69.05306862765295,
+        103.25349412309569
+       ]
+      ]
+     },
+     {
+      "nodeId": 644
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/36/1561866532.webp",
+    "id": 45,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "疾衝",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 358761,
+    "skillTags": [
+     "靈巧",
+     "割喉",
+     "可灌注",
+     "傷害",
+     "物理",
+     "冷卻時間",
+     "機動",
+     "控場"
+    ],
+    "x": 69.156261,
+    "y": 98.592684
+   },
+   "46": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 502,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/70/1565262918.webp",
+    "id": 46,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "黑暗幻舞",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "匿蹤",
+     "傷害",
+     "閃避"
+    ],
+    "x": 75.027527,
+    "y": 138.804441
+   },
+   "47": {
+    "connections": [
+     {
+      "nodeId": 376,
+      "points": [
+       [
+        60.83269836116242,
+        138.71822894567867
+       ]
+      ]
+     },
+     {
+      "nodeId": 679,
+      "points": [
+       [
+        59.63789210316085,
+        136.32222414908085
+       ]
+      ]
+     },
+     {
+      "nodeId": 680
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/70/1565262918.webp",
+    "id": 47,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "暗影灌注",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 380288,
+    "skillTags": [
+     "傷害",
+     "暗影",
+     "冷卻時間",
+     "灌注",
+     "可灌注"
+    ],
+    "x": 59.749215,
+    "y": 141.178625
+   },
+   "49": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 211,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/3/3769175811.webp",
+    "id": 49,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "暗影射擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "暗影",
+     "傷害"
+    ],
+    "x": 36.300309,
+    "y": 81.427177
+   },
+   "50": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 305,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/91/1980909659.webp",
+    "id": 50,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "受寒",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "skillTags": [
+     "冰冷",
+     "控場",
+     "冰寒"
+    ],
+    "x": 90.343565,
+    "y": 80.805781
+   },
+   "51": {
+    "connections": [
+     {
+      "nodeId": 362,
+      "points": [
+       [
+        61.42753426545228,
+        28.859171847074286
+       ]
+      ]
+     },
+     {
+      "nodeId": 525
+     },
+     {
+      "nodeId": 526,
+      "points": [
+       [
+        60.241999263982464,
+        31.198732538859407
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/197/4249947077.webp",
+    "id": 51,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "強力箭矢",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 416272,
+    "skillTags": [
+     "基本",
+     "射手",
+     "傷害",
+     "物理",
+     "控場"
+    ],
+    "x": 60.354676,
+    "y": 26.58332
+   },
+   "54": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 114,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/197/4249947077.webp",
+    "id": 54,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "雲爆",
+    "reqPointsSpent": 30,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "傷害",
+     "控場",
+     "箭矢風暴"
+    ],
+    "x": 73.238099,
+    "y": 32.482881
+   },
+   "55": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 308,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/36/1561866532.webp",
+    "id": 55,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "雷管",
+    "reqPointsSpent": 34,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "匿蹤",
+     "凶暴"
+    ],
+    "x": 82.099517,
+    "y": 104.530327
+   },
+   "58": {
+    "connections": [
+     {
+      "nodeId": 719
+     },
+     {
+      "nodeId": 723,
+      "points": [
+       [
+        59.63040458341612,
+        183.56828619098007
+       ]
+      ]
+     },
+     {
+      "nodeId": 724,
+      "points": [
+       [
+        59.641886145433034,
+        193.04966479341886
+       ]
+      ]
+     }
+    ],
+    "exclusiveSetId": 3,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/225/914686433.webp",
+    "id": 58,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "箭雨",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 400232,
+    "skillTags": [
+     "射手",
+     "可灌注",
+     "傷害",
+     "物理",
+     "冷卻時間",
+     "絕招",
+     "控場"
+    ],
+    "x": 59.763977,
+    "y": 188.430347
+   },
+   "59": {
+    "connections": [
+     {
+      "nodeId": 709
+     },
+     {
+      "nodeId": 713,
+      "points": [
+       [
+        38.54964538961454,
+        193.05370990491667
+       ]
+      ]
+     },
+     {
+      "nodeId": 714,
+      "points": [
+       [
+        38.5444395542081,
+        183.60815848994858
+       ]
+      ]
+     }
+    ],
+    "exclusiveSetId": 3,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/219/1493282523.webp",
+    "id": 59,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "暗影分身",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 357628,
+    "skillTags": [
+     "傷害",
+     "物理",
+     "冷卻時間",
+     "絕招",
+     "召喚",
+     "割喉"
+    ],
+    "x": 38.675088,
+    "y": 188.425632
+   },
+   "60": {
+    "connections": [
+     {
+      "nodeId": 699
+     },
+     {
+      "nodeId": 703,
+      "points": [
+       [
+        53.7924927306603,
+        198.9270007162251
+       ]
+      ]
+     },
+     {
+      "nodeId": 704,
+      "points": [
+       [
+        44.400628843399325,
+        198.91878552694868
+       ]
+      ]
+     }
+    ],
+    "exclusiveSetId": 3,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/161/1014847393.webp",
+    "id": 60,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "死亡陷阱",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 421161,
+    "skillTags": [
+     "陷阱",
+     "傷害",
+     "暗影",
+     "冷卻時間",
+     "絕招"
+    ],
+    "x": 49.217999,
+    "y": 199.038
+   },
+   "62": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 605,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/219/1493282523.webp",
+    "id": 62,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "覺醒",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "暗影",
+     "傷害"
+    ],
+    "x": 23.384937,
+    "y": 188.438429
+   },
+   "67": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 605,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/34/4017507106.webp",
+    "id": 67,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "哨衛",
+    "reqPointsSpent": 40,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "射手",
+     "傷害"
+    ],
+    "x": 25.750302,
+    "y": 191.967713
+   },
+   "68": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 602,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/161/1014847393.webp",
+    "id": 68,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "死亡坑洞",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "易傷",
+     "冷卻時間",
+     "控場"
+    ],
+    "x": 49.208093,
+    "y": 214.410455
+   },
+   "3": {
+    "connections": [
+     {
+      "nodeId": 366,
+      "points": [
+       [
+        46.735756409590515,
+        60.7364131653471
+       ]
+      ]
+     },
+     {
+      "nodeId": 599
+     },
+     {
+      "nodeId": 600,
+      "points": [
+       [
+        45.55611192141012,
+        63.09955390455482
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/122/353880186.webp",
+    "id": 3,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "連射",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 355926,
+    "skillTags": [
+     "射手",
+     "可灌注",
+     "傷害",
+     "物理",
+     "能量",
+     "核心"
+    ],
+    "x": 45.674152,
+    "y": 58.472419
+   },
+   "158": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 408,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/98/3814921826.webp",
+    "id": 158,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "霜噬陷阱",
+    "reqPointsSpent": 36,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "傷害",
+     "冰寒",
+     "霜凍"
+    ],
+    "x": 59.749999,
+    "y": 116.378415
+   },
+   "187": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 108,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/240/4217864944.webp",
+    "id": 187,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "三連擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "易傷",
+     "傷害",
+     "割喉"
+    ],
+    "x": 49.211338,
+    "y": 0
+   },
+   "189": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 114,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/197/4249947077.webp",
+    "id": 189,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "牽制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "控場",
+     "傷害"
+    ],
+    "x": 73.251292,
+    "y": 25.38498
+   },
+   "190": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 102,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/71/2590867783.webp",
+    "id": 190,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "快速攻擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "機動"
+    ],
+    "x": 22.78675,
+    "y": 28.951038
+   },
+   "192": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 111,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/23/2825736727.webp",
+    "id": 192,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "吞噬箭",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 75.606602,
+    "y": 12.408665
+   },
+   "193": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 105,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/45/3003875885.webp",
+    "id": 193,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "不可能的逃脫",
+    "reqPointsSpent": 30,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "傷害",
+     "無礙",
+     "暗影"
+    ],
+    "x": 25.176219,
+    "y": 15.984827
+   },
+   "195": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 208,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/122/353880186.webp",
+    "id": 195,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "折頸箭筒",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "施法速度",
+     "能量"
+    ],
+    "x": 58.560542,
+    "y": 64.38168
+   },
+   "197": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 202,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/8/983874568.webp",
+    "id": 197,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "快手",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "暈眩",
+     "控場",
+     "冷卻時間"
+    ],
+    "x": 8.128661,
+    "y": 38.342031
+   },
+   "199": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 411,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/170/1196437418.webp",
+    "id": 199,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "剪影",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "匿蹤",
+     "暈眩",
+     "爆擊"
+    ],
+    "x": 15.174123,
+    "y": 128.153413
+   },
+   "200": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 411,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/175/2438399663.webp",
+    "id": 200,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "毒素榴彈",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "毒素",
+     "傷害"
+    ],
+    "x": 17.52765,
+    "y": 124.613487
+   },
+   "201": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 211,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/3/3769175811.webp",
+    "id": 201,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "弩砲",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 32.768379,
+    "y": 79.06808
+   },
+   "61": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 608,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/225/914686433.webp",
+    "id": 61,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "暴洪",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "箭矢風暴",
+     "傷害"
+    ],
+    "x": 74.988732,
+    "y": 188.405695
+   },
+   "66": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 608,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/225/914686433.webp",
+    "id": 66,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "驚滔駭浪",
+    "reqPointsSpent": 40,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "易傷",
+     "控場"
+    ],
+    "x": 72.662518,
+    "y": 191.954646
+   },
+   "204": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 505,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/120/7199608.webp",
+    "id": 204,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "劇毒之觸",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "傷害",
+     "毒素"
+    ],
+    "x": 72.632709,
+    "y": 151.837197
+   },
+   "205": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 508,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/34/3825033762.webp",
+    "id": 205,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "強化電池",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "屏障",
+     "能量"
+    ],
+    "x": 23.391284,
+    "y": 147.041951
+   },
+   "206": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 502,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/70/1565262918.webp",
+    "id": 206,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "風土病",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "傷害",
+     "冷卻時間"
+    ],
+    "x": 72.651465,
+    "y": 135.265862
+   },
+   "245": {
+    "connections": [
+     {
+      "nodeId": 374
+     },
+     {
+      "nodeId": 650,
+      "points": [
+       [
+        20.952180382768955,
+        116.25986103814826
+       ]
+      ]
+     },
+     {
+      "nodeId": 651,
+      "points": [
+       [
+        20.945903786119505,
+        109.17324512647703
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/89/2096441689.webp",
+    "id": 245,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "隱匿",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 794965,
+    "skillTags": [
+     "欺敵",
+     "無阻",
+     "匿蹤",
+     "冷卻時間",
+     "移動",
+     "無礙"
+    ],
+    "x": 21.066783,
+    "y": 112.838692
+   },
+   "246": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 402,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/76/1818791500.webp",
+    "id": 246,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "隱匿命運",
+    "reqPointsSpent": 36,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "暗影",
+     "易傷",
+     "傷害"
+    ],
+    "x": 8.165674,
+    "y": 116.357172
+   },
+   "247": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 402,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/89/2096441689.webp",
+    "id": 247,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "養精蓄銳",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "決心",
+     "控場"
+    ],
+    "x": 5.753954,
+    "y": 112.840834
+   },
+   "248": {
+    "connections": [
+     {
+      "nodeId": 25
+     },
+     {
+      "nodeId": 27
+     },
+     {
+      "nodeId": 47
+     },
+     {
+      "nodeId": 253
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 248,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 13,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 49.200662,
+    "y": 147.049764
+   },
+   "249": {
+    "connections": [
+     {
+      "nodeId": 12
+     },
+     {
+      "nodeId": 23
+     },
+     {
+      "nodeId": 45
+     },
+     {
+      "nodeId": 254
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 249,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 4,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 65.647936,
+    "y": 84.432457
+   },
+   "250": {
+    "connections": [
+     {
+      "nodeId": 1
+     },
+     {
+      "nodeId": 11
+     },
+     {
+      "nodeId": 26
+     },
+     {
+      "nodeId": 40
+     },
+     {
+      "nodeId": 3
+     },
+     {
+      "nodeId": 418
+     },
+     {
+      "nodeId": 249
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 250,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 3,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 32.779433,
+    "y": 56.113591
+   },
+   "251": {
+    "connections": [
+     {
+      "nodeId": 2
+     },
+     {
+      "nodeId": 5
+     },
+     {
+      "nodeId": 13
+     },
+     {
+      "nodeId": 28
+     },
+     {
+      "nodeId": 51
+     },
+     {
+      "nodeId": 250
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 251,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 0,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 49.192525,
+    "y": 26.549778
+   },
+   "253": {
+    "connections": [
+     {
+      "nodeId": 58
+     },
+     {
+      "nodeId": 59
+     },
+     {
+      "nodeId": 60
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 253,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 19,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 49.210846,
+    "y": 188.425497
+   },
+   "254": {
+    "connections": [
+     {
+      "nodeId": 10
+     },
+     {
+      "nodeId": 29
+     },
+     {
+      "nodeId": 34
+     },
+     {
+      "nodeId": 245
+     },
+     {
+      "nodeId": 248
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 254,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 8,
+    "rewardType": null,
+    "rootNodeType": 1,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 32.789345,
+    "y": 112.816843
+   },
+   "358": {
+    "connections": [
+     {
+      "nodeId": 14
+     },
+     {
+      "nodeId": 193
+     },
+     {
+      "nodeId": 462
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 358,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 14,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 28.682048,
+    "y": 12.388864
+   },
+   "359": {
+    "connections": [
+     {
+      "nodeId": 17
+     },
+     {
+      "nodeId": 190
+     },
+     {
+      "nodeId": 461
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 359,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 14,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 28.687112,
+    "y": 28.967068
+   },
+   "360": {
+    "connections": [
+     {
+      "nodeId": 32
+     },
+     {
+      "nodeId": 187
+     },
+     {
+      "nodeId": 463
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 360,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 14,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 49.206574,
+    "y": 5.918151
+   },
+   "361": {
+    "connections": [
+     {
+      "nodeId": 6
+     },
+     {
+      "nodeId": 192
+     },
+     {
+      "nodeId": 464
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 361,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 14,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 69.747888,
+    "y": 12.397754
+   },
+   "362": {
+    "connections": [
+     {
+      "nodeId": 54
+     },
+     {
+      "nodeId": 189
+     },
+     {
+      "nodeId": 465
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 362,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 14,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 69.753236,
+    "y": 28.956292
+   },
+   "363": {
+    "connections": [
+     {
+      "nodeId": 43
+     },
+     {
+      "nodeId": 197
+     },
+     {
+      "nodeId": 466
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 363,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 13.986947,
+    "y": 38.320209
+   },
+   "364": {
+    "connections": [
+     {
+      "nodeId": 8
+     },
+     {
+      "nodeId": 20
+     },
+     {
+      "nodeId": 467
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 364,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 12.838068,
+    "y": 56.059575
+   },
+   "365": {
+    "connections": [
+     {
+      "nodeId": 49
+     },
+     {
+      "nodeId": 201
+     },
+     {
+      "nodeId": 468
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 365,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 36.303661,
+    "y": 75.497172
+   },
+   "366": {
+    "connections": [
+     {
+      "nodeId": 9
+     },
+     {
+      "nodeId": 195
+     },
+     {
+      "nodeId": 460
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 366,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 55.054185,
+    "y": 60.826128
+   },
+   "367": {
+    "connections": [
+     {
+      "nodeId": 21
+     },
+     {
+      "nodeId": 38
+     },
+     {
+      "nodeId": 459
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 367,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 55.049499,
+    "y": 44.287662
+   },
+   "368": {
+    "connections": [
+     {
+      "nodeId": 24
+     },
+     {
+      "nodeId": 35
+     },
+     {
+      "nodeId": 471
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 368,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 16,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 78.520591,
+    "y": 67.865029
+   },
+   "369": {
+    "connections": [
+     {
+      "nodeId": 44
+     },
+     {
+      "nodeId": 55
+     },
+     {
+      "nodeId": 473
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 369,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 16,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 78.559956,
+    "y": 100.963231
+   },
+   "370": {
+    "connections": [
+     {
+      "nodeId": 16
+     },
+     {
+      "nodeId": 50
+     },
+     {
+      "nodeId": 472
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 370,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 16,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 86.728196,
+    "y": 84.41279
+   },
+   "371": {
+    "connections": [
+     {
+      "nodeId": 33
+     },
+     {
+      "nodeId": 41
+     },
+     {
+      "nodeId": 477
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 371,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 20,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 21.067353,
+    "y": 97.438676
+   },
+   "372": {
+    "connections": [
+     {
+      "nodeId": 199
+     },
+     {
+      "nodeId": 200
+     },
+     {
+      "nodeId": 475
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 372,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 20,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 21.081473,
+    "y": 128.167961
+   },
+   "373": {
+    "connections": [
+     {
+      "nodeId": 37
+     },
+     {
+      "nodeId": 158
+     },
+     {
+      "nodeId": 476
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 373,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 20,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 56.261171,
+    "y": 112.802173
+   },
+   "374": {
+    "connections": [
+     {
+      "nodeId": 246
+     },
+     {
+      "nodeId": 247
+     },
+     {
+      "nodeId": 474
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 374,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 20,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 11.703238,
+    "y": 112.805231
+   },
+   "375": {
+    "connections": [
+     {
+      "nodeId": 42
+     },
+     {
+      "nodeId": 204
+     },
+     {
+      "nodeId": 479
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 375,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 23,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 69.136792,
+    "y": 155.379547
+   },
+   "376": {
+    "connections": [
+     {
+      "nodeId": 46
+     },
+     {
+      "nodeId": 206
+     },
+     {
+      "nodeId": 478
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 376,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 23,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 69.122458,
+    "y": 138.81387
+   },
+   "377": {
+    "connections": [
+     {
+      "nodeId": 36
+     },
+     {
+      "nodeId": 205
+     },
+     {
+      "nodeId": 480
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 377,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 23,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 29.284943,
+    "y": 147.048147
+   },
+   "418": {
+    "connections": [
+     {
+      "nodeId": 419,
+      "points": [
+       [
+        19.789392600169776,
+        67.17210267406244
+       ]
+      ]
+     },
+     {
+      "nodeId": 622
+     },
+     {
+      "nodeId": 623,
+      "points": [
+       [
+        17.429162562556158,
+        65.99504769975458
+       ]
+      ]
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/196/2841920196.webp",
+    "id": 418,
+    "maxRanks": 15,
+    "mod": null,
+    "name": "刃舞",
+    "reqPointsSpent": 2,
+    "rewardType": 0,
+    "skill": 1690398,
+    "skillTags": [
+     "割喉",
+     "可灌注",
+     "傷害",
+     "物理",
+     "引導",
+     "移動",
+     "核心"
+    ],
+    "x": 22.249251,
+    "y": 66.110894
+   },
+   "419": {
+    "connections": [
+     {
+      "nodeId": 420
+     },
+     {
+      "nodeId": 421
+     },
+     {
+      "nodeId": 469
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 419,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 15,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 19.879037,
+    "y": 75.539066
+   },
+   "420": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 311,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/196/2841920196.webp",
+    "id": 420,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "飛舞刀刃",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 16.38961,
+    "y": 79.099871
+   },
+   "421": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 311,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/250/39097082.webp",
+    "id": 421,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "星辰裂片",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "射手",
+     "傷害"
+    ],
+    "x": 19.89765,
+    "y": 81.457217
+   },
+   "459": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 205,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/184/2489669816.webp",
+    "id": 459,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "接二連三",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "傷害",
+     "箭矢風暴"
+    ],
+    "x": 58.56803,
+    "y": 47.854259
+   },
+   "460": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 208,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/122/353880186.webp",
+    "id": 460,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "喧囂",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 58.589424,
+    "y": 57.249293
+   },
+   "461": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 102,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/86/750137174.webp",
+    "id": 461,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "衰弱打擊",
+    "reqPointsSpent": 30,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "冰冷",
+     "傷害",
+     "冰寒"
+    ],
+    "x": 25.182851,
+    "y": 32.494197
+   },
+   "462": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 105,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/90/166406234.webp",
+    "id": 462,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "行動範圍",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "傷害",
+     "移動"
+    ],
+    "x": 25.1703,
+    "y": 8.849073
+   },
+   "463": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 108,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/31/2780174111.webp",
+    "id": 463,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "荒疫爆發",
+    "reqPointsSpent": 30,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "傷害",
+     "爆擊"
+    ],
+    "x": 52.709822,
+    "y": 2.365832
+   },
+   "464": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 111,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/23/2825736727.webp",
+    "id": 464,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "匯流",
+    "reqPointsSpent": 30,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "冷卻時間",
+     "傷害",
+     "控場"
+    ],
+    "x": 73.259494,
+    "y": 15.964351
+   },
+   "465": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 114,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/197/4249947077.webp",
+    "id": 465,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "終結者",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "處決"
+    ],
+    "x": 75.601253,
+    "y": 28.959659
+   },
+   "466": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 202,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/8/983874568.webp",
+    "id": 466,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "扭曲雙刃",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "傷害",
+     "暗影"
+    ],
+    "x": 10.437402,
+    "y": 41.88721
+   },
+   "467": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/140/2916187532.webp",
+    "connections": [],
+    "exclusiveSetId": 214,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/3328799720.webp",
+    "id": 467,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "輸送者",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "機動",
+     "移動"
+    ],
+    "x": 6.9509,
+    "y": 56.087863
+   },
+   "468": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 211,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/3/3769175811.webp",
+    "id": 468,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "特技射擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 39.846788,
+    "y": 79.044911
+   },
+   "469": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 311,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/196/2841920196.webp",
+    "id": 469,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "榴彈跳躍者",
+    "reqPointsSpent": 32,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "榴彈",
+     "傷害"
+    ],
+    "x": 23.397774,
+    "y": 79.097042
+   },
+   "471": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 302,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/38/446244646.webp",
+    "id": 471,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "手段",
+    "reqPointsSpent": 34,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "傷害",
+     "暗影",
+     "控場"
+    ],
+    "x": 82.064645,
+    "y": 71.458702
+   },
+   "472": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 305,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/241/1800745969.webp",
+    "id": 472,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "惡性毒素",
+    "reqPointsSpent": 34,
+    "rewardType": 1,
+    "skill": 389667,
+    "skillTags": [
+     "傷害",
+     "毒素",
+     "削弱"
+    ],
+    "x": 90.361607,
+    "y": 87.940188
+   },
+   "473": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 308,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/36/1561866532.webp",
+    "id": 473,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "影戲",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "傷害",
+     "暗影",
+     "冷卻時間"
+    ],
+    "x": 82.094097,
+    "y": 97.420342
+   },
+   "474": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 402,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/89/2096441689.webp",
+    "id": 474,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "算計",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "壓制",
+     "爆擊"
+    ],
+    "x": 8.202472,
+    "y": 109.287236
+   },
+   "475": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 411,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/125/3996462973.webp",
+    "id": 475,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "暗影榴彈",
+    "reqPointsSpent": 36,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "暗影",
+     "傷害",
+     "暗影",
+     "能量",
+     "暈眩"
+    ],
+    "x": 17.538917,
+    "y": 131.751127
+   },
+   "476": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 408,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/211/3831419091.webp",
+    "id": 476,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "污染",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "傷害",
+     "毒素"
+    ],
+    "x": 59.767899,
+    "y": 109.279423
+   },
+   "477": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 405,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/155/3340286619.webp",
+    "id": 477,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "影舞者",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "閃躲"
+    ],
+    "x": 17.553608,
+    "y": 93.900232
+   },
+   "478": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 502,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/70/1565262918.webp",
+    "id": 478,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "影戲",
+    "reqPointsSpent": 38,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "暗影",
+     "傷害"
+    ],
+    "x": 72.651465,
+    "y": 142.340729
+   },
+   "479": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 505,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/120/7199608.webp",
+    "id": 479,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "酸蝕之環",
+    "reqPointsSpent": 38,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "傷害",
+     "毒素",
+     "能量"
+    ],
+    "x": 72.660236,
+    "y": 158.930788
+   },
+   "480": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 508,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/34/3825033762.webp",
+    "id": 480,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "水晶精煉",
+    "reqPointsSpent": 38,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "冰寒",
+     "傷害"
+    ],
+    "x": 25.798939,
+    "y": 150.608952
+   },
+   "481": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 608,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/225/914686433.webp",
+    "id": 481,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "季風",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "壓制",
+     "控場",
+     "傷害"
+    ],
+    "x": 72.666084,
+    "y": 184.89096
+   },
+   "483": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 602,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/161/1014847393.webp",
+    "id": 483,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "爆炸陷阱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "榴彈",
+     "震撼榴彈",
+     "傷害",
+     "控場"
+    ],
+    "x": 52.748995,
+    "y": 212.041255
+   },
+   "63": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/205/858665677.webp",
+    "connections": [],
+    "exclusiveSetId": 602,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/161/1014847393.webp",
+    "id": 63,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "驟死",
+    "reqPointsSpent": 40,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "壓制",
+     "傷害"
+    ],
+    "x": 45.683844,
+    "y": 212.04341
+   },
+   "485": {
+    "borderImageUrl": "https://wow.zamimg.com/d4/d4/texture/hash/75/678742091.webp",
+    "connections": [],
+    "exclusiveSetId": 605,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/219/1493282523.webp",
+    "id": 485,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "不懈",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "凶暴",
+     "傷害"
+    ],
+    "x": 25.748448,
+    "y": 184.879106
+   },
+   "489": {
+    "connections": [
+     {
+      "nodeId": 496
+     },
+     {
+      "nodeId": 497
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 489,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 5,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 33.979159,
+    "y": 26.586553
+   },
+   "490": {
+    "connections": [
+     {
+      "nodeId": 494
+     },
+     {
+      "nodeId": 495
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 490,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 9,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 32.194724,
+    "y": 31.280365
+   },
+   "494": {
+    "connections": [],
+    "exclusiveSetId": 101,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/41/7099689.webp",
+    "id": 494,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "治療",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "治療"
+    ],
+    "x": 32.185382,
+    "y": 34.832953
+   },
+   "495": {
+    "connections": [],
+    "exclusiveSetId": 101,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 495,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 29.265759,
+    "y": 34.810996
+   },
+   "496": {
+    "connections": [],
+    "exclusiveSetId": 103,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/171/898961067.webp",
+    "id": 496,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "施法速度",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "施法速度"
+    ],
+    "x": 31.010116,
+    "y": 23.016723
+   },
+   "497": {
+    "connections": [],
+    "exclusiveSetId": 103,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 497,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416057,
+    "skillTags": [
+     "控場",
+     "能量"
+    ],
+    "x": 33.964255,
+    "y": 23.036524
+   },
+   "499": {
+    "connections": [
+     {
+      "nodeId": 503
+     },
+     {
+      "nodeId": 504
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 499,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 5,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 34.56665,
+    "y": 10.053071
+   },
+   "501": {
+    "connections": [],
+    "exclusiveSetId": 104,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 501,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 32.182672,
+    "y": 18.332743
+   },
+   "502": {
+    "connections": [],
+    "exclusiveSetId": 104,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 502,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "壓制"
+    ],
+    "x": 29.267756,
+    "y": 18.292332
+   },
+   "503": {
+    "connections": [],
+    "exclusiveSetId": 106,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 503,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 31.670704,
+    "y": 6.644079
+   },
+   "504": {
+    "connections": [],
+    "exclusiveSetId": 106,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/15/1157853967.webp",
+    "id": 504,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "抗性",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 399111,
+    "skillTags": [
+     "抗性"
+    ],
+    "x": 34.536198,
+    "y": 6.680988
+   },
+   "506": {
+    "connections": [
+     {
+      "nodeId": 511
+     },
+     {
+      "nodeId": 514
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 506,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 5,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 45.666707,
+    "y": 11.805724
+   },
+   "498": {
+    "connections": [
+     {
+      "nodeId": 501
+     },
+     {
+      "nodeId": 502
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 498,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 9,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 32.191015,
+    "y": 14.76911
+   },
+   "505": {
+    "connections": [
+     {
+      "nodeId": 515
+     },
+     {
+      "nodeId": 516
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 505,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 9,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 52.717873,
+    "y": 9.442451
+   },
+   "511": {
+    "connections": [],
+    "exclusiveSetId": 107,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 511,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "控場",
+     "能量"
+    ],
+    "x": 42.162233,
+    "y": 11.80963
+   },
+   "514": {
+    "connections": [],
+    "exclusiveSetId": 107,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/1214347041.webp",
+    "id": 514,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "控場",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "控場",
+     "爆擊"
+    ],
+    "x": 42.148184,
+    "y": 8.851498
+   },
+   "515": {
+    "connections": [],
+    "exclusiveSetId": 109,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 515,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "skillTags": [
+     "壓制"
+    ],
+    "x": 56.256001,
+    "y": 6.498866
+   },
+   "516": {
+    "connections": [],
+    "exclusiveSetId": 109,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/143/3968716431.webp",
+    "id": 516,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "貫穿",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 364877,
+    "x": 56.240126,
+    "y": 9.446626
+   },
+   "518": {
+    "connections": [
+     {
+      "nodeId": 522
+     },
+     {
+      "nodeId": 523
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 518,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 5,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 63.840395,
+    "y": 10.042159
+   },
+   "519": {
+    "connections": [
+     {
+      "nodeId": 521
+     },
+     {
+      "nodeId": 524
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 519,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 9,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 66.222091,
+    "y": 14.770187
+   },
+   "521": {
+    "connections": [],
+    "exclusiveSetId": 112,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/143/3968716431.webp",
+    "id": 521,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "貫穿",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "x": 69.123243,
+    "y": 18.312672
+   },
+   "522": {
+    "connections": [],
+    "exclusiveSetId": 110,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/3549828161.webp",
+    "id": 522,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "爆擊機率",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "爆擊"
+    ],
+    "x": 63.835117,
+    "y": 6.501022
+   },
+   "523": {
+    "connections": [],
+    "exclusiveSetId": 110,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 523,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 66.820706,
+    "y": 6.51557
+   },
+   "524": {
+    "connections": [],
+    "exclusiveSetId": 112,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 524,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "削弱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 363402,
+    "skillTags": [
+     "削弱"
+    ],
+    "x": 66.220308,
+    "y": 18.300414
+   },
+   "525": {
+    "connections": [
+     {
+      "nodeId": 528
+     },
+     {
+      "nodeId": 529
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 525,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 5,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 64.446712,
+    "y": 26.533613
+   },
+   "526": {
+    "connections": [
+     {
+      "nodeId": 530
+     },
+     {
+      "nodeId": 531
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/7/1777188871.webp",
+    "id": 526,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 9,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">基本</span>技能可造成傷害，且隨時都能施放",
+    "x": 66.209325,
+    "y": 31.296126
+   },
+   "528": {
+    "connections": [],
+    "exclusiveSetId": 113,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 528,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 64.440508,
+    "y": 23.017127
+   },
+   "529": {
+    "connections": [],
+    "exclusiveSetId": 113,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 529,
+    "maxRanks": 1,
+    "mod": 18,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 67.392507,
+    "y": 23.016318
+   },
+   "530": {
+    "connections": [],
+    "exclusiveSetId": 115,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 530,
+    "maxRanks": 1,
+    "mod": 16,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "凶暴"
+    ],
+    "x": 69.144708,
+    "y": 34.839284
+   },
+   "531": {
+    "connections": [],
+    "exclusiveSetId": 115,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 531,
+    "maxRanks": 1,
+    "mod": 14,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416272,
+    "skillTags": [
+     "壓制"
+    ],
+    "x": 66.220308,
+    "y": 34.859221
+   },
+   "584": {
+    "connections": [
+     {
+      "nodeId": 586
+     },
+     {
+      "nodeId": 587
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 584,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 17.510534,
+    "y": 40.726992
+   },
+   "585": {
+    "connections": [
+     {
+      "nodeId": 588
+     },
+     {
+      "nodeId": 589
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 585,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 19.837603,
+    "y": 36.002466
+   },
+   "586": {
+    "connections": [],
+    "exclusiveSetId": 201,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 586,
+    "maxRanks": 1,
+    "mod": 17,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 17.526081,
+    "y": 44.241593
+   },
+   "587": {
+    "connections": [],
+    "exclusiveSetId": 201,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 587,
+    "maxRanks": 1,
+    "mod": 13,
+    "name": "控場或削弱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "控場",
+     "傷害",
+     "削弱"
+    ],
+    "x": 14.573225,
+    "y": 44.233645
+   },
+   "588": {
+    "connections": [],
+    "exclusiveSetId": 203,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/209/1994634449.webp",
+    "id": 588,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "能量消耗降低",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 16.926752,
+    "y": 32.473587
+   },
+   "589": {
+    "connections": [],
+    "exclusiveSetId": 203,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/1620674625.webp",
+    "id": 589,
+    "maxRanks": 1,
+    "mod": 15,
+    "name": "傷害提高與處決",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 398258,
+    "skillTags": [
+     "傷害",
+     "處決"
+    ],
+    "x": 19.839956,
+    "y": 32.469815
+   },
+   "591": {
+    "connections": [
+     {
+      "nodeId": 593
+     },
+     {
+      "nodeId": 595
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 591,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 49.198644,
+    "y": 41.938398
+   },
+   "592": {
+    "connections": [
+     {
+      "nodeId": 596
+     },
+     {
+      "nodeId": 597
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 592,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 51.577038,
+    "y": 46.684611
+   },
+   "593": {
+    "connections": [],
+    "exclusiveSetId": 204,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/209/1994634449.webp",
+    "id": 593,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "能量消耗降低",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 52.153161,
+    "y": 38.395913
+   },
+   "595": {
+    "connections": [],
+    "exclusiveSetId": 204,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 595,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "易傷或削弱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "易傷",
+     "削弱",
+     "傷害"
+    ],
+    "x": 49.201811,
+    "y": 38.385945
+   },
+   "596": {
+    "connections": [],
+    "exclusiveSetId": 206,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/171/898961067.webp",
+    "id": 596,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "施法速度",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "施法速度"
+    ],
+    "x": 54.486042,
+    "y": 50.231407
+   },
+   "597": {
+    "connections": [],
+    "exclusiveSetId": 206,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 597,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 439762,
+    "skillTags": [
+     "壓制",
+     "傷害"
+    ],
+    "x": 51.570335,
+    "y": 50.207429
+   },
+   "599": {
+    "connections": [
+     {
+      "nodeId": 601
+     },
+     {
+      "nodeId": 602
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 599,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 49.764115,
+    "y": 58.477134
+   },
+   "600": {
+    "connections": [
+     {
+      "nodeId": 603
+     },
+     {
+      "nodeId": 604
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 600,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 51.558083,
+    "y": 63.197484
+   },
+   "601": {
+    "connections": [],
+    "exclusiveSetId": 207,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/3549828161.webp",
+    "id": 601,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "爆擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "爆擊"
+    ],
+    "x": 49.774855,
+    "y": 54.925758
+   },
+   "602": {
+    "connections": [],
+    "exclusiveSetId": 207,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/139/1587379851.webp",
+    "id": 602,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "獲得能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "易傷",
+     "削弱",
+     "能量"
+    ],
+    "x": 52.741842,
+    "y": 54.935592
+   },
+   "603": {
+    "connections": [],
+    "exclusiveSetId": 209,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 603,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "凶暴",
+     "傷害"
+    ],
+    "x": 54.461011,
+    "y": 66.76233
+   },
+   "604": {
+    "connections": [],
+    "exclusiveSetId": 209,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/143/3968716431.webp",
+    "id": 604,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "額外投射攻擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355926,
+    "skillTags": [
+     "壓制",
+     "傷害"
+    ],
+    "x": 51.560201,
+    "y": 66.730404
+   },
+   "606": {
+    "connections": [
+     {
+      "nodeId": 609
+     },
+     {
+      "nodeId": 610
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 606,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 18.71076,
+    "y": 52.506717
+   },
+   "607": {
+    "connections": [
+     {
+      "nodeId": 611
+     },
+     {
+      "nodeId": 612
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 607,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 16.37064,
+    "y": 59.63843
+   },
+   "609": {
+    "connections": [],
+    "exclusiveSetId": 215,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/198/3616384966.webp",
+    "id": 609,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "強韌",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "強韌"
+    ],
+    "x": 18.72381,
+    "y": 48.963289
+   },
+   "610": {
+    "connections": [],
+    "exclusiveSetId": 215,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/171/898961067.webp",
+    "id": 610,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "施法速度",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "施法速度"
+    ],
+    "x": 15.712905,
+    "y": 48.94699
+   },
+   "611": {
+    "connections": [],
+    "exclusiveSetId": 213,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 611,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "閃躲",
+     "決心"
+    ],
+    "x": 13.462927,
+    "y": 63.172967
+   },
+   "612": {
+    "connections": [],
+    "exclusiveSetId": 213,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/1620674625.webp",
+    "id": 612,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "傷害提高",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358339,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 16.376559,
+    "y": 63.16273
+   },
+   "614": {
+    "connections": [
+     {
+      "nodeId": 617
+     },
+     {
+      "nodeId": 618
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 614,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 38.663321,
+    "y": 69.640582
+   },
+   "615": {
+    "connections": [
+     {
+      "nodeId": 619
+     },
+     {
+      "nodeId": 620
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 615,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 33.980514,
+    "y": 72.022983
+   },
+   "617": {
+    "connections": [],
+    "exclusiveSetId": 210,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/1620674625.webp",
+    "id": 617,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "傷害提高",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 42.156099,
+    "y": 69.649338
+   },
+   "618": {
+    "connections": [],
+    "exclusiveSetId": 210,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/1214347041.webp",
+    "id": 618,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "緩速",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "x": 42.152676,
+    "y": 72.653809
+   },
+   "619": {
+    "connections": [],
+    "exclusiveSetId": 212,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 619,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "易傷",
+     "傷害"
+    ],
+    "x": 30.45978,
+    "y": 72.015574
+   },
+   "620": {
+    "connections": [],
+    "exclusiveSetId": 212,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 620,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 377137,
+    "skillTags": [
+     "凶暴",
+     "傷害"
+    ],
+    "x": 30.4744,
+    "y": 75.000109
+   },
+   "622": {
+    "connections": [
+     {
+      "nodeId": 624
+     },
+     {
+      "nodeId": 625
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 622,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 10,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 22.251105,
+    "y": 72.010186
+   },
+   "623": {
+    "connections": [
+     {
+      "nodeId": 626
+     },
+     {
+      "nodeId": 627
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/238/3047367406.webp",
+    "id": 623,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 6,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">核心</span>技能會消耗人物資源以施展強大的攻擊",
+    "x": 17.555961,
+    "y": 69.661596
+   },
+   "624": {
+    "connections": [],
+    "exclusiveSetId": 312,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/234/2307159530.webp",
+    "id": 624,
+    "maxRanks": 1,
+    "mod": 4,
+    "name": "貫穿與範圍",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "x": 25.779042,
+    "y": 72.020828
+   },
+   "625": {
+    "connections": [],
+    "exclusiveSetId": 312,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/113/1014279793.webp",
+    "id": 625,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "幸運觸發",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "幸運觸發"
+    ],
+    "x": 25.761998,
+    "y": 74.981789
+   },
+   "626": {
+    "connections": [],
+    "exclusiveSetId": 310,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/147/146159251.webp",
+    "id": 626,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "緩速與移動速度",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "控場",
+     "移動"
+    ],
+    "x": 14.011622,
+    "y": 72.661352
+   },
+   "627": {
+    "connections": [],
+    "exclusiveSetId": 310,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/209/1994634449.webp",
+    "id": 627,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "能量消耗降低",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 1690398,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 13.995577,
+    "y": 69.654861
+   },
+   "629": {
+    "connections": [
+     {
+      "nodeId": 631
+     },
+     {
+      "nodeId": 632
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 629,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 7,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 72.668366,
+    "y": 65.507413
+   },
+   "630": {
+    "connections": [
+     {
+      "nodeId": 633
+     },
+     {
+      "nodeId": 634
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 630,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 11,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 75.053699,
+    "y": 70.232478
+   },
+   "631": {
+    "connections": [],
+    "exclusiveSetId": 301,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 631,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 72.672431,
+    "y": 61.978534
+   },
+   "632": {
+    "connections": [],
+    "exclusiveSetId": 301,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 632,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "冷卻時間"
+    ],
+    "x": 75.594764,
+    "y": 61.984057
+   },
+   "633": {
+    "connections": [],
+    "exclusiveSetId": 303,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/41/3921071145.webp",
+    "id": 633,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "無阻",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "能量",
+     "冷卻時間",
+     "無阻"
+    ],
+    "x": 77.992719,
+    "y": 73.774289
+   },
+   "634": {
+    "connections": [],
+    "exclusiveSetId": 303,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/234/2307159530.webp",
+    "id": 634,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "劈砍",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 355606,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 75.062328,
+    "y": 73.764051
+   },
+   "636": {
+    "connections": [
+     {
+      "nodeId": 638
+     },
+     {
+      "nodeId": 639
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 636,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 7,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 81.451766,
+    "y": 80.825852
+   },
+   "637": {
+    "connections": [
+     {
+      "nodeId": 640
+     },
+     {
+      "nodeId": 641
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 637,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 11,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 83.23991,
+    "y": 87.921464
+   },
+   "638": {
+    "connections": [],
+    "exclusiveSetId": 304,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/160/833791648.webp",
+    "id": 638,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "持續時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "x": 81.406624,
+    "y": 77.328628
+   },
+   "639": {
+    "connections": [],
+    "exclusiveSetId": 304,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 639,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "skillTags": [
+     "凶暴"
+    ],
+    "x": 84.432363,
+    "y": 77.270839
+   },
+   "640": {
+    "connections": [],
+    "exclusiveSetId": 306,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/71/835918151.webp",
+    "id": 640,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "爆擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "skillTags": [
+     "易傷",
+     "爆擊"
+    ],
+    "x": 86.205246,
+    "y": 91.46314
+   },
+   "641": {
+    "connections": [],
+    "exclusiveSetId": 306,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/234/2307159530.webp",
+    "id": 641,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "範圍",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 389667,
+    "x": 83.223579,
+    "y": 91.454115
+   },
+   "643": {
+    "connections": [
+     {
+      "nodeId": 647
+     },
+     {
+      "nodeId": 648
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 643,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 11,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 75.023391,
+    "y": 103.328377
+   },
+   "644": {
+    "connections": [
+     {
+      "nodeId": 645
+     },
+     {
+      "nodeId": 646
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/216/1555000792.webp",
+    "id": 644,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 7,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">靈巧</span>技能賦予你矯健的身手，在戰場上迅速變換位置",
+    "x": 73.286165,
+    "y": 98.596456
+   },
+   "645": {
+    "connections": [],
+    "exclusiveSetId": 307,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/71/835918151.webp",
+    "id": 645,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "爆擊機率",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "爆擊"
+    ],
+    "x": 73.288804,
+    "y": 95.062727
+   },
+   "646": {
+    "connections": [],
+    "exclusiveSetId": 307,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 646,
+    "maxRanks": 1,
+    "mod": 8,
+    "name": "削弱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "削弱"
+    ],
+    "x": 76.202151,
+    "y": 95.039827
+   },
+   "647": {
+    "connections": [],
+    "exclusiveSetId": 309,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/2920834280.webp",
+    "id": 647,
+    "maxRanks": 1,
+    "mod": 6,
+    "name": "使用次數與冷卻時間縮短",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "冷卻時間"
+    ],
+    "x": 77.989582,
+    "y": 106.863547
+   },
+   "648": {
+    "connections": [],
+    "exclusiveSetId": 309,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 648,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358761,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 75.033446,
+    "y": 106.848905
+   },
+   "650": {
+    "connections": [
+     {
+      "nodeId": 652
+     },
+     {
+      "nodeId": 653
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 650,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 17,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 15.247078,
+    "y": 116.358061
+   },
+   "651": {
+    "connections": [
+     {
+      "nodeId": 654
+     },
+     {
+      "nodeId": 655
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 651,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 12,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 17.562665,
+    "y": 109.307863
+   },
+   "652": {
+    "connections": [],
+    "exclusiveSetId": 401,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 652,
+    "maxRanks": 1,
+    "mod": 14,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "凶暴"
+    ],
+    "x": 15.193877,
+    "y": 119.920052
+   },
+   "653": {
+    "connections": [],
+    "exclusiveSetId": 401,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/41/3921071145.webp",
+    "id": 653,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "無阻",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "無阻"
+    ],
+    "x": 12.261846,
+    "y": 119.912266
+   },
+   "654": {
+    "connections": [],
+    "exclusiveSetId": 403,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 654,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 14.597258,
+    "y": 105.697348
+   },
+   "655": {
+    "connections": [],
+    "exclusiveSetId": 403,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/191/4274383807.webp",
+    "id": 655,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 794965,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 17.554535,
+    "y": 105.713203
+   },
+   "657": {
+    "connections": [
+     {
+      "nodeId": 662
+     },
+     {
+      "nodeId": 663
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 657,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 12,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 26.360827,
+    "y": 125.801859
+   },
+   "658": {
+    "connections": [
+     {
+      "nodeId": 660
+     },
+     {
+      "nodeId": 661
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 658,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 17,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 24.567121,
+    "y": 130.539316
+   },
+   "660": {
+    "connections": [],
+    "exclusiveSetId": 410,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/2920834280.webp",
+    "id": 660,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "使用次數或能量消耗降低",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "冷卻時間",
+     "能量"
+    ],
+    "x": 24.58609,
+    "y": 134.069408
+   },
+   "661": {
+    "connections": [],
+    "exclusiveSetId": 410,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 661,
+    "maxRanks": 1,
+    "mod": 7,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 21.645644,
+    "y": 134.082071
+   },
+   "662": {
+    "connections": [],
+    "exclusiveSetId": 412,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/234/2307159530.webp",
+    "id": 662,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "範圍",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "x": 23.390571,
+    "y": 122.270555
+   },
+   "663": {
+    "connections": [],
+    "exclusiveSetId": 412,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/160/833791648.webp",
+    "id": 663,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "延長持續時間與提高傷害",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 356162,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 26.321747,
+    "y": 122.275269
+   },
+   "665": {
+    "connections": [
+     {
+      "nodeId": 667
+     },
+     {
+      "nodeId": 668
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 665,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 17,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 52.729719,
+    "y": 116.359449
+   },
+   "666": {
+    "connections": [
+     {
+      "nodeId": 669
+     },
+     {
+      "nodeId": 670
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 666,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 12,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 50.357836,
+    "y": 109.281803
+   },
+   "667": {
+    "connections": [],
+    "exclusiveSetId": 409,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 667,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 52.734896,
+    "y": 119.887561
+   },
+   "668": {
+    "connections": [],
+    "exclusiveSetId": 409,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/2920834280.webp",
+    "id": 668,
+    "maxRanks": 1,
+    "mod": 14,
+    "name": "使用次數",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "x": 55.668461,
+    "y": 119.916832
+   },
+   "669": {
+    "connections": [],
+    "exclusiveSetId": 407,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/153/4204752281.webp",
+    "id": 669,
+    "maxRanks": 1,
+    "mod": 5,
+    "name": "擊倒",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "控場"
+    ],
+    "x": 50.340585,
+    "y": 105.705605
+   },
+   "670": {
+    "connections": [],
+    "exclusiveSetId": 407,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 670,
+    "maxRanks": 1,
+    "mod": 16,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 416528,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 53.334517,
+    "y": 105.718295
+   },
+   "672": {
+    "connections": [
+     {
+      "nodeId": 676
+     },
+     {
+      "nodeId": 677
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 672,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 12,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 26.900608,
+    "y": 95.074029
+   },
+   "673": {
+    "connections": [
+     {
+      "nodeId": 674
+     },
+     {
+      "nodeId": 675
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/193/2660955585.webp",
+    "id": 673,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 17,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">欺敵</span>技能以詭計多端的方式來智取與削弱敵人",
+    "x": 24.570472,
+    "y": 99.830372
+   },
+   "674": {
+    "connections": [],
+    "exclusiveSetId": 404,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/41/7099689.webp",
+    "id": 674,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "治療",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "治療"
+    ],
+    "x": 24.574109,
+    "y": 103.406883
+   },
+   "675": {
+    "connections": [],
+    "exclusiveSetId": 404,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/232/2920834280.webp",
+    "id": 675,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "消耗機率",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "x": 21.624749,
+    "y": 103.395514
+   },
+   "676": {
+    "connections": [],
+    "exclusiveSetId": 406,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/3549828161.webp",
+    "id": 676,
+    "maxRanks": 1,
+    "mod": 1,
+    "name": "爆擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "爆擊"
+    ],
+    "x": 24.020066,
+    "y": 91.701569
+   },
+   "677": {
+    "connections": [],
+    "exclusiveSetId": 406,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/147/146159251.webp",
+    "id": 677,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "移動速度",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 786381,
+    "skillTags": [
+     "移動"
+    ],
+    "x": 26.912232,
+    "y": 91.675032
+   },
+   "679": {
+    "connections": [
+     {
+      "nodeId": 681
+     },
+     {
+      "nodeId": 682
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 679,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 18,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 63.266739,
+    "y": 136.468782
+   },
+   "680": {
+    "connections": [
+     {
+      "nodeId": 683
+     },
+     {
+      "nodeId": 684
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 680,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 21,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 65.620409,
+    "y": 141.146565
+   },
+   "681": {
+    "connections": [],
+    "exclusiveSetId": 501,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 681,
+    "maxRanks": 1,
+    "mod": 3,
+    "name": "易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "易傷"
+    ],
+    "x": 63.279933,
+    "y": 132.871338
+   },
+   "682": {
+    "connections": [],
+    "exclusiveSetId": 501,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/160/833791648.webp",
+    "id": 682,
+    "maxRanks": 1,
+    "mod": 9,
+    "name": "持續時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "x": 66.2432,
+    "y": 132.877534
+   },
+   "683": {
+    "connections": [],
+    "exclusiveSetId": 503,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 683,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "凶暴"
+    ],
+    "x": 68.54809,
+    "y": 144.715856
+   },
+   "684": {
+    "connections": [],
+    "exclusiveSetId": 503,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 684,
+    "maxRanks": 1,
+    "mod": 13,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 380288,
+    "skillTags": [
+     "壓制"
+    ],
+    "x": 65.627897,
+    "y": 144.738218
+   },
+   "686": {
+    "connections": [
+     {
+      "nodeId": 688
+     },
+     {
+      "nodeId": 689
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 686,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 18,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 63.843247,
+    "y": 153.016813
+   },
+   "687": {
+    "connections": [
+     {
+      "nodeId": 690
+     },
+     {
+      "nodeId": 691
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 687,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 21,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 65.630749,
+    "y": 157.728676
+   },
+   "688": {
+    "connections": [],
+    "exclusiveSetId": 504,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/191/4274383807.webp",
+    "id": 688,
+    "maxRanks": 1,
+    "mod": 10,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 63.860077,
+    "y": 149.460857
+   },
+   "689": {
+    "connections": [],
+    "exclusiveSetId": 504,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/160/833791648.webp",
+    "id": 689,
+    "maxRanks": 1,
+    "mod": 16,
+    "name": "持續時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "凶暴"
+    ],
+    "x": 66.802307,
+    "y": 149.456547
+   },
+   "690": {
+    "connections": [],
+    "exclusiveSetId": 506,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 690,
+    "maxRanks": 1,
+    "mod": 12,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "冷卻時間",
+     "幸運觸發"
+    ],
+    "x": 68.553153,
+    "y": 161.293387
+   },
+   "691": {
+    "connections": [],
+    "exclusiveSetId": 506,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/84/2281909844.webp",
+    "id": 691,
+    "maxRanks": 1,
+    "mod": 14,
+    "name": "爆擊",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 358508,
+    "skillTags": [
+     "爆擊",
+     "傷害",
+     "毒素"
+    ],
+    "x": 65.625971,
+    "y": 161.305241
+   },
+   "693": {
+    "connections": [
+     {
+      "nodeId": 697
+     },
+     {
+      "nodeId": 698
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 693,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 18,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 35.142872,
+    "y": 143.511724
+   },
+   "694": {
+    "connections": [
+     {
+      "nodeId": 695
+     },
+     {
+      "nodeId": 696
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/62/518839358.webp",
+    "id": 694,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 21,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">灌注</span>技能可為你的攻擊附加強大的元素效果",
+    "x": 32.776794,
+    "y": 150.603429
+   },
+   "695": {
+    "connections": [],
+    "exclusiveSetId": 507,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/5/744033029.webp",
+    "id": 695,
+    "maxRanks": 1,
+    "mod": 18,
+    "name": "壓制",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "壓制",
+     "凍結"
+    ],
+    "x": 32.780431,
+    "y": 154.17986
+   },
+   "696": {
+    "connections": [],
+    "exclusiveSetId": 507,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 696,
+    "maxRanks": 1,
+    "mod": 16,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "冰冷",
+     "決心"
+    ],
+    "x": 29.855603,
+    "y": 154.201278
+   },
+   "697": {
+    "connections": [],
+    "exclusiveSetId": 509,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 697,
+    "maxRanks": 1,
+    "mod": 14,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "冷卻時間"
+    ],
+    "x": 32.180461,
+    "y": 140.006283
+   },
+   "698": {
+    "connections": [],
+    "exclusiveSetId": 509,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/191/4274383807.webp",
+    "id": 698,
+    "maxRanks": 1,
+    "mod": 2,
+    "name": "能量",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 359246,
+    "skillTags": [
+     "能量"
+    ],
+    "x": 35.144584,
+    "y": 139.997258
+   },
+   "699": {
+    "connections": [
+     {
+      "nodeId": 68
+     },
+     {
+      "nodeId": 483
+     },
+     {
+      "nodeId": 63
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 699,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 25,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 49.20569,
+    "y": 208.475735
+   },
+   "703": {
+    "connections": [
+     {
+      "nodeId": 705
+     },
+     {
+      "nodeId": 706
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 703,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 22,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 53.898909,
+    "y": 202.609042
+   },
+   "704": {
+    "connections": [
+     {
+      "nodeId": 707
+     },
+     {
+      "nodeId": 708
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 704,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 24,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 44.520965,
+    "y": 204.956016
+   },
+   "705": {
+    "connections": [],
+    "exclusiveSetId": 601,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 705,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "精英怪物",
+     "冷卻時間"
+    ],
+    "x": 57.411591,
+    "y": 202.60096
+   },
+   "706": {
+    "connections": [],
+    "exclusiveSetId": 601,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/199/1539931079.webp",
+    "id": 706,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "閃躲",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "閃躲"
+    ],
+    "x": 57.415085,
+    "y": 205.577008
+   },
+   "707": {
+    "connections": [],
+    "exclusiveSetId": 603,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 707,
+    "maxRanks": 1,
+    "mod": 13,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "決心",
+     "傷害"
+    ],
+    "x": 40.957442,
+    "y": 207.925329
+   },
+   "708": {
+    "connections": [],
+    "exclusiveSetId": 603,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 708,
+    "maxRanks": 1,
+    "mod": 15,
+    "name": "削弱",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 421161,
+    "skillTags": [
+     "削弱"
+    ],
+    "x": 40.966499,
+    "y": 204.929075
+   },
+   "709": {
+    "connections": [
+     {
+      "nodeId": 62
+     },
+     {
+      "nodeId": 67
+     },
+     {
+      "nodeId": 485
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 709,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 25,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 29.286797,
+    "y": 188.425901
+   },
+   "713": {
+    "connections": [
+     {
+      "nodeId": 715
+     },
+     {
+      "nodeId": 716
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 713,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 24,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 32.780075,
+    "y": 193.197708
+   },
+   "714": {
+    "connections": [
+     {
+      "nodeId": 717
+     },
+     {
+      "nodeId": 718
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 714,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 22,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 35.157349,
+    "y": 183.690465
+   },
+   "715": {
+    "connections": [],
+    "exclusiveSetId": 604,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 715,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "冷卻時間"
+    ],
+    "x": 32.774227,
+    "y": 196.680923
+   },
+   "716": {
+    "connections": [],
+    "exclusiveSetId": 604,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 716,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "決心",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "決心"
+    ],
+    "x": 29.874073,
+    "y": 196.689544
+   },
+   "717": {
+    "connections": [],
+    "exclusiveSetId": 606,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/41/3921071145.webp",
+    "id": 717,
+    "maxRanks": 1,
+    "mod": 15,
+    "name": "無阻",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "無阻"
+    ],
+    "x": 32.199359,
+    "y": 180.139089
+   },
+   "718": {
+    "connections": [],
+    "exclusiveSetId": 606,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/236/1711395052.webp",
+    "id": 718,
+    "maxRanks": 1,
+    "mod": 13,
+    "name": "削弱與易傷",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 357628,
+    "skillTags": [
+     "削弱",
+     "易傷"
+    ],
+    "x": 35.130535,
+    "y": 180.126696
+   },
+   "719": {
+    "connections": [
+     {
+      "nodeId": 61
+     },
+     {
+      "nodeId": 66
+     },
+     {
+      "nodeId": 481
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 719,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 25,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 69.147704,
+    "y": 188.429404
+   },
+   "723": {
+    "connections": [
+     {
+      "nodeId": 725
+     },
+     {
+      "nodeId": 726
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 723,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 22,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 63.269877,
+    "y": 183.689926
+   },
+   "724": {
+    "connections": [
+     {
+      "nodeId": 727
+     },
+     {
+      "nodeId": 728
+     }
+    ],
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/10/35213322.webp",
+    "id": 724,
+    "maxRanks": 0,
+    "mod": null,
+    "reqPointsSpent": 24,
+    "rewardType": null,
+    "rootNodeType": 2,
+    "skill": 0,
+    "tooltip": "<span style=\"color: #E3E0D9\">絕招</span>技能可重創敵人，扭轉戰場局勢",
+    "x": 65.64216,
+    "y": 193.156893
+   },
+   "725": {
+    "connections": [],
+    "exclusiveSetId": 607,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/53/1643528245.webp",
+    "id": 725,
+    "maxRanks": 1,
+    "mod": 0,
+    "name": "冷卻時間",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "冷卻時間"
+    ],
+    "x": 63.251407,
+    "y": 180.164548
+   },
+   "726": {
+    "connections": [],
+    "exclusiveSetId": 607,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/65/1620674625.webp",
+    "id": 726,
+    "maxRanks": 1,
+    "mod": 15,
+    "name": "雙倍傷害",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "傷害"
+    ],
+    "x": 66.229008,
+    "y": 180.150808
+   },
+   "727": {
+    "connections": [],
+    "exclusiveSetId": 609,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/33/3169811489.webp",
+    "id": 727,
+    "maxRanks": 1,
+    "mod": 13,
+    "name": "凶暴",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "凶暴",
+     "傷害"
+    ],
+    "x": 68.546236,
+    "y": 196.7212
+   },
+   "728": {
+    "connections": [],
+    "exclusiveSetId": 609,
+    "iconUrl": "https://wow.zamimg.com/d4/d4/texture/hash/171/898961067.webp",
+    "id": 728,
+    "maxRanks": 1,
+    "mod": 11,
+    "name": "施法速度與幸運觸發",
+    "reqPointsSpent": 2,
+    "rewardType": 1,
+    "skill": 400232,
+    "skillTags": [
+     "施法速度",
+     "幸運觸發"
+    ],
+    "x": 65.64651,
+    "y": 196.691295
+   }
+  },
+  "classIndex": 3,
+  "slug": "rogue",
+  "maxPoints": 71,
+  "name": "俠盜"
+ }
+}
