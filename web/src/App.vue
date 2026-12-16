@@ -82,5 +82,7 @@ onUnmounted(() => { document.removeEventListener("keydown", onKey); document.rem
     </RouterView>
     <Sidebar />
   </div>
+  <!-- 暴雪粉絲網站授權（非商業）要求全站附版權、商標聲明 -->
+  <footer class="legal">《暗黑破壞神 IV》為 Blizzard Entertainment, Inc. 的商標，本站為非官方粉絲工具，與暴雪無關，亦未經其認可。</footer>
   <BackToTop />
 </template>

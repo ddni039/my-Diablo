@@ -255,6 +255,7 @@ a.card:hover h3, .grid > .card:hover h3 { text-shadow: 0 0 12px color-mix(in srg
 
 /* 頁尾：沒有分隔線，原創廢墟剪影貼齊頁面底部、往上淡出 */
 .site-footer { margin-top: 72px; padding: 24px 0 200px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; position: relative; isolation: isolate; }
+.legal { max-width: 1400px; margin: 0 auto; padding: 16px 20px 32px; color: var(--muted); font-size: 12px; text-align: center; }
 .site-footer::before { content: ""; position: absolute; inset: auto 0 -64px; height: 300px; z-index: -1; background: url(/img/footer-bg.svg) center bottom / cover no-repeat;
   mask-image: linear-gradient(transparent, #000 45%, #000 80%, transparent), linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); mask-composite: intersect; }
 .visitors strong { color: var(--gold-hi); font-variant-numeric: tabular-nums; text-shadow: 0 0 10px color-mix(in srgb, var(--ember) 45%, transparent); }

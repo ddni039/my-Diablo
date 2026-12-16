@@ -33,7 +33,6 @@ onMounted(async () => {
     </section>
 
     <footer class="site-footer">
-      <span>非官方粉絲網站，與暴雪娛樂無關。</span>
       <span class="visitors">累計訪客 <strong>{{ visitors }}</strong> 人</span>
     </footer>
   </main>
