@@ -1,7 +1,7 @@
 // 執行：node test/skillTree.test.mjs
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize } from "../web/src/skillTree.js";
+import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize, layoutTree, exclusiveSiblings, excluded, removalImpact } from "../web/src/skillTree.js";
 import { MAX_POINTS, PRESETS, clampPoints, presetFor } from "../web/src/skillPoints.js";
 
 const n = (id, type, o = {}) => ({ id, type, maxRanks: type === "active" ? 15 : type === "mod" ? 1 : 0, ...o });
@@ -269,3 +269,101 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
   }
 }
 console.log("skillTree 各職業資料 ok");
+
+// ── layoutTree：每個職業的版面健檢（技能、樞紐 x 不變；子節點往遠離樞紐的方向展開）──
+const R = { hub: 4.5, active: 3, mod: 1.45, joint: 0.9 };
+for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(f)).sort()) {
+  const cls = file.slice(10, -5);
+  const ck = (cond, msg) => assert.ok(cond, `[${cls}] layoutTree ${msg}`);
+  const d = JSON.parse(readFileSync(new URL(file, dataDir)));
+  const before = structuredClone(d);
+  const L = layoutTree(d), { pos, H } = L;
+  const nodes = Object.values(d.nodes);
+  // 1. 位置有限、在範圍內
+  for (const x of nodes) {
+    const p = pos[x.id];
+    ck(p && Number.isFinite(p.x) && Number.isFinite(p.y), `節點 ${x.id} 沒有有限的位置`);
+    ck(p.y >= 0 && p.y <= H, `節點 ${x.id} 的 y=${p.y} 超出 [0, ${H}]`);
+    ck(p.x >= -2.5 && p.x <= 102.5, `節點 ${x.id} 的 x=${p.x} 超出 [-2.5, 102.5]`);
+  }
+  // 2. 不重疊（盒狀判定，不含演算法的 0.3 間距）
+  for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
+    const a = nodes[i], b = nodes[j], r = R[a.type] + R[b.type];
+    ck(!(Math.abs(pos[a.id].x - pos[b.id].x) < r && Math.abs(pos[a.id].y - pos[b.id].y) < r), `節點 ${a.id}（${a.type}）與 ${b.id}（${b.type}）重疊`);
+  }
+  // 3. 樞紐、技能保留原 x；樞紐上下順序不變
+  for (const x of nodes.filter(x => x.type === "hub" || x.type === "active")) ck(pos[x.id].x === x.x, `${x.type} ${x.id} 的 x 被改動`);
+  const hubs = nodes.filter(x => x.type === "hub");
+  const byOld = hubs.map(h => h.id).sort((p, q) => d.nodes[p].y - d.nodes[q].y);
+  const byNew = hubs.map(h => h.id).sort((p, q) => pos[p].y - pos[q].y);
+  assert.deepEqual(byNew, byOld, `[${cls}] layoutTree 樞紐上下順序改變`);
+  // 4. 子節點都在遠離樞紐的那一側；同一廣度深度的 x 相同
+  const seen = new Set();
+  for (const a of nodes.filter(x => x.type === "active")) {
+    const h = hubs.find(h => (h.to ?? []).some(t => t.id === a.id));
+    const dir = a.x < (h?.x ?? 50) ? -1 : 1;
+    const depth = { [a.id]: 0 }, q = [a.id], xAt = {};
+    while (q.length) {
+      const id = q.shift();
+      for (const t of d.nodes[id].to ?? []) {
+        const m = d.nodes[t.id];
+        if (!m || m.type === "hub" || m.type === "active" || t.id in depth || seen.has(t.id)) continue;
+        depth[t.id] = depth[id] + 1; q.push(t.id); seen.add(t.id);
+        ck((pos[t.id].x - a.x) * dir > 0, `技能 ${a.id} 的子節點 ${t.id} 不在遠離樞紐的那一側`);
+        xAt[depth[t.id]] ??= pos[t.id].x;
+        ck(xAt[depth[t.id]] === pos[t.id].x, `技能 ${a.id} 深度 ${depth[t.id]} 的節點 x 不一致`);
+      }
+    }
+  }
+  // 5. 確定性、不改動輸入
+  assert.deepEqual(layoutTree(d), L, `[${cls}] layoutTree 兩次結果不同`);
+  assert.deepEqual(d, before, `[${cls}] layoutTree 改動了輸入`);
+  // 6. 高度沒有失控
+  ck(H <= 2 * d.size[1], `H=${H} 超過原高度 ${d.size[1]} 的 2 倍`);
+}
+console.log("layoutTree 各職業版面 ok");
+
+// ---- 規則提示函式：exclusiveSiblings / excluded / removalImpact ----
+const dataDirUrl = new URL("../data/", import.meta.url);
+const druid = buildTree(JSON.parse(readFileSync(new URL("skilltree-druid.json", dataDirUrl))));
+// 前提：415 無 exclusive；678/679 同組 111；720/721/1066 同組 112
+assert.equal(druid.nodes[415].exclusive, undefined);
+assert.deepEqual(exclusiveSiblings(druid, 678), [679]);          // 二選一 → 一個同伴
+assert.deepEqual(exclusiveSiblings(druid, 720).sort((a, b) => a - b), [721, 1066]); // 三選一 → 兩個同伴
+assert.deepEqual(exclusiveSiblings(druid, 415), []);             // 主動技沒有互斥組
+assert.deepEqual(exclusiveSiblings(t, 12), [13]);                // fixture
+
+assert.ok(!excluded(druid, {}, 678) && !excluded(druid, {}, 679));
+let dp = {};
+dp = add(druid, add(druid, dp, 415), 678);
+assert.equal(rankOf(dp, 678), 1);
+assert.ok(excluded(druid, dp, 679) && !excluded(druid, dp, 678) && !excluded(druid, dp, 415));
+assert.ok(excluded(t, { 10: 1, 12: 1 }, 13));                    // fixture
+
+// removalImpact：415 只有 1 點，退掉後 joint 熄滅，678 連帶被清
+const dpBefore = JSON.stringify(dp);
+assert.deepEqual(removalImpact(druid, dp, 415), ["678"]);
+assert.equal(JSON.stringify(dp), dpBefore, "removalImpact 不得改動 pts");
+assert.deepEqual(removalImpact(druid, { 415: 3, 678: 1 }, 415), []); // 退一點仍亮著，技能還在
+assert.deepEqual(removalImpact(druid, {}, 415), []);             // rank 0
+assert.deepEqual(removalImpact(t, { 10: 3, 20: 1 }, 10), []);    // hub 2 門檻擋住 → 不能退
+assert.deepEqual(removalImpact(t, { 10: 1, 12: 1, 31: 1 }, 10).sort(), ["12", "31"]); // fixture 連帶清除
+
+// 一致性：隨機（固定種子）合法配點，removalImpact 必須剛好等於 remove() 的差異
+let seed = 12345;
+const rnd = k => (seed = (seed * 1103515245 + 12345) % 2147483648) % k;
+for (const file of readdirSync(dataDirUrl).filter(f => /^skilltree-.+\.json$/.test(f)).sort()) {
+  const tr = buildTree(JSON.parse(readFileSync(new URL(file, dataDirUrl))));
+  const ids = Object.keys(tr.nodes);
+  for (let run = 0; run < 3; run++) {
+    let pp = {};
+    for (let i = 0; i < 400; i++) pp = add(tr, pp, ids[rnd(ids.length)]);
+    for (const k of Object.keys(pp)) {
+      if (!canRemove(tr, pp, k)) { assert.deepEqual(removalImpact(tr, pp, k), [], `[${file}] ${k} 不能退卻有影響`); continue; }
+      const nx = remove(tr, pp, k);
+      const changed = Object.keys(pp).filter(j => j !== k && rankOf(nx, j) !== rankOf(pp, j));
+      assert.deepEqual(removalImpact(tr, pp, k).sort(), changed.sort(), `[${file}] 退 ${k} 的影響不一致`);
+    }
+  }
+}
+console.log("規則提示函式 ok");

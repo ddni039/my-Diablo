@@ -137,6 +137,19 @@ export function remove(tree, pts, id) {
   return setRank(tree, pts, id, rankOf(pts, id) - 1);
 }
 
+// 同互斥組的其他節點（二選一、三選一）；沒有互斥組回傳 []
+export const exclusiveSiblings = (tree, id) => {
+  const x = tree.nodes[id].exclusive;
+  return x == null ? [] : Object.values(tree.nodes).filter(n => n.exclusive === x && String(n.id) !== String(id)).map(n => n.id);
+};
+// 沒投點、且同組已選了別的：畫面顯示「已排除」
+export const excluded = (tree, pts, id) => rankOf(pts, id) === 0 && exclusiveTaken(tree, pts, id);
+// 退這個節點 1 點時，會連帶被清掉或降級的其他節點 id；不能退時回傳 []
+export function removalImpact(tree, pts, id) {
+  const next = remove(tree, pts, id);
+  return Object.keys(pts).filter(k => String(k) !== String(id) && rankOf(next, k) < rankOf(pts, k));
+}
+
 // 回傳 [{ text, num }]；rank 0 用等級 1。數值片段 num = true
 // sel：該技能目前已選的 mod 編號。修飾會互相改寫文字（例：變體把燃燒改成霜凍），有對應組合的文字就用它
 export function describe(data, node, rank, sel = []) {
@@ -181,4 +194,72 @@ export function normalize(tree, wanted) {
     }
   }
   return pts;
+}
+
+// 畫面版型：樞紐與技能的 x 不變；每個技能底下的節點（連接點、修飾、變體）重排成往遠離樞紐方向展開的樹，
+// 同一層對齊成一欄、葉節點各佔一列，父節點置中於子節點。再照原本的上下順序逐一放下，撞到已放好的才往下推。
+// 回傳 { pos: { [id]: { x, y } }, H, routes: { "樞紐id-目標id": [[x, y], ...] } }；座標單位同資料（寬 105），圖示中心在 (x, y + 3)
+const ROW = 3.6, COL = 4.5, FIRST = 5.5, GAP = 0.3;
+const RADIUS = { hub: 4.5, active: 3, mod: 1.45, joint: 0.9 };  // 碰撞半徑，對應 SkillTree.vue 的圖示大小
+export function layoutTree(data) {
+  const N = data.nodes, all = Object.values(N);
+  const hubOf = {};
+  for (const h of all) if (isHub(h)) for (const t of h.to ?? []) hubOf[t.id] = h;
+  const rel = {}, groups = [];
+  for (const a of all) {
+    if (isHub(a)) { groups.push({ a, ids: [a.id] }); rel[a.id] = { x: a.x, y: 0 }; continue; }
+    if (a.type !== "active") continue;
+    const dir = a.x < (hubOf[a.id]?.x ?? 50) ? -1 : 1;
+    // 廣度優先建樹：多個父節點時歸給第一個找到的，子節點照原本的 y 排序
+    const kids = {}, depth = { [a.id]: 0 }, q = [a.id];
+    while (q.length) {
+      const id = q.shift();
+      kids[id] = [];
+      for (const t of N[id].to ?? []) {
+        const m = N[t.id];
+        if (!m || isHub(m) || m.type === "active" || t.id in depth) continue;
+        depth[t.id] = depth[id] + 1; kids[id].push(t.id); q.push(t.id);
+      }
+      kids[id].sort((p, r) => N[p].y - N[r].y);
+    }
+    let row = 0;
+    const place = id => {
+      const ys = kids[id].map(place);
+      return (rel[id] = { x: id === a.id ? a.x : a.x + dir * (FIRST + COL * (depth[id] - 1)), y: ys.length ? (ys[0] + ys[ys.length - 1]) / 2 : row++ * ROW }).y;
+    };
+    const y0 = place(a.id);
+    for (const id of Object.keys(depth)) rel[id].y -= y0;  // 以技能為原點
+    groups.push({ a, ids: Object.keys(depth) });
+  }
+  // ponytail: 每次推 0.1 並和所有已放節點比對，O(n²)；節點數約 350，夠快
+  const pos = {}, placed = [];
+  const hit = (id, x, y) => placed.some(p => Math.abs(p.x - x) < RADIUS[N[id].type] + p.r + GAP && Math.abs(p.y - y) < RADIUS[N[id].type] + p.r + GAP);
+  let shift = 0;
+  for (const g of groups.sort((p, q) => p.a.y - q.a.y)) {
+    const at = id => g.a.y + rel[id].y + shift;
+    while (g.ids.some(id => hit(id, rel[id].x, at(id)))) shift += 0.1;
+    for (const id of g.ids) { pos[id] = { x: rel[id].x, y: at(id) }; placed.push({ ...pos[id], r: RADIUS[N[id].type] }); }
+  }
+  for (const n of all) pos[n.id] ??= { x: n.x, y: n.y };  // 不屬於任何技能的節點（目前沒有）維持原位
+  const ys = Object.values(pos).map(p => p.y), top = Math.min(...ys) - 5;
+  for (const p of Object.values(pos)) p.y -= top;
+  // 樞紐出去的線：直線、先垂直再水平、先水平再垂直三選一，挑穿過最少「別的技能叢集範圍」的；平手用前面的
+  const boxes = groups.filter(g => g.a.type === "active").map(g => {
+    const b = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const id of g.ids) { const p = pos[id], r = RADIUS[N[id].type]; b[0] = Math.min(b[0], p.x - r); b[1] = Math.min(b[1], p.y - r); b[2] = Math.max(b[2], p.x + r); b[3] = Math.max(b[3], p.y + r); }
+    return { id: g.a.id, b };
+  });
+  const crosses = (path, skip) => boxes.filter(({ id, b }) => id !== skip && path.slice(1).some((q, i) => {
+    const p = path[i];
+    for (let t = 0; t <= 1; t += 0.02) { const x = p[0] + (q[0] - p[0]) * t, y = p[1] + (q[1] - p[1]) * t; if (x > b[0] && x < b[2] && y > b[1] && y < b[3]) return true; }
+    return false;
+  })).length;
+  const routes = {};
+  for (const h of all) if (isHub(h)) for (const t of h.to ?? []) {
+    if (!N[t.id]) continue;
+    const a = [pos[h.id].x, pos[h.id].y], z = [pos[t.id].x, pos[t.id].y];
+    routes[`${h.id}-${t.id}`] = [[a, z], [a, [a[0], z[1]], z], [a, [z[0], a[1]], z]]
+      .map(path => ({ path, n: crosses(path, t.id) })).reduce((p, q) => (q.n < p.n ? q : p)).path;
+  }
+  return { pos, H: Math.max(...ys) - top + 6, routes };
 }
