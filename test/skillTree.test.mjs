@@ -1,7 +1,7 @@
 // 執行：node test/skillTree.test.mjs
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize, exclusiveSiblings, excluded, removalImpact } from "../web/src/skillTree.js";
+import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize, exclusiveSiblings, excluded, removalImpact, toView } from "../web/src/skillTree.js";
 import { MAX_POINTS, PRESETS, clampPoints, presetFor } from "../web/src/skillPoints.js";
 
 const n = (id, type, o = {}) => ({ id, type, maxRanks: type === "active" ? 15 : type === "mod" ? 1 : 0, ...o });
@@ -190,7 +190,7 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
   const T = buildTree(d);
   const all = Object.values(d.nodes);
   ck(!("maxPoints" in d), "總點數改由 web/src/skillPoints.js 設定，資料檔不應再有 maxPoints");
-  // 技能樹頁直接照原始座標畫：size[1] 當畫布高度（上下翻轉用），連線 points 是轉折點
+  // 技能樹頁直接照原始座標畫：size[1] 當畫布高度，連線 points 是轉折點
   ck(Array.isArray(d.size) && d.size.length === 2 && d.size[0] === 105, `size 應為 [105, 高]，實際 ${JSON.stringify(d.size)}`);
   const maxY = Math.max(...all.map(x => x.y));
   ck(Math.abs(d.size[1] - (maxY + 6)) < 0.01, `size[1]=${d.size[1]} 應等於最大 y + 6 = ${maxY + 6}`);
@@ -198,8 +198,9 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
     ck(t.id in d.nodes, `節點 ${x.id} 連到不存在的 ${t.id}`);
     for (const p of t.points ?? []) ck(Array.isArray(p) && p.length === 2 && p[0] >= -2.5 && p[0] <= 102.5 && p[1] >= 0 && p[1] <= d.size[1],
       `節點 ${x.id}→${t.id} 的轉折點 ${JSON.stringify(p)} 格式錯誤或超出畫布`);
-    // 轉折點和節點中心在同一座標系：離開起點後每段都是水平或垂直（畫面翻轉時兩者要減同樣的位移）
-    const path = [...(t.points ?? []), [d.nodes[t.id]?.x, d.nodes[t.id]?.y]];
+    // 用畫面實際的換算（toView）算出路徑：離開起點後每段都要是水平或垂直，否則節點和轉折點錯位了
+    const v = toView;
+    const path = [...(t.points ?? []).map(([px, py]) => v(px, py)), v(d.nodes[t.id]?.x, d.nodes[t.id]?.y)];
     for (let i = 1; i < path.length; i++) ck(Math.min(Math.abs(path[i][0] - path[i - 1][0]), Math.abs(path[i][1] - path[i - 1][1])) <= 0.3,
       `節點 ${x.id}→${t.id} 的第 ${i + 1} 段不是水平或垂直`);
   }

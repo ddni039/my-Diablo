@@ -20,7 +20,8 @@ const router = createRouter({
     { path: "/about", component: () => import("./pages/About.vue"), meta: { title: "關於本站｜My-Diablo" } },
     { path: "/:path(.*)*", component: () => import("./pages/NotFound.vue"), meta: { title: "找不到頁面｜My-Diablo" } }
   ],
-  scrollBehavior: to => (to.hash ? { el: to.hash, behavior: "smooth" } : { top: 0 })
+  // 同一頁只改 query（例如技能樹每次加點都寫回 ?b=）不捲動，換頁才回頁首
+  scrollBehavior: (to, from) => (to.hash ? { el: to.hash, behavior: "smooth" } : to.path === from.path ? false : { top: 0 })
 });
 // 部署新版後舊分頁的 chunk 檔名已不存在；整頁重載抓新版，同一路徑只重載一次避免無限迴圈
 router.onError((err, to) => {

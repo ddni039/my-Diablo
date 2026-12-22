@@ -2,7 +2,7 @@
 import { ref, shallowRef, computed, watch, nextTick } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import classes from "../../../data/classes.json";
-import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, exclusiveSiblings, excluded, removalImpact, canAdd, canRemove, add, remove, describe, encode, decode, normalize } from "../skillTree.js";
+import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, exclusiveSiblings, excluded, removalImpact, canAdd, canRemove, add, remove, describe, encode, decode, normalize, toView } from "../skillTree.js";
 import { PRESETS, MAX_POINTS, clampPoints, presetFor } from "../skillPoints.js";
 
 const route = useRoute();
@@ -30,11 +30,10 @@ const setBudget = e => {
 };
 const tree = computed(() => data.value && buildTree(data.value, budget.value));
 const nodes = computed(() => (data.value ? Object.values(data.value.nodes) : []));
-// 照遊戲原始座標畫，上下翻轉讓「基本」在最下面（同遊戲內）。資料的 y 是圖示上緣、中心在 y + 3，size[1] = 最大 y + 6
+// 照遊戲原始座標畫，「基本」在最上面，size[1] = 最大 y + 6（畫布高度）
 const H = computed(() => data.value?.size[1] ?? 1);
-const P = id => { const n = byId.value[id]; return { x: n.x, y: H.value - n.y - 6 }; };
-// 轉折點和節點的原始 y 在同一個座標系（技能中心 y＝第一個轉折點 y），翻轉時要和節點中心一樣減 3
-const flipY = y => H.value - y - 3;
+// 節點中心的畫面座標
+const P = id => { const n = byId.value[id], [x, y] = toView(n.x, n.y); return { x, y }; };
 const byId = computed(() => data.value?.nodes ?? {});
 const skillNode = computed(() => Object.fromEntries(nodes.value.filter(n => n.type === "active").map(n => [n.skill, n])));
 const pts = ref({});
@@ -78,10 +77,10 @@ const reset = () => { pts.value = {}; note.value = ""; };
 // 圖示大小（資料單位，畫布寬 105）。照 infinitybuilds 量的比例：圖示比間距小，連線才看得清楚；菱形變體比圓形修飾大
 const SIZE = { active: 3.6, mod: 1.5, variant: 2.4, hub: 6.5, joint: 0.9 };
 const sizeOf = n => SIZE[n.variant ? "variant" : n.type];
-// 以節點中心 (x, y+3) 為準放置；svg viewBox 從 -2.5 開始，所以 x 要加 2.5
+// 以節點中心為準放置；svg viewBox 從 -2.5 開始，所以 x 要加 2.5
 const pos = n => {
   const s = sizeOf(n), p = P(n.id);
-  return { left: `${(p.x + 2.5 - s / 2) / 105 * 100}%`, top: `${(p.y + 3 - s / 2) / H.value * 100}%`, width: `${s / 105 * 100}%` };
+  return { left: `${(p.x + 2.5 - s / 2) / 105 * 100}%`, top: `${(p.y - s / 2) / H.value * 100}%`, width: `${s / 105 * 100}%` };
 };
 const rk = id => rankOf(pts.value, id);
 // 修飾的數值依所屬技能目前等級計算
@@ -103,7 +102,7 @@ function rounded(p, r = 0.6) {
 }
 const edges = computed(() => nodes.value.flatMap(n => (n.to ?? []).filter(t => byId.value[t.id]).map(t => {
   const m = byId.value[t.id];
-  const a = [P(n.id).x, P(n.id).y + 3], z = [P(m.id).x, P(m.id).y + 3], pts = (t.points ?? []).map(([x, y]) => [x, flipY(y)]);
+  const a = [P(n.id).x, P(n.id).y], z = [P(m.id).x, P(m.id).y], pts = (t.points ?? []).map(([x, y]) => toView(x, y));
   // 分岔點在技能有點時就算「亮」（小升級才能點），但線要等分岔點後面真的點了小升級才發光
   const on = lit(n.id) && (m.type === "joint" ? (m.to ?? []).some(c => rk(c.id) > 0) : lit(m.id));
   return { key: `${n.id}-${m.id}`, d: rounded([a, ...pts, z]), on, trunk: n.type === "hub" && m.type === "hub" };
@@ -120,12 +119,12 @@ function setCam(s, x, y) {
   const v = view.value, fit = (p, size, room) => (size <= room ? (room - size) / 2 : Math.min(0, Math.max(room - size, p)));
   cam.value = { s, x: fit(x, TREE_W * s, v.clientWidth), y: fit(y, treeH.value * s, v.clientHeight) };
 }
-// 預設：原尺寸，「基本」樞紐放在視窗水平中央、高度 70% 處（同 infinitybuilds 一打開就是放大看起點）
+// 預設：0.7 倍（原尺寸太大），「基本」樞紐放在視窗水平中央、高度 30% 處，下方留給往下延伸的技能
 function fitView() {
   const v = view.value;
   if (!v || !tree.value) return;
-  const h = tree.value.hubs[0], k = TREE_W / 105;
-  setCam(1, v.clientWidth / 2 - (P(h).x + 2.5) * k, v.clientHeight * 0.7 - (P(h).y + 3) * k);
+  const h = tree.value.hubs[0], s = Math.max(minScale(), 0.7), k = TREE_W / 105 * s;
+  setCam(s, v.clientWidth / 2 - (P(h).x + 2.5) * k, v.clientHeight * 0.3 - P(h).y * k);
 }
 watch(data, () => nextTick(fitView));
 // 視窗尺寸變了（旋轉手機、拉視窗）：重新套用縮放下限與位置限制
@@ -136,16 +135,21 @@ watch(view, (v, _, onCleanup) => {
   onCleanup(() => ro.disconnect());
 });
 // 以 (cx, cy)（視窗內座標）為中心縮放，該點底下的內容不動
+const clampScale = s => Math.min(2.5, Math.max(minScale(), s));
 function zoom(f, cx = view.value.clientWidth / 2, cy = view.value.clientHeight / 2) {
-  const { x, y, s } = cam.value, n = Math.min(2.5, Math.max(minScale(), s * f));
+  const { x, y, s } = cam.value, n = clampScale(s * f);
   setCam(n, cx - (cx - x) * n / s, cy - (cy - y) * n / s);
 }
-const onWheel = e => { const r = view.value.getBoundingClientRect(); zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX - r.left, e.clientY - r.top); };
-// 拖曳：移動超過 5px 才算拖曳（之前仍是點擊，不影響加點），拖曳後的那次 click 吃掉
+// 倍率跟滾動量成正比：觸控板每次量小、縮得慢；滑鼠一格約 100 → 約 1.2 倍。deltaMode 1 是以「行」為單位（Firefox）
+const onWheel = e => {
+  const r = view.value.getBoundingClientRect(), dy = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
+  zoom(Math.exp(-Math.max(-100, Math.min(100, dy)) * 0.002), e.clientX - r.left, e.clientY - r.top);
+};
+// 拖曳（滑鼠、觸控筆）：移動超過 5px 才算拖曳（之前仍是點擊，不影響加點），拖曳後的那次 click 吃掉
 let drag = null, eat = false;
 function down(e) {
   eat = false;
-  if (e.button === 0) drag = { id: e.pointerId, sx: e.clientX, sy: e.clientY, x: cam.value.x, y: cam.value.y, moved: false };
+  if (e.button === 0 && e.pointerType !== "touch") drag = { id: e.pointerId, sx: e.clientX, sy: e.clientY, x: cam.value.x, y: cam.value.y, moved: false };
 }
 function move(e) {
   if (drag?.id !== e.pointerId) return;
@@ -159,9 +163,27 @@ function move(e) {
   setCam(cam.value.s, drag.x + dx, drag.y + dy);
 }
 function up() { eat = !!drag?.moved; drag = null; }
+// 手機：單指交給瀏覽器捲頁面（CSS touch-action: pan-x pan-y），雙指拖曳移動樹、捏合縮放；
+// 縮放以手勢開始時的視角為基準，雙指中點底下的內容跟著手指走
+let pinch = null;
+const gap = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+const mid = t => { const r = view.value.getBoundingClientRect(); return [(t[0].clientX + t[1].clientX) / 2 - r.left, (t[0].clientY + t[1].clientY) / 2 - r.top]; };
+function touchStart(e) {
+  if (e.touches.length !== 2) return;
+  e.preventDefault();
+  tipId.value = null;
+  pinch = { d: gap(e.touches), m: mid(e.touches), ...cam.value };
+}
+function touchMove(e) {
+  if (!pinch || e.touches.length !== 2) return;
+  e.preventDefault();
+  const [mx, my] = mid(e.touches), n = clampScale(pinch.s * gap(e.touches) / pinch.d);
+  setCam(n, mx - (pinch.m[0] - pinch.x) * n / pinch.s, my - (pinch.m[1] - pinch.y) * n / pinch.s);
+}
+function touchEnd(e) { if (e.touches.length < 2) pinch = null; }
 function eatClick(e) { if (eat) { eat = false; e.stopPropagation(); e.preventDefault(); } }
 // 節點中心在視窗裡的位置（px）；svg viewBox 從 -2.5 開始，所以 x 要加 2.5
-const onScreen = id => { const k = TREE_W / 105 * cam.value.s; return { x: cam.value.x + (P(id).x + 2.5) * k, y: cam.value.y + (P(id).y + 3) * k }; };
+const onScreen = id => { const k = TREE_W / 105 * cam.value.s; return { x: cam.value.x + (P(id).x + 2.5) * k, y: cam.value.y + P(id).y * k }; };
 // 鍵盤 Tab 到畫面外的節點：移到視窗中央（.st-scroll 用 overflow: clip，瀏覽器不會自己捲）
 function panTo(id) {
   const v = view.value, p = onScreen(id), m = 40;
@@ -169,7 +191,16 @@ function panTo(id) {
   setCam(cam.value.s, cam.value.x + v.clientWidth / 2 - p.x, cam.value.y + v.clientHeight / 2 - p.y);
 }
 // 滑鼠按下按鈕也會 focus：只在鍵盤聚焦（:focus-visible）時平移，不然節點會在點擊途中被移走
+// 在樹裡按 Tab：瀏覽器聚焦前會先把整頁捲去追畫面外的節點（focus 事件時已經捲完），
+// 所以按鍵當下記住捲動位置，聚焦後捲回來，改由 panTo 平移樹。從樹外 Tab 進來不攔，讓瀏覽器把樹捲進畫面
+let keep = null;
+function keepScroll(e) {
+  if (e.key !== "Tab") return;
+  keep = [scrollX, scrollY];
+  setTimeout(() => (keep = null));
+}
 function onFocus(e, id) {
+  if (keep) scrollTo(...keep);
   if (e.target.matches(":focus-visible")) panTo(id);
   tipId.value = id;
 }
@@ -189,7 +220,7 @@ const tipUp = id => onScreen(id).y > view.value.clientHeight / 2;
 // 提示框貼在圖示上緣（往上開）或下緣（往下開），水平對準圖示中心
 const tipStyle = n => {
   const f = onScreen(n.id).x / view.value.clientWidth, o = f < 0.3 ? 12 : f > 0.75 ? 88 : 50;
-  const s = sizeOf(n), p = P(n.id), edge = p.y + 3 + (tipUp(n.id) ? -s / 2 : s / 2);
+  const s = sizeOf(n), p = P(n.id), edge = p.y + (tipUp(n.id) ? -s / 2 : s / 2);
   return { left: `${(p.x + 2.5) / 105 * 100}%`, top: `${edge / H.value * 100}%`, "--tx": `-${o}%`, "--ox": `${o}%` };
 };
 // 該技能已選的修飾（mod 編號）。修飾提示框預覽「選了它之後」：加入自己，並拿掉同互斥組的
@@ -270,9 +301,10 @@ const summary = computed(() => (tree.value?.hubs ?? []).map(h => ({
         <button type="button" @click="copyLink">複製分享連結</button>
         <span class="muted" aria-live="polite">{{ note }}</span>
       </div>
-      <p class="muted st-help">左鍵加點，右鍵、Backspace 或 Delete 退點；手機點節點旁的「−」退點。拖曳移動畫面，滾輪或右上角按鈕縮放。</p>
+      <p class="muted st-help">左鍵加點，右鍵、Backspace 或 Delete 退點；手機點節點旁的「−」退點。拖曳移動畫面，滾輪或右上角按鈕縮放；手機用雙指移動、縮放。</p>
 
-      <div ref="view" class="st-scroll" @wheel.prevent="onWheel" @pointerdown="down" @pointermove="move" @pointerup="up" @pointercancel="up" @click.capture="eatClick">
+      <div ref="view" class="st-scroll" @wheel.prevent="onWheel" @pointerdown="down" @pointermove="move" @pointerup="up" @pointercancel="up" @click.capture="eatClick" @keydown.capture="keepScroll"
+        @touchstart="touchStart" @touchmove="touchMove" @touchend="touchEnd" @touchcancel="touchEnd">
         <div class="st-zoom">
           <button type="button" aria-label="放大" @click="zoom(1.3)">＋</button>
           <button type="button" aria-label="縮小" @click="zoom(1 / 1.3)">－</button>
@@ -289,7 +321,7 @@ const summary = computed(() => (tree.value?.hubs ?? []).map(h => ({
                 @click="click(n.id)" @contextmenu.prevent="less(n.id)"
                 @keydown.backspace.prevent="less(n.id)" @keydown.delete.prevent="less(n.id)"
                 @mouseenter="tipId = n.id" @mouseleave="tipId = null" @focus="onFocus($event, n.id)" @blur="tipId = null">
-                <span class="frame">
+                <span class="frame" :style="n.type === 'hub' && n.icon ? { '--icon': `url(${n.icon})` } : null">
                   <b v-if="n.type === 'hub' && !lit(n.id)" class="need">{{ prog(n.id) }}</b>
                   <img v-else-if="n.icon" :src="n.icon" alt="" loading="lazy" draggable="false">
                 </span>
@@ -354,7 +386,7 @@ const summary = computed(() => (tree.value?.hubs ?? []).map(h => ({
 .st-points { width: 5em; }
 .st-help { font-size: 14px; }
 /* user-select: none：拖曳時不要選取內容，否則被選取的圖示會蓋上站上的血紅選取色（style.css 的 ::selection） */
-.st-scroll { position: relative; overflow: clip; height: min(75vh, 900px); min-height: 420px; touch-action: none; cursor: grab; -webkit-user-select: none; user-select: none; background: var(--well); box-shadow: var(--sunken); }
+.st-scroll { position: relative; overflow: clip; height: min(75vh, 900px); min-height: 420px; touch-action: pan-x pan-y; cursor: grab; -webkit-user-select: none; user-select: none; background: var(--well); box-shadow: var(--sunken); }
 .st-scroll:active { cursor: grabbing; }
 .st-zoom { position: absolute; top: 8px; right: 8px; z-index: 6; display: flex; flex-direction: column; gap: 6px; }
 .st-zoom button { width: 44px; min-height: 44px; padding: 0; font-size: 20px; line-height: 1; }
@@ -380,6 +412,11 @@ svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .mod.variant .frame { border-radius: 0; transform: rotate(45deg); inset: 15%; }  /* 菱形：轉 45 度後對角線約等於方框寬 */
 .mod.variant .frame img { transform: rotate(-45deg) scale(1.42); }
 .hub .frame { border-radius: 50%; }
+/* 已解鎖的叢集：金色底、血紅符號。圖示是透明底的淺灰符號，濾鏡調不出指定色，
+   改把圖示當遮罩、填 --blood（原圖隱藏但保留位置） */
+.hub .on .frame { background: radial-gradient(circle at 50% 35%, var(--gold-hi), var(--gold) 50%, var(--gold-lo)); }
+.hub .on .frame img { visibility: hidden; }
+.hub .on .frame::after { content: ""; position: absolute; inset: 0; background: var(--blood); -webkit-mask: var(--icon) center / cover; mask: var(--icon) center / cover; }
 .need { font: 700 1.5cqw/1 var(--font-title); color: var(--blood-text); text-shadow: 0 0 6px var(--blood); }
 .dim .frame { filter: grayscale(1) brightness(.55); }
 .excluded .frame { filter: grayscale(1); opacity: .3; }

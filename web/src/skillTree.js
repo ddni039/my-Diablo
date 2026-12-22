@@ -195,3 +195,7 @@ export function normalize(tree, wanted) {
   }
   return pts;
 }
+
+// 原始座標 → 畫面座標（不翻轉：「基本」在上、「絕招」在下，照加點順序往下走）。資料的 y 是圖示上緣、中心在 y + 3；
+// 連線轉折點和節點的 y 在同一座標系，所以節點中心與轉折點都要用這一個函式換算
+export const toView = (x, y) => [x, y + 3];
