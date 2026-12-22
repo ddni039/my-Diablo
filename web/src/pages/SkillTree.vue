@@ -120,11 +120,11 @@ function setCam(s, x, y) {
   const v = view.value, fit = (p, size, room) => (size <= room ? (room - size) / 2 : Math.min(0, Math.max(room - size, p)));
   cam.value = { s, x: fit(x, TREE_W * s, v.clientWidth), y: fit(y, treeH.value * s, v.clientHeight) };
 }
-// 預設：0.7 倍（原尺寸太大），「基本」樞紐放在視窗水平中央、高度 30% 處，下方留給往下延伸的技能
+// 預設：0.65 倍（使用者指定的範例大小），「基本」樞紐放在視窗水平中央、高度 30% 處，下方留給往下延伸的技能
 function fitView() {
   const v = view.value;
   if (!v || !tree.value) return;
-  const h = tree.value.hubs[0], s = Math.max(minScale(), 0.7), k = TREE_W / 105 * s;
+  const h = tree.value.hubs[0], s = Math.max(minScale(), 0.65), k = TREE_W / 105 * s;
   setCam(s, v.clientWidth / 2 - (P(h).x + 2.5) * k, v.clientHeight * 0.3 - P(h).y * k);
 }
 watch(data, () => nextTick(fitView));
