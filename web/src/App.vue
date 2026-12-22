@@ -16,7 +16,7 @@ const groups = [
     { to: "/war-plans", label: "征戰計畫戰術" }
   ] },
   { title: "職業", links: Object.entries(classData.classes).map(([id, c]) => ({ to: `/classes/${id}`, label: c.label, emblem: `/img/classes/${id}.svg` })) },
-  { title: "工具", links: [{ label: "配裝清單", soon: true }] },
+  { title: "工具", links: [{ to: "/skill-tree", label: "技能樹模擬器" }, { label: "配裝清單", soon: true }] },
   { title: "網站", links: [
     { to: "/", label: "首頁" },
     { href: "https://news.blizzard.com/zh-tw/diablo4", label: "官方新聞" },
