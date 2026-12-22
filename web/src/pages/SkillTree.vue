@@ -4,6 +4,7 @@ import { useRoute, useRouter } from "vue-router";
 import classes from "../../../data/classes.json";
 import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, exclusiveSiblings, excluded, removalImpact, canAdd, canRemove, add, remove, describe, encode, decode, normalize, toView } from "../skillTree.js";
 import { PRESETS, MAX_POINTS, clampPoints, presetFor } from "../skillPoints.js";
+import { pinchStart, pinchCam, inside } from "../pinch.js";
 
 const route = useRoute();
 const router = useRouter();
@@ -145,7 +146,7 @@ const onWheel = e => {
   const r = view.value.getBoundingClientRect(), dy = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
   zoom(Math.exp(-Math.max(-100, Math.min(100, dy)) * 0.002), e.clientX - r.left, e.clientY - r.top);
 };
-// 拖曳（滑鼠、觸控筆）：移動超過 5px 才算拖曳（之前仍是點擊，不影響加點），拖曳後的那次 click 吃掉
+// 拖曳（只有滑鼠；觸控筆和手指一樣，由 touch-action: pan-x pan-y 交給瀏覽器捲頁）：移動超過 5px 才算拖曳（之前仍是點擊，不影響加點），拖曳後的那次 click 吃掉
 let drag = null, eat = false;
 function down(e) {
   eat = false;
@@ -166,21 +167,21 @@ function up() { eat = !!drag?.moved; drag = null; }
 // 手機：單指交給瀏覽器捲頁面（CSS touch-action: pan-x pan-y），雙指拖曳移動樹、捏合縮放；
 // 縮放以手勢開始時的視角為基準，雙指中點底下的內容跟著手指走
 let pinch = null;
-const gap = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
-const mid = t => { const r = view.value.getBoundingClientRect(); return [(t[0].clientX + t[1].clientX) / 2 - r.left, (t[0].clientY + t[1].clientY) / 2 - r.top]; };
-function touchStart(e) {
-  if (e.touches.length !== 2) return;
-  e.preventDefault();
-  tipId.value = null;
-  pinch = { d: gap(e.touches), m: mid(e.touches), ...cam.value };
+const rel = t => { const r = view.value.getBoundingClientRect(); return [...t].map(f => [f.clientX - r.left, f.clientY - r.top]); };
+// 只算起點在樹上的手指（view 內）；手指數變動時，剛好 2 指就以目前位置與視角重建基準，否則清掉
+const mine = e => inside(e.touches, el => view.value.contains(el));
+function rebuild(e) {
+  const t = mine(e);
+  pinch = t.length === 2 ? pinchStart(rel(t), cam.value) : null;
+  if (pinch) { e.preventDefault(); tipId.value = null; }
 }
+const touchStart = rebuild, touchEnd = rebuild;
 function touchMove(e) {
-  if (!pinch || e.touches.length !== 2) return;
+  const t = mine(e);
+  if (!pinch || t.length !== 2) return;
   e.preventDefault();
-  const [mx, my] = mid(e.touches), n = clampScale(pinch.s * gap(e.touches) / pinch.d);
-  setCam(n, mx - (pinch.m[0] - pinch.x) * n / pinch.s, my - (pinch.m[1] - pinch.y) * n / pinch.s);
+  setCam(...pinchCam(pinch, rel(t), clampScale));
 }
-function touchEnd(e) { if (e.touches.length < 2) pinch = null; }
 function eatClick(e) { if (eat) { eat = false; e.stopPropagation(); e.preventDefault(); } }
 // 節點中心在視窗裡的位置（px）；svg viewBox 從 -2.5 開始，所以 x 要加 2.5
 const onScreen = id => { const k = TREE_W / 105 * cam.value.s; return { x: cam.value.x + (P(id).x + 2.5) * k, y: cam.value.y + P(id).y * k }; };
@@ -321,7 +322,7 @@ const summary = computed(() => (tree.value?.hubs ?? []).map(h => ({
                 @click="click(n.id)" @contextmenu.prevent="less(n.id)"
                 @keydown.backspace.prevent="less(n.id)" @keydown.delete.prevent="less(n.id)"
                 @mouseenter="tipId = n.id" @mouseleave="tipId = null" @focus="onFocus($event, n.id)" @blur="tipId = null">
-                <span class="frame" :style="n.type === 'hub' && n.icon ? { '--icon': `url(${n.icon})` } : null">
+                <span class="frame" :class="{ ico: n.type === 'hub' && n.icon }" :style="n.type === 'hub' && n.icon ? { '--icon': `url(${n.icon})` } : null">
                   <b v-if="n.type === 'hub' && !lit(n.id)" class="need">{{ prog(n.id) }}</b>
                   <img v-else-if="n.icon" :src="n.icon" alt="" loading="lazy" draggable="false">
                 </span>
@@ -415,8 +416,8 @@ svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* 已解鎖的叢集：金色底、血紅符號。圖示是透明底的淺灰符號，濾鏡調不出指定色，
    改把圖示當遮罩、填 --blood（原圖隱藏但保留位置） */
 .hub .on .frame { background: radial-gradient(circle at 50% 35%, var(--gold-hi), var(--gold) 50%, var(--gold-lo)); }
-.hub .on .frame img { visibility: hidden; }
-.hub .on .frame::after { content: ""; position: absolute; inset: 0; background: var(--blood); -webkit-mask: var(--icon) center / cover; mask: var(--icon) center / cover; }
+.hub .on .frame.ico img { visibility: hidden; }
+.hub .on .frame.ico::after { content: ""; position: absolute; inset: 0; background: var(--blood); -webkit-mask: var(--icon) center / cover; mask: var(--icon) center / cover; }
 .need { font: 700 1.5cqw/1 var(--font-title); color: var(--blood-text); text-shadow: 0 0 6px var(--blood); }
 .dim .frame { filter: grayscale(1) brightness(.55); }
 .excluded .frame { filter: grayscale(1); opacity: .3; }

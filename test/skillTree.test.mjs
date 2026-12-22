@@ -182,6 +182,9 @@ const errataNotes = new Set(Object.values(errataSrc).map(e => e.note));
 const errataStatusByNote = new Map(Object.values(errataSrc).map(e => [e.note, e.status]));
 
 // ── 每個職業的資料健檢（data/skilltree-*.json 動態找，新職業資料產生後自動納入）──
+// 資料的 y 是圖示上緣、中心在 y + 3；節點和連線轉折點都靠 toView 換算，路徑檢查兩端都用它會互相抵消，所以要直接斷言位移值
+assert.deepEqual(toView(10, 5), [10, 8]);
+
 const dataDir = new URL("../data/", import.meta.url);
 for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(f)).sort()) {
   const cls = file.slice(10, -5);
@@ -199,8 +202,7 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
     for (const p of t.points ?? []) ck(Array.isArray(p) && p.length === 2 && p[0] >= -2.5 && p[0] <= 102.5 && p[1] >= 0 && p[1] <= d.size[1],
       `節點 ${x.id}→${t.id} 的轉折點 ${JSON.stringify(p)} 格式錯誤或超出畫布`);
     // 用畫面實際的換算（toView）算出路徑：離開起點後每段都要是水平或垂直，否則節點和轉折點錯位了
-    const v = toView;
-    const path = [...(t.points ?? []).map(([px, py]) => v(px, py)), v(d.nodes[t.id]?.x, d.nodes[t.id]?.y)];
+    const path = [...(t.points ?? []).map(([px, py]) => toView(px, py)), toView(d.nodes[t.id]?.x, d.nodes[t.id]?.y)];
     for (let i = 1; i < path.length; i++) ck(Math.min(Math.abs(path[i][0] - path[i - 1][0]), Math.abs(path[i][1] - path[i - 1][1])) <= 0.3,
       `節點 ${x.id}→${t.id} 的第 ${i + 1} 段不是水平或垂直`);
   }
