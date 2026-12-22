@@ -1,7 +1,7 @@
 // 執行：node test/skillTree.test.mjs
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize, layoutTree, exclusiveSiblings, excluded, removalImpact } from "../web/src/skillTree.js";
+import { buildTree, rankOf, totalSpent, isLit, hubSpent, hubUnlocked, canAdd, canRemove, add, remove, describe, encode, decode, normalize, exclusiveSiblings, excluded, removalImpact } from "../web/src/skillTree.js";
 import { MAX_POINTS, PRESETS, clampPoints, presetFor } from "../web/src/skillPoints.js";
 
 const n = (id, type, o = {}) => ({ id, type, maxRanks: type === "active" ? 15 : type === "mod" ? 1 : 0, ...o });
@@ -190,6 +190,19 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
   const T = buildTree(d);
   const all = Object.values(d.nodes);
   ck(!("maxPoints" in d), "總點數改由 web/src/skillPoints.js 設定，資料檔不應再有 maxPoints");
+  // 技能樹頁直接照原始座標畫：size[1] 當畫布高度（上下翻轉用），連線 points 是轉折點
+  ck(Array.isArray(d.size) && d.size.length === 2 && d.size[0] === 105, `size 應為 [105, 高]，實際 ${JSON.stringify(d.size)}`);
+  const maxY = Math.max(...all.map(x => x.y));
+  ck(Math.abs(d.size[1] - (maxY + 6)) < 0.01, `size[1]=${d.size[1]} 應等於最大 y + 6 = ${maxY + 6}`);
+  for (const x of all) for (const t of x.to ?? []) {
+    ck(t.id in d.nodes, `節點 ${x.id} 連到不存在的 ${t.id}`);
+    for (const p of t.points ?? []) ck(Array.isArray(p) && p.length === 2 && p[0] >= -2.5 && p[0] <= 102.5 && p[1] >= 0 && p[1] <= d.size[1],
+      `節點 ${x.id}→${t.id} 的轉折點 ${JSON.stringify(p)} 格式錯誤或超出畫布`);
+    // 轉折點和節點中心在同一座標系：離開起點後每段都是水平或垂直（畫面翻轉時兩者要減同樣的位移）
+    const path = [...(t.points ?? []), [d.nodes[t.id]?.x, d.nodes[t.id]?.y]];
+    for (let i = 1; i < path.length; i++) ck(Math.min(Math.abs(path[i][0] - path[i - 1][0]), Math.abs(path[i][1] - path[i - 1][1])) <= 0.3,
+      `節點 ${x.id}→${t.id} 的第 ${i + 1} 段不是水平或垂直`);
+  }
   ck(T.hubs.length === 6, `hub 應有 6 個，實際 ${T.hubs.length}`);
   const reqs = T.hubs.map(id => d.nodes[id].req);
   ck(reqs.every((r, i) => i === 0 || r > reqs[i - 1]), `hub 門檻應遞增：${reqs}`);
@@ -269,59 +282,6 @@ for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(
   }
 }
 console.log("skillTree 各職業資料 ok");
-
-// ── layoutTree：每個職業的版面健檢（技能、樞紐 x 不變；子節點往遠離樞紐的方向展開）──
-const R = { hub: 4.5, active: 3, mod: 1.45, joint: 0.9 };
-for (const file of readdirSync(dataDir).filter(f => /^skilltree-.+\.json$/.test(f)).sort()) {
-  const cls = file.slice(10, -5);
-  const ck = (cond, msg) => assert.ok(cond, `[${cls}] layoutTree ${msg}`);
-  const d = JSON.parse(readFileSync(new URL(file, dataDir)));
-  const before = structuredClone(d);
-  const L = layoutTree(d), { pos, H } = L;
-  const nodes = Object.values(d.nodes);
-  // 1. 位置有限、在範圍內
-  for (const x of nodes) {
-    const p = pos[x.id];
-    ck(p && Number.isFinite(p.x) && Number.isFinite(p.y), `節點 ${x.id} 沒有有限的位置`);
-    ck(p.y >= 0 && p.y <= H, `節點 ${x.id} 的 y=${p.y} 超出 [0, ${H}]`);
-    ck(p.x >= -2.5 && p.x <= 102.5, `節點 ${x.id} 的 x=${p.x} 超出 [-2.5, 102.5]`);
-  }
-  // 2. 不重疊（盒狀判定，不含演算法的 0.3 間距）
-  for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
-    const a = nodes[i], b = nodes[j], r = R[a.type] + R[b.type];
-    ck(!(Math.abs(pos[a.id].x - pos[b.id].x) < r && Math.abs(pos[a.id].y - pos[b.id].y) < r), `節點 ${a.id}（${a.type}）與 ${b.id}（${b.type}）重疊`);
-  }
-  // 3. 樞紐、技能保留原 x；樞紐上下順序不變
-  for (const x of nodes.filter(x => x.type === "hub" || x.type === "active")) ck(pos[x.id].x === x.x, `${x.type} ${x.id} 的 x 被改動`);
-  const hubs = nodes.filter(x => x.type === "hub");
-  const byOld = hubs.map(h => h.id).sort((p, q) => d.nodes[p].y - d.nodes[q].y);
-  const byNew = hubs.map(h => h.id).sort((p, q) => pos[p].y - pos[q].y);
-  assert.deepEqual(byNew, byOld, `[${cls}] layoutTree 樞紐上下順序改變`);
-  // 4. 子節點都在遠離樞紐的那一側；同一廣度深度的 x 相同
-  const seen = new Set();
-  for (const a of nodes.filter(x => x.type === "active")) {
-    const h = hubs.find(h => (h.to ?? []).some(t => t.id === a.id));
-    const dir = a.x < (h?.x ?? 50) ? -1 : 1;
-    const depth = { [a.id]: 0 }, q = [a.id], xAt = {};
-    while (q.length) {
-      const id = q.shift();
-      for (const t of d.nodes[id].to ?? []) {
-        const m = d.nodes[t.id];
-        if (!m || m.type === "hub" || m.type === "active" || t.id in depth || seen.has(t.id)) continue;
-        depth[t.id] = depth[id] + 1; q.push(t.id); seen.add(t.id);
-        ck((pos[t.id].x - a.x) * dir > 0, `技能 ${a.id} 的子節點 ${t.id} 不在遠離樞紐的那一側`);
-        xAt[depth[t.id]] ??= pos[t.id].x;
-        ck(xAt[depth[t.id]] === pos[t.id].x, `技能 ${a.id} 深度 ${depth[t.id]} 的節點 x 不一致`);
-      }
-    }
-  }
-  // 5. 確定性、不改動輸入
-  assert.deepEqual(layoutTree(d), L, `[${cls}] layoutTree 兩次結果不同`);
-  assert.deepEqual(d, before, `[${cls}] layoutTree 改動了輸入`);
-  // 6. 高度沒有失控
-  ck(H <= 2 * d.size[1], `H=${H} 超過原高度 ${d.size[1]} 的 2 倍`);
-}
-console.log("layoutTree 各職業版面 ok");
 
 // ---- 規則提示函式：exclusiveSiblings / excluded / removalImpact ----
 const dataDirUrl = new URL("../data/", import.meta.url);
